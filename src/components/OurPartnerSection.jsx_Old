@@ -1,0 +1,88 @@
+import React, { useRef, useEffect } from 'react';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay, Navigation } from 'swiper/modules';
+// import 'swiper/css';
+import 'swiper/css/navigation';
+
+const OurPartnerSection = ({ data }) => {
+  const swiperRef = useRef(null);
+  const prevRef = useRef(null);
+  const nextRef = useRef(null);
+
+  useEffect(() => {
+    if (
+      swiperRef.current &&
+      swiperRef.current.swiper &&
+      prevRef.current &&
+      nextRef.current
+    ) {
+      swiperRef.current.swiper.params.navigation.prevEl = prevRef.current;
+      swiperRef.current.swiper.params.navigation.nextEl = nextRef.current;
+      swiperRef.current.swiper.navigation.init();
+      swiperRef.current.swiper.navigation.update();
+    }
+  }, []);
+
+  const logos = data?.map((item) => ({
+    src: item.acf?.featured_image || '',
+    alt: item.title?.rendered || 'Partner Logo',
+  }));
+
+  return (
+    <section className="partner_section">
+      <div className="partner_container">
+        <h2 className="logo_heading">Our Trusted Partners</h2>
+
+        <div
+          className="logo_slider_wrapper"
+          onMouseEnter={() => swiperRef.current?.swiper.autoplay.stop()}
+          onMouseLeave={() => swiperRef.current?.swiper.autoplay.start()}
+        >
+          <Swiper
+            ref={swiperRef}
+            slidesPerView={5}
+            loop={true}
+            autoplay={{
+              delay: 2000,
+              disableOnInteraction: false,
+            }}
+            breakpoints={{
+              1060: { slidesPerView: 5 },
+              1024: { slidesPerView: 4 },
+              768: { slidesPerView: 3 },
+              480: { slidesPerView: 1 },
+              100: { slidesPerView: 1 },
+            }}
+            pagination={{
+              clickable: true,
+            }}
+            modules={[Autoplay, Navigation]}
+            className="logo_slider"
+            navigation={{
+              prevEl: prevRef.current,
+              nextEl: nextRef.current,
+            }}
+          >
+            {logos?.map((logo, index) => (
+              <SwiperSlide key={index}>
+                <img src={logo.src} alt={logo.alt} className={`logo_img ${logo.alt || ''}`} />
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </div>
+
+      <div className="nav_button prev" ref={prevRef}>
+        <img className="dark_left" src="https://sky47.activ8.digital/final/V1/assets/img/dark_left.png" alt="Prev" />
+        <img className="light_left" src="https://sky47.activ8.digital/final/V1/assets/img/light_left.png" alt="Prev" />
+      </div>
+      <div className="nav_button next" ref={nextRef}>
+        <img className="dark_right" src="https://sky47.activ8.digital/final/V1/assets/img/dark_right.png" alt="Next" />
+        <img className="light_right" src="https://sky47.activ8.digital/final/V1/assets/img/light_right.png" alt="Next" />
+      </div>
+    </section>
+  );
+};
+
+
+export default OurPartnerSection;
