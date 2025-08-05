@@ -199,32 +199,19 @@ const OurFacilitiesTabSection = () => {
                                         key={iidx}
                                         className={`grid-item ${iidx === 0 ? "large-left" : iidx === 5 ? "large-right" : iidx < 3 ? "small-top-right" : "small-bottom-left"}`}
                                     >
-                                        {playingVideos[videoKey] ? (
-                                            <video className="" controls muted playsInline autoPlay>
-                                                <source src={img.src} type="video/mp4" />
-                                                Your browser does not support the video tag.
-                                            </video>
-                                        ) : (
-                                            <>
-                                                <img
-                                                    src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/dc-img.png"
-                                                    alt="Video Thumbnail"
-                                                    style={{ width: '100%', display: 'block' }}
-                                                />
-                                                <button
-                                                    className="play-button"
-                                                    onClick={() => {
-                                                        // Only play the clicked video, stop all others
-                                                        setPlayingVideos({ [videoKey]: true });
-                                                        setShowVideo(videoKey);
-                                                    }}
-                                                >
-                                                    <svg width="48" height="58" viewBox="0 0 48 58" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                        <path d="M9.125 1.875L45.125 23.875C46.875 25 48 27 48 29C48 31.125 46.875 33.125 45.125 34.125L9.125 56.125C7.25 57.25 4.875 57.375 3 56.25C1.125 55.25 0 53.25 0 51V7C0 4.875 1.125 2.875 3 1.875C4.875 0.75 7.25 0.75 9.125 1.875Z" fill="white" />
-                                                    </svg>
-                                                </button>
-                                            </>
-                                        )}
+                                        <video
+                                            className="hover-video"
+                                            muted
+                                            playsInline
+                                            onMouseEnter={(e) => e.target.play()}
+                                            onMouseLeave={(e) => {
+                                                e.target.pause();
+                                                e.target.currentTime = 0;
+                                            }}
+                                        >
+                                            <source src={img.src} type="video/mp4" />
+                                            Your browser does not support the video tag.
+                                        </video>
                                     </div>
                                 );
                             }

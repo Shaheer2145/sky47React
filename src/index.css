@@ -2333,6 +2333,9 @@ body.dark_theme .map_button {
 .about_largest_ai_sec {
     padding-top: 100px;
 }
+video {
+    cursor: pointer;
+}
 
 .about_largest_ai_sec video {
     height: 100%;
