@@ -3722,7 +3722,7 @@ body.dark_theme .more-section .section-subtitle {
 
 /* ==== Dark Sky47 Facilities Page Tabs Gallery and content Sections Style Start ==== */
 .facilities {
-    max-width: 1570px;
+    width: 1570px;
     margin: 0px auto 30px;
     padding: 0 20px;
 }
@@ -4157,6 +4157,23 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 1800px) {
+    .counters_section {
+        width: 80%;
+    }
+
+    .counters_section .card p {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .counters_section .card-wrapper {
+        gap: 27px;
+    }
+
+    .counters_section .card-content h3 {
+        font-size: 35px;
+    }
+
     .faqs-container {
         width: 100%;
         max-width: 1400px;
@@ -4180,16 +4197,14 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 1780px) {
+
+    .contact_section .contact_wrapper,
+    .creativity-section {
+        width: 90%;
+    }
+
     .header_content {
         padding: 0 30px;
-    }
-
-    nav.header_nav {
-        /* width: 70%; */
-    }
-
-    .contact_cta_main {
-        /* width: 24%; */
     }
 
     .hero_content h1 {
@@ -4242,6 +4257,26 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 1540px) {
+    .what_we_stand_for_container {
+        width: 80%;
+    }
+
+    .services_sec_post_page {
+        width: 95%;
+    }
+
+    .facilities {
+        width: 90%;
+    }
+
+    .what_we_stand_for .service-card {
+        width: 43%;
+    }
+
+    .facilities .cards-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
     a.white_btn {
         padding: 13px 30px 13px 30px;
     }
@@ -4357,6 +4392,8 @@ form.filter_job_main .filter_right {
 
     .hero-container {
         padding: 0 30px;
+        max-width: 90%;
+        width: 100%;
     }
 
     .hero-heading {
@@ -4371,6 +4408,7 @@ form.filter_job_main .filter_right {
 
     .services_sec .swiper-slide {
         padding: 23px;
+        height: 250px;
     }
 
     .services_sec .box_img_left {
