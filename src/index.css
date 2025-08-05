@@ -376,6 +376,10 @@ body .book_a_tour_popup select.form-select {
     animation: logoFadeIn 1s ease-in-out 0.5s both;
 }
 
+div#preloader img {
+    width: 425px;
+}
+
 /* SVG Path Animation */
 .svg-path {
     fill: #cccccc;
@@ -1873,6 +1877,13 @@ body.dark_theme .map_button {
     font-size: 36px;
     line-height: 100%;
     margin: 0px 0px 0px 0px;
+}
+
+.form-error {
+    color: red;
+    font-size: 13px;
+    margin-bottom: 0px;
+    margin-top: 0px;
 }
 
 .contact-description {
@@ -6323,6 +6334,10 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 480px) {
+    div#preloader img {
+        width: 250px;
+    }
+
     a.Contact_mob_btn {
         display: block;
     }

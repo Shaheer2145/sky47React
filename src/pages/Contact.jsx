@@ -1,17 +1,33 @@
 import MiniHeroSection from '../components/MiniHeroSection';
 import ContentBelowHeroBanner from '../components/ContentBelowHeroBanner';
 import useSWR from 'swr'
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet';
 
 function ContactUs() {
+  const [formErrors, setFormErrors] = useState({});
+
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
     email: '',
     service: '',
-    message: ''
+    message: '',
+    form_title: ''
   });
+
+  const contact = "contact";
+
+  useEffect(() => {
+    const subject_title =
+      contact === 'contact' ? 'Sky47 Contact Form Submission' : '';
+
+    setFormData(prev => ({
+      ...prev,
+      form_title: subject_title
+    }));
+  }, [contact]);
+
 
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState(null);
@@ -20,10 +36,40 @@ function ContactUs() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
+  // Validation 
+  const validateForm = () => {
+    const errors = {};
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const phoneRegex = /^\+?\d{10,15}$/;
+
+    if (!formData.name.trim()) errors.name = "Name is required.";
+    if (!formData.phone.trim()) {
+      errors.phone = "Phone is required.";
+    } else if (!phoneRegex.test(formData.phone)) {
+      errors.phone = "Invalid phone number.";
+    }
+
+    if (!formData.email.trim()) {
+      errors.email = "Email is required.";
+    } else if (!emailRegex.test(formData.email)) {
+      errors.email = "Invalid email format.";
+    }
+
+    if (!formData.service) errors.service = "Please select a service.";
+    if (!formData.message.trim()) errors.message = "Message is required.";
+
+    setFormErrors(errors);
+    return Object.keys(errors).length === 0;
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
     setStatus(null);
+
+    const isValid = validateForm();
+    if (!isValid) return;
+
+    setLoading(true);
 
     try {
       const res = await fetch('https://sky47.activ8.digital/cms/wp-json/custom/v1/contact-form/', {
@@ -38,8 +84,9 @@ function ContactUs() {
       if (result.success) {
         setStatus('Message sent successfully!');
         setFormData({
-          name: '', phone: '', email: '', service: '', message: ''
+          name: '', phone: '', email: '', service: '', message: '', form_title: ''
         });
+        setFormErrors({});
       } else {
         setStatus('Failed to send message.');
       }
@@ -49,6 +96,7 @@ function ContactUs() {
 
     setLoading(false);
   };
+
 
 
   const fetcher = (...args) => fetch(...args).then(res => res.json())
@@ -121,24 +169,28 @@ function ContactUs() {
             }}
           >
             <div className="form-row">
+              <input type="hidden" name="form_title" onChange={handleChange}
+                value={formData.form_title}
+              />
               <div className="form-group">
                 <label htmlFor="name" className="form-label">Name</label>
-                <input type="text" id="name" name="name" className="form-input" placeholder="Enter your name" required value={formData.name} onChange={handleChange} />
+                <input type="text" id="name" name="name" className="form-input" placeholder="Enter your name" value={formData.name} onChange={handleChange} />
+                {formErrors.name && <p className="form-error">{formErrors.name}</p>}
               </div>
               <div className="form-group">
                 <label htmlFor="phone" className="form-label">Ph. Number</label>
                 <input
-                  type="number"
+                  type="text"
                   id="phone"
                   name="phone"
                   className="form-input"
                   placeholder="Enter phone number"
-                  required
                   value={formData.phone}
                   onChange={handleChange}
-                  pattern="^\+?\d{10,15}$"
+                  // pattern="^\+?\d{10,15}$"
                   title="Please enter a valid phone number (10-15 digits, may start with +)"
                 />
+                {formErrors.phone && <p className="form-error">{formErrors.phone}</p>}
               </div>
             </div>
 
@@ -151,27 +203,29 @@ function ContactUs() {
                   name="email"
                   className="form-input"
                   placeholder="Enter your email"
-                  required
                   value={formData.email}
                   onChange={handleChange}
                 />
+                {formErrors.email && <p className="form-error">{formErrors.email}</p>}
               </div>
               <div className="form-group">
                 <label htmlFor="service" className="form-label">Select Service</label>
-                <select id="service" name="service" className="form-select" required value={formData.service} onChange={handleChange}>
+                <select id="service" name="service" className="form-select" value={formData.service} onChange={handleChange}>
                   <option value="">Choose Services</option>
                   <option value="colocation">Colocation</option>
                   <option value="cloud">Cloud</option>
                   <option value="managed-security">Managed Security</option>
                   <option value="GPUaaS">GPUaaS</option>
                 </select>
+                {formErrors.service && <p className="form-error">{formErrors.service}</p>}
               </div>
             </div>
 
             <div className="form-row">
               <div className="form-group message-group">
                 <label htmlFor="message" className="form-label">Message</label>
-                <textarea id="message" name="message" className="form-textarea" placeholder="Briefly describe your need or question…" required value={formData.message} onChange={handleChange}></textarea>
+                <textarea id="message" name="message" className="form-textarea" placeholder="Briefly describe your need or question…" value={formData.message} onChange={handleChange}></textarea>
+                {formErrors.message && <p className="form-error">{formErrors.message}</p>}
               </div>
             </div>
 

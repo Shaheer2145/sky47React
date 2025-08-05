@@ -159,7 +159,7 @@ const Footer = () => {
             <div className="logo-container">
                 <img src="assets/img/LoaderSky47.gif" alt='loader image'/>
             </div>
-            <div className="loading-text">Secure. Scalable. Sovereign</div>
+            {/* <div className="loading-text">Secure. Scalable. Sovereign</div> */}
             </div>
         </div></>
 

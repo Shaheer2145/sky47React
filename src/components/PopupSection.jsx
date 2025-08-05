@@ -1,16 +1,81 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import useSWR from 'swr'
 import { useState } from 'react';
 
 function PopupSection({ popup, title = null, img = null }) {
+  const [formErrors, setFormErrors] = useState({});
 
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
     email: '',
     service: '',
-    message: ''
+    message: '',
+    form_title: ''
   });
+
+  // Validation 
+  const validateForm = () => {
+    const errors = {};
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const phoneRegex = /^\+?\d{10,15}$/;
+
+    if (!formData.name.trim()) {
+      errors.name = "Name is required.";
+    }
+
+    if (!formData.phone.trim()) {
+      errors.phone = "Phone is required.";
+    } else if (!phoneRegex.test(formData.phone)) {
+      errors.phone = "Invalid phone number.";
+    }
+
+    if (!formData.email.trim()) {
+      errors.email = "Email is required.";
+    } else if (!emailRegex.test(formData.email)) {
+      errors.email = "Invalid email format.";
+    }
+
+    if (!formData.service) {
+      errors.service = "Please select a service.";
+    }
+
+    if (!formData.message.trim()) {
+      errors.message = "Message is required.";
+    }
+
+    if (!formData.location || !formData.location.trim()) {
+      errors.location = "Location is required.";
+    }
+
+    if (!formData.company_name || !formData.company_name.trim()) {
+      errors.company_name = "Company name is required.";
+    }
+
+    if (!formData.designation || !formData.designation.trim()) {
+      errors.designation = "Designation is required.";
+    }
+
+    if (!formData.gdprConsent) {
+      errors.gdprConsent = "You must agree to the GDPR policy.";
+    }
+
+    setFormErrors(errors);
+    return Object.keys(errors).length === 0;
+  };
+
+  // email subject 
+  useEffect(() => {
+    const subject_title =
+      img === 'facilities'
+        ? 'Sky47 Request a Facility Tour Form Submission'
+        : 'Sky47 Connect with Our Experts Form Submission';
+
+    setFormData(prev => ({
+      ...prev,
+      form_title: subject_title
+    }));
+  }, [img]);
 
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState(null);
@@ -21,8 +86,12 @@ function PopupSection({ popup, title = null, img = null }) {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true);
     setStatus(null);
+
+    const isValid = validateForm();
+    if (!isValid) return;
+
+    setLoading(true);
 
     try {
       const res = await fetch('https://sky47.activ8.digital/cms/wp-json/custom/v1/contact-form/', {
@@ -37,8 +106,9 @@ function PopupSection({ popup, title = null, img = null }) {
       if (result.success) {
         setStatus('Message sent successfully!');
         setFormData({
-          name: '', phone: '', email: '', service: '', message: ''
+          name: '', phone: '', email: '', service: '', message: '', company_name: '', designation: '', location: '', form_title: ''
         });
+        setFormErrors({});
       } else {
         setStatus('Failed to send message.');
       }
@@ -48,6 +118,7 @@ function PopupSection({ popup, title = null, img = null }) {
 
     setLoading(false);
   };
+
 
   return (
     <>
@@ -69,35 +140,40 @@ function PopupSection({ popup, title = null, img = null }) {
 
             <form id="contactForm" className="contact-form" onSubmit={handleSubmit}>
               <div className="form-row">
+                <input type="hidden" name="form_title" onChange={handleChange}
+                  value={formData.form_title}
+                />
                 <div className="form-group">
                   <label className="form-label">Name</label>
-                  <input type="text" className="form-input" name="name" placeholder="Enter your name" required value={formData.name} onChange={handleChange} />
+                  <input type="text" className="form-input" name="name" placeholder="Enter your name" value={formData.name} onChange={handleChange} />
+                  {formErrors.name && <p className="form-error">{formErrors.name}</p>}
                 </div>
                 <div className="form-group">
                   <label className="form-label">Ph. Number</label>
                   <input
-                    type="number"
+                    type="text"
                     id="phone"
                     name="phone"
                     className="form-input"
                     placeholder="Enter phone number"
-                    required
                     value={formData.phone}
                     onChange={handleChange}
-                    pattern="^\+?\d{10,15}$"
                     title="Please enter a valid phone number (10-15 digits, may start with +)"
                   />
+                  {formErrors.phone && <p className="form-error">{formErrors.phone}</p>}
                 </div>
                 {img == "facilities" ? "" : <div className="form-group">
                   <label className="form-label">Company Name</label>
-                  <input type="text" className="form-input" name="companyName" placeholder="Enter Company Name....." required value={formData.companyName} onChange={handleChange} />
+                  <input type="text" className="form-input" name="company_name" placeholder="Enter Company Name....." value={formData.companyName} onChange={handleChange} />
+                  {formErrors.company_name && <p className="form-error">{formErrors.company_name}</p>}
                 </div>}
               </div>
 
               <div className="form-row">
                 {img == "facilities" ? "" : <div className="form-group">
                   <label className="form-label">Designation</label>
-                  <input type="text" className="form-input" name="designation" placeholder="Enter Designation......." required value={formData.designation} onChange={handleChange} />
+                  <input type="text" className="form-input" name="designation" placeholder="Enter Designation......." value={formData.designation} onChange={handleChange} />
+                  {formErrors.designation && <p className="form-error">{formErrors.designation}</p>}
                 </div>}
                 <div className="form-group">
                   <label className="form-label">Email</label>
@@ -107,31 +183,33 @@ function PopupSection({ popup, title = null, img = null }) {
                     name="email"
                     className="form-input"
                     placeholder="Enter your email"
-                    required
                     value={formData.email}
                     onChange={handleChange}
                   />
+                  {formErrors.email && <p className="form-error">{formErrors.email}</p>}
                 </div>
                 {img == "facilities" ? "" :
                   <div className="form-group">
                     <label className="form-label">Select Service</label>
-                    <select name="service" className="form-select" required value={formData.service} onChange={handleChange}>
+                    <select name="service" className="form-select" value={formData.service} onChange={handleChange}>
                       <option value="">Choose Services</option>
                       <option value="colocation">Colocation</option>
                       <option value="cloud">Cloud</option>
                       <option value="managed-security">Managed Security</option>
                       <option value="GPUaaS">GPUaaS</option>
                     </select>
+                    {formErrors.service && <p className="form-error">{formErrors.service}</p>}
                   </div>
                 }
                 <div className="form-group">
                   <label className="form-label">Select Location</label>
-                  <select name="location" className="form-select" required value={formData.location} onChange={handleChange}>
+                  <select name="location" className="form-select" value={formData.location} onChange={handleChange}>
                     <option value="">Choose Location</option>
                     <option value="islamabad">Islamabad</option>
                     <option value="lahore">Lahore</option>
                     <option value="karachi">Karachi</option>
                   </select>
+                  {formErrors.location && <p className="form-error">{formErrors.location}</p>}
                 </div>
 
               </div>
@@ -139,13 +217,17 @@ function PopupSection({ popup, title = null, img = null }) {
               <div className="form-group full-width">
                 <label className="form-label">Message</label>
                 <textarea className="form-textarea" name="message" placeholder="Briefly describe your need or question…"
-                  required value={formData.message} onChange={handleChange} ></textarea>
+                  value={formData.message} onChange={handleChange} ></textarea>
+                {formErrors.message && <p className="form-error">{formErrors.message}</p>}
               </div>
 
-              {img == "facilities" ? "" : <div className='form-row checkbox_main'>
-                <input type="checkbox" name="gdprConsent" required />
-                <p>I consent to the collection and processing of my personal data in accordance with </p>
-                <a href="/privacy-policy" target="_blank" rel="noopener noreferrer">Sky47’s Privacy Policy.</a>
+              {img == "facilities" ? "" : <div className="privacy_checkbox_main">
+                <div className='form-row checkbox_main'>
+                  <input type="checkbox" name="gdprConsent" checked={formData.gdprConsent} onChange={(e) => setFormData({ ...formData, gdprConsent: e.target.checked })} />
+                  <p>I consent to the collection and processing of my personal data in accordance with </p>
+                  <a href="/privacy-policy" target="_blank" rel="noopener noreferrer">Sky47’s Privacy Policy.</a>
+                </div>
+                {formErrors.gdprConsent && <p className="form-error">{formErrors.gdprConsent}</p>}
               </div>}
 
               <button type="submit" className="submit-button submit-btn" disabled={loading}>
