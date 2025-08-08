@@ -40,23 +40,45 @@ function ContactUs() {
   const validateForm = () => {
     const errors = {};
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    const phoneRegex = /^\+?\d{10,15}$/;
+    const phoneRegex = /^\+\d{10,15}$/;
 
-    if (!formData.name.trim()) errors.name = "Name is required.";
+    const specialCharRegex = /[^a-zA-Z0-9\s]/;
+
+    const hasSpecialChar = (value) => specialCharRegex.test(value);
+
+    if (!formData.name.trim()) {
+      errors.name = "Name is required.";
+    } else if (hasSpecialChar(formData.name)) {
+      errors.name = "Special characters are not allowed.";
+    }
+
+    // Phone
     if (!formData.phone.trim()) {
       errors.phone = "Phone is required.";
     } else if (!phoneRegex.test(formData.phone)) {
-      errors.phone = "Invalid phone number.";
+      errors.phone = "Please start with '+', include country code and add 10 to 15 numbers.";
     }
 
+    // Email
     if (!formData.email.trim()) {
       errors.email = "Email is required.";
     } else if (!emailRegex.test(formData.email)) {
       errors.email = "Invalid email format.";
     }
 
-    if (!formData.service) errors.service = "Please select a service.";
-    if (!formData.message.trim()) errors.message = "Message is required.";
+    // Service
+    if (!formData.service) {
+      errors.service = "Please select a service.";
+    } else if (hasSpecialChar(formData.service)) {
+      errors.service = "Special characters are not allowed.";
+    }
+
+    // Message
+    if (!formData.message.trim()) {
+      errors.message = "Message is required.";
+    } else if (hasSpecialChar(formData.message)) {
+      errors.message = "Special characters are not allowed.";
+    }
 
     setFormErrors(errors);
     return Object.keys(errors).length === 0;

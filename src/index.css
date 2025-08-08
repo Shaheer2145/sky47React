@@ -42,6 +42,32 @@ select {
     background-image: none;
 }
 
+.back_to_top {
+    position: fixed;
+    bottom: 7%;
+    right: 2.5%;
+    background: #FEFEFED9;
+    border-image-slice: 1;
+    backdrop-filter: blur(5.2px);
+    -webkit-backdrop-filter: blur(5.2px);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05) inset, 0px -4px 8px rgba(0, 0, 0, 0.05) inset, 0px 6px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(40, 168, 224, 0.60);
+    padding: 12px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+.back_to_top svg {
+    transform: rotate(270deg);
+}
+
+.back_to_top_services {
+    bottom: 14%;
+}
+
 .dark_theme .form-select,
 .light_theme .form-select {
     background-image: url(https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/dropdown_arrow2-512.png);
@@ -1371,7 +1397,7 @@ body.dark_theme .services_sec .tab-indicator {
     border: 1px solid rgba(40, 168, 224, 0.30);
     flex-shrink: 0;
     box-sizing: border-box;
-    height: 265px;
+    height: 285px;
     width: 408px;
     margin-right: 20px;
 }
@@ -1816,7 +1842,6 @@ body.dark_theme .tooltip_text h3 {
 
 .contact_section .tooltip_text .status {
     margin: 0;
-    font-family: 'Montserrat', 'sans-serif';
     font-size: 15px;
     color: rgba(0, 0, 0, 1);
     font-weight: 400;
@@ -2333,6 +2358,7 @@ body.dark_theme .map_button {
 .about_largest_ai_sec {
     padding-top: 100px;
 }
+
 video {
     cursor: pointer;
 }
@@ -3285,8 +3311,8 @@ body.dark_theme .what_we_stand_for .service-card:hover {
 
 .services_post_btn_floating a.white_btn {
     position: fixed;
-    bottom: 90px;
-    right: 50px;
+    bottom: 7%;
+    right: 2.5%;
     z-index: 999;
 }
 
@@ -3685,7 +3711,7 @@ body.dark_theme .more-section .section-subtitle {
     position: absolute;
     bottom: 7px;
     left: 8px;
-    width: 295px;
+    width: 79%;
     height: 70px;
     background: linear-gradient(0deg, rgba(176, 176, 176, 0.05), rgba(176, 176, 176, 0.05)), linear-gradient(90deg, rgba(40, 168, 224, 0.3) 0%, rgba(40, 179, 75, 0.3) 100%);
     border-radius: 24px;
@@ -4203,11 +4229,6 @@ form.filter_job_main .filter_right {
         width: 100%;
         max-width: 433px;
     }
-
-    .person-info {
-        width: calc(100% - 26px);
-        max-width: 408px;
-    }
 }
 
 @media (max-width: 1780px) {
@@ -4215,6 +4236,10 @@ form.filter_job_main .filter_right {
     .contact_section .contact_wrapper,
     .creativity-section {
         width: 90%;
+    }
+
+    .hero-container {
+        max-width: 90%;
     }
 
     .header_content {
@@ -4270,7 +4295,27 @@ form.filter_job_main .filter_right {
     }
 }
 
+@media (max-width: 1700px) {
+    .person-info {
+        width: 75%;
+        left: 13px;
+    }
+}
+
 @media (max-width: 1540px) {
+    .person-info {
+        width: 82%;
+        left: 7px;
+    }
+
+    .people-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .person-card {
+        height: 465px;
+    }
+
     .what_we_stand_for_container {
         width: 80%;
     }
@@ -4392,6 +4437,12 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 1440px) {
+    .person-info {
+        width: 75%;
+        left: 20px;
+        bottom: 14px;
+    }
+
     .people-grid {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -4466,9 +4517,26 @@ form.filter_job_main .filter_right {
 
 }
 
+@media (max-width: 1366px) {
+    .person-info {
+        left: 17px;
+        bottom: 14px;
+        gap: 0px;
+    }
+}
+
 @media (max-width: 1281px) {
-    .nav_logo {
-        /* width: 37%; */
+    .people-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .person-card {
+        height: 600px;
+        max-width: 100%;
+    }
+
+    .person-info {
+        width: 83%;
     }
 
     .sky47-card-container {
@@ -4723,6 +4791,10 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width:1152px) {
+    .person-info {
+        width: 80%;
+    }
+
     .people-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -4814,6 +4886,18 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width:1025px) {
+    .person-card {
+        height: 485px;
+        max-width: 96%;
+        left: 15px;
+    }
+
+    .person-info {
+        width: 75%;
+        max-width: 100%;
+        left: 24px;
+    }
+
     .popup_main {
         width: 90%;
         padding: 0px !important;
@@ -4934,10 +5018,6 @@ form.filter_job_main .filter_right {
 
     .people-grid {
         gap: 45px 0px;
-    }
-
-    .person-card {
-        left: 15px;
     }
 
     .people-section {
@@ -5411,11 +5491,6 @@ form.filter_job_main .filter_right {
     .foot_about_col ul.contact_info li:nth-last-child(1) a svg {
         height: 25px;
         width: 25px;
-    }
-
-    .person-info {
-        width: 80%;
-        max-width: 408px;
     }
 
     form.filter_job_main input,
@@ -5904,12 +5979,18 @@ form.filter_job_main .filter_right {
     }
 
     .person-name {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .person-title {
-        font-size: 14px;
-        line-height: 20px;
+        font-size: 13px;
+        line-height: 18px;
+    }
+
+    .linkedin-icon {
+        top: 40px;
+        width: 25px;
+        height: 25px;
     }
 
     .more-section {
@@ -6347,6 +6428,8 @@ form.filter_job_main .filter_right {
 
     nav.header_nav ul {
         gap: 0px;
+        justify-content: flex-start;
+        padding-top: 32%;
     }
 
     .hero_content p {
@@ -6774,7 +6857,7 @@ form.filter_job_main .filter_right {
     }
 
     .linkedin-icon {
-        top: 22px;
+        top: 51px;
         right: 22px;
     }
 
@@ -6800,7 +6883,7 @@ form.filter_job_main .filter_right {
     }
 
     .person-name {
-        font-size: 18px;
+        font-size: 14px;
     }
 
     .person-title {
@@ -6836,6 +6919,7 @@ form.filter_job_main .filter_right {
 
     .sky47-card {
         padding: 24px;
+        height: auto;
     }
 
     .sky47-card h3 {
@@ -7377,6 +7461,9 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 320px) {
+    .person-info {
+        width: 75%;
+    }
     .hero_sec {
         min-height: 100vh;
     }

@@ -24,6 +24,7 @@ const OurPartnerSection = () => {
                         <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Orient7777.png" className="logo_img" alt="Orient-Energy" />
                         <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/ORR8888.png" className="logo_img" alt="ORRDC" />
                         <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/reon.png" className="logo_img" alt="RE2" />
+                        <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/image-1.jpg" className="logo_img" alt="M" />
                         {/* Repeat logos for loop effect  */}
                     </div>
                     <div className="logo_slider">
@@ -44,6 +45,7 @@ const OurPartnerSection = () => {
                         <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Orient7777.png" className="logo_img" alt="Orient-Energy" />
                         <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/ORR8888.png" className="logo_img" alt="ORRDC" />
                         <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/reon.png" className="logo_img" alt="RE2" />
+                        <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/image-1.jpg" className="logo_img" alt="M" />
                     </div>
                 </div>
             </div>

@@ -60,7 +60,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
         <section className="services_sec services_sec_post_page">
             <div className="service_page_slide_main" id="sky47_space">
                 <h4 className="head">Sky47 Space</h4>
-                <p className="para">We deliver secure, flexible, and high availability solutions to meet the evolving demands of enterprises, hyperscalers, and AI innovators.</p>
+                <p className="para">High density, Tier II/IVI certified colocation solutions built for enterprise scale, hyperscaler needs, and AI workloads.</p>
                 <div className="swiper mySwiper1">
                     <div className="swiper-wrapper">
                         {sliderData
@@ -90,7 +90,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
 
             <div className="service_page_slide_main" id="sky47_cloud">
                 <h4 className="head">Sky47 Cloud</h4>
-                <p className="para">We deliver secure, flexible, and high availability solutions to meet the evolving demands of enterprises, hyperscalers, and AI innovators.</p>
+                <p className="para">Scalable cloud native compute, storage, and container services hosted locally with full compliance and control.</p>
                 <div className="swiper mySwiper2">
                     <div className="swiper-wrapper">
                         {sliderData
@@ -120,7 +120,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
 
             <div className="service_page_slide_main" id="sky47_secure">
                 <h4 className="head">Sky47 Secure</h4>
-                <p className="para">We deliver secure, flexible, and high availability solutions to meet the evolving demands of enterprises, hyperscalers, and AI innovators.</p>
+                <p className="para">Layered physical and digital security with 24/7 monitoring, access control, and real time threat detection.</p>
                 <div className="swiper mySwiper3">
                     <div className="swiper-wrapper">
                         {sliderData
@@ -150,7 +150,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
 
             <div className="service_page_slide_main" id="sky47_manage">
                 <h4 className="head">Sky47 Manage</h4>
-                <p className="para">We deliver secure, flexible, and high availability solutions to meet the evolving demands of enterprises, hyperscalers, and AI innovators.</p>
+                <p className="para">Reliable managed services, including smart hands, monitoring, and end-to-end infrastructure operations support.</p>
                 <div className="swiper mySwiper4">
                     <div className="swiper-wrapper">
                         {sliderData

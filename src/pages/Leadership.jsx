@@ -126,6 +126,18 @@ function Leadership() {
                         </div>
                     </div>
 
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Brig-Rashid-Mehmood-Malik-Retd.png')" }}>
+                        <div className="person-info">
+                            <div className="linkedin-icon">
+                                <a href="#" target="_blank">
+                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                </a>
+                            </div>
+                            <h3 className="person-name">Brig Rashid Mehmood Malik (Retd)</h3>
+                            <p className="person-title">Head Admin & Security</p>
+                        </div>
+                    </div>
+
                     <div className="person-card" style={{ backgroundImage: "url('https://sky47b.activ8.digital/wp-content/uploads/2025/07/ali-raza.png')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">

@@ -26,6 +26,13 @@ function Careers() {
             salary: '04 - 06 Years',
             location: 'Karachi, Pakistan',
             apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-manager-cloud-products-activity-7356203360342962178-Meef?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADOKL6sBcgbeaZ9K8P7wLjtlklTwqJ0FuDw',
+        },
+        {
+            title: '𝗦𝗲𝗻𝗶𝗼𝗿 𝗘𝘅𝗲𝗰𝘂𝘁𝗶𝘃𝗲 𝗣𝗿𝗼𝗰𝘂𝗿𝗲𝗺𝗲𝗻𝘁',
+            type: 'Full time',
+            salary: '03 - 05+ Years',
+            location: 'Karachi, Pakistan',
+            apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-%F0%9D%97%A6%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BF-%F0%9D%97%98%F0%9D%98%85%F0%9D%97%B2%F0%9D%97%B0%F0%9D%98%82%F0%9D%98%81-activity-7358354812582735873-SPD8?utm_source=share&utm_medium=member_desktop&rcm=ACoAACEbIj4BXDdaa2BzJ_lMqjnv_FITM_i4-oU',
         }
     ];
 

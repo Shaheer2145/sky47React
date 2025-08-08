@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import useSWR from 'swr';
 
 const OurFacilitiesTabSection = () => {
@@ -7,6 +7,7 @@ const OurFacilitiesTabSection = () => {
     const [activeTab, setActiveTab] = React.useState(0);
     const [playingVideos, setPlayingVideos] = React.useState({});
     const [showVideo, setShowVideo] = React.useState(false);
+    const [selectedImage, setSelectedImage] = useState(null);
 
     const handleTabClick = (tabIndex) => {
         if (tabIndex === 0) {
@@ -203,11 +204,10 @@ const OurFacilitiesTabSection = () => {
                                             className="hover-video"
                                             muted
                                             playsInline
-                                            onMouseEnter={(e) => e.target.play()}
-                                            onMouseLeave={(e) => {
-                                                e.target.pause();
-                                                e.target.currentTime = 0;
-                                            }}
+                                            autoPlay
+                                            loop
+                                            preload="auto"
+                                            controls
                                         >
                                             <source src={img.src} type="video/mp4" />
                                             Your browser does not support the video tag.
@@ -220,13 +220,49 @@ const OurFacilitiesTabSection = () => {
                                     key={iidx}
                                     className={`grid-item ${iidx === 0 ? "large-left" : iidx === 5 ? "large-right" : iidx < 3 ? "small-top-right" : "small-bottom-left"}`}
                                 >
-                                    <img src={img.src} alt="Facility Image" />
+                                    <img src={img.src} alt="Facility Image" onClick={() => setSelectedImage(img.src)} style={{ cursor: "pointer" }} />
                                 </div>
                             );
                         })}
                     </div>
                 </div>
             ))}
+            {/* Fullscreen Image Modal */}
+            {selectedImage && (
+                <div className="fullscreen-modal" onClick={() => setSelectedImage(null)}>
+                    <span className="close-btn" onClick={() => setSelectedImage(null)}>×</span>
+                    <img src={selectedImage} alt="Full View" className="fullscreen-image" />
+                </div>
+            )}
+
+            {/* Styles */}
+            <style>{`
+                .fullscreen-modal {
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0,0,0,0.9);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 9999;
+                }
+                .fullscreen-image {
+                    max-width: 90%;
+                    max-height: 90%;
+                    border-radius: 10px;
+                }
+                .close-btn {
+                    position: absolute;
+                    top: 20px;
+                    right: 30px;
+                    font-size: 40px;
+                    color: white;
+                    cursor: pointer;
+                }
+            `}</style>
         </div>
     );
 };
