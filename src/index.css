@@ -9,7 +9,7 @@ h6 {
 }
 
 p {
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'Manrope', 'sans-serif';
 }
 
 .gradient_text {
@@ -871,7 +871,7 @@ a.white_btn.white_btn_active:hover svg rect {
 /* ==== Dark Hero section style start ==== */
 .hero_sec {
     overflow: hidden;
-    min-height: 100vh;
+    min-height: 85vh;
     position: relative;
     display: flex;
     justify-content: center;
@@ -4273,10 +4273,10 @@ form.filter_job_main .filter_right {
         padding: 0 30px;
     }
 
-    .hero_content h1 {
+    /* .hero_content h1 {
         font-size: 70px;
         line-height: 80px;
-    }
+    } */
 
     .hero_content p,
     .services_sec .services_sec_head p {
@@ -4385,10 +4385,10 @@ form.filter_job_main .filter_right {
         transform: translateX(47px);
     }
 
-    .hero_content h1 {
+    /* .hero_content h1 {
         font-size: 60px;
         line-height: 70px;
-    }
+    } */
 
     .hero_content p,
     .services_sec .services_sec_head p {
@@ -4619,11 +4619,11 @@ form.filter_job_main .filter_right {
     .hero-container {
         max-width: 100%;
     }
-
+/* 
     .hero_content h1 {
         font-size: 50px;
         line-height: 60px;
-    }
+    } */
 
     .counters_section {
         width: 100%;
@@ -4803,10 +4803,10 @@ form.filter_job_main .filter_right {
         margin-top: 0px;
     }
 
-    .hero_content h1 {
+    /* .hero_content h1 {
         font-size: 40px;
         line-height: 45px;
-    }
+    } */
 
     body.dark_theme .services_sec .tabs {
         width: 60%;
@@ -4865,6 +4865,11 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width:1025px) {
+    .services_sec .swiper-slide svg {
+        width: 50px;
+        height: 50px;
+    }
+
     .what_we_stand_for .card-description {
         font-size: 14px;
     }
@@ -6417,6 +6422,15 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 480px) {
+
+    .what_we_stand_for {
+        margin-bottom: 30px;
+    }
+
+    .what_we_stand_for .cards-container {
+        gap: 14px;
+    }
+
     .contact-main-container {
         padding-top: 0px;
     }
@@ -6437,8 +6451,8 @@ form.filter_job_main .filter_right {
 
     nav.header_nav ul {
         gap: 0px;
-        justify-content: flex-start;
-        padding-top: 32%;
+        justify-content: center;
+        /* padding-top: 32%; */
     }
 
     .hero_content p {
@@ -6629,11 +6643,11 @@ form.filter_job_main .filter_right {
     }
 
     .facilities .card {
-        padding: 20px;
-        gap: 10px;
+        padding: 4px 20px;
+        gap: 4px;
         width: 88%;
         margin: 0 auto;
-        min-height: 230px;
+        min-height: auto;
     }
 
     .Modal_main .talkto_our_experts_popup .submit-button {
@@ -6761,8 +6775,13 @@ form.filter_job_main .filter_right {
     }
 
     .accordion-header {
-        padding: 14px 16px;
+        padding: 14px 53px 14px 16px;
         font-size: 14px;
+    }
+
+    .accordion-header span.accordion-icon {
+        position: absolute;
+        right: 16px;
     }
 
     .accordion-content.active {
@@ -7029,6 +7048,7 @@ form.filter_job_main .filter_right {
 
     section.about_future_data_sec {
         margin-top: -25%;
+        width: 95%;
     }
 
     nav.header_nav ul li a {
@@ -7332,7 +7352,7 @@ form.filter_job_main .filter_right {
     }
 
     .contact_section a.green_btn {
-        width: 83%;
+        width: 100%;
         font-size: 14px;
     }
 
