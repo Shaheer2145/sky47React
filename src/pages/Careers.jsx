@@ -28,7 +28,7 @@ function Careers() {
             apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-manager-cloud-products-activity-7356203360342962178-Meef?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADOKL6sBcgbeaZ9K8P7wLjtlklTwqJ0FuDw',
         },
         {
-            title: '𝗦𝗲𝗻𝗶𝗼𝗿 𝗘𝘅𝗲𝗰𝘂𝘁𝗶𝘃𝗲 𝗣𝗿𝗼𝗰𝘂𝗿𝗲𝗺𝗲𝗻𝘁',
+            title: 'Senior Executive Procurement',
             type: 'Full time',
             salary: '03 - 05+ Years',
             location: 'Karachi, Pakistan',
@@ -126,58 +126,66 @@ function Careers() {
             </div>
 
             {/* why choose us section start  */}
-            <section className="sky47-join-wrapper">
-                <h2 className="sky47-join-heading">Why Join Sky47?</h2>
-
-                <div className="sky47-card-container">
-                    <div className="sky47-card">
-                        <div className="frame-group-wrapper">
-                            <div className="frame-group">
-                                <div className="frame-ellipse"></div>
-                                <div className="frame-div"></div>
-                                <div className="frame-ellipse-2"></div>
-                            </div>
-                        </div>
-                        <h3>Make an Impact</h3>
-                        <p>Shape the future of AI, cloud, and digital infrastructure. Your work will drive real change at a national scale.</p>
+            <div className="what_we_stand_for sky47-join-wrapper">
+                <div className="what_we_stand_for_container">
+                    <div className="content-header">
+                        <h1 className="main-heading">Why Join Sky47?</h1>
                     </div>
+                    <div className="cards-container">
+                        <div className="service-card">
+                            <div className="frame-group-wrapper">
+                                <div className="frame-group">
+                                    <div className="frame-ellipse"></div>
+                                    <div className="frame-div"></div>
+                                    <div className="frame-ellipse-2"></div>
+                                </div>
+                            </div>
+                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Make-An-Impact.png" alt="Elastic Compute" className="card-icon" />
+                            <h3 className="card-title">Make an Impact</h3>
+                            <p className="card-description">Shape the future of AI, cloud, and digital infrastructure. Your work will drive real change at a national scale.</p>
+                        </div>
 
-                    <div className="sky47-card">
-                        <div className="frame-group-wrapper">
-                            <div className="frame-group">
-                                <div className="frame-ellipse"></div>
-                                <div className="frame-div"></div>
-                                <div className="frame-ellipse-2"></div>
+                        <div className="service-card">
+                            <div className="frame-group-wrapper">
+                                <div className="frame-group">
+                                    <div className="frame-ellipse"></div>
+                                    <div className="frame-div"></div>
+                                    <div className="frame-ellipse-2"></div>
+                                </div>
                             </div>
+                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Lead-From-Day-One.png" alt="Virtual Networking" className="card-icon" />
+                            <h3 className="card-title">Lead from Day One</h3>
+                            <p className="card-description">Take full ownership from day one drive solutions and deliver impact where it counts.</p>
                         </div>
-                        <h3>Lead from Day One</h3>
-                        <p>Take full ownership from day one drive solutions and deliver impact where it counts.</p>
-                    </div>
 
-                    <div className="sky47-card">
-                        <div className="frame-group-wrapper">
-                            <div className="frame-group">
-                                <div className="frame-ellipse"></div>
-                                <div className="frame-div"></div>
-                                <div className="frame-ellipse-2"></div>
+                        <div className="service-card">
+                            <div className="frame-group-wrapper">
+                                <div className="frame-group">
+                                    <div className="frame-ellipse"></div>
+                                    <div className="frame-div"></div>
+                                    <div className="frame-ellipse-2"></div>
+                                </div>
                             </div>
+                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Collaborate-with-Experts.png" alt="High-Performance Storage" className="card-icon" />
+                            <h3 className="card-title">Collaborate with Experts</h3>
+                            <p className="card-description">Work alongside top engineers, designers, and strategists solving complex problems.</p>
                         </div>
-                        <h3>Collaborate with Experts</h3>
-                        <p>Work alongside top engineers, designers, and strategists solving complex problems.</p>
-                    </div>
-                    <div className="sky47-card">
-                        <div className="frame-group-wrapper">
-                            <div className="frame-group">
-                                <div className="frame-ellipse"></div>
-                                <div className="frame-div"></div>
-                                <div className="frame-ellipse-2"></div>
+
+                        <div className="service-card">
+                            <div className="frame-group-wrapper">
+                                <div className="frame-group">
+                                    <div className="frame-ellipse"></div>
+                                    <div className="frame-div"></div>
+                                    <div className="frame-ellipse-2"></div>
+                                </div>
                             </div>
+                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Growth-With-US.png" alt="Container-Ready Architecture" className="card-icon" />
+                            <h3 className="card-title">Grow with Us</h3>
+                            <p className="card-description">We’re scaling fast. So will your responsibilities, skills, and career.</p>
                         </div>
-                        <h3>Grow with Us</h3>
-                        <p>We’re scaling fast. So will your responsibilities, skills, and career.</p>
                     </div>
                 </div>
-            </section>
+            </div>
 
             {/* There is no more section start  */}
             <div className="more-section">

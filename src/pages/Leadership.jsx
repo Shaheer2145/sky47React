@@ -61,7 +61,7 @@ function Leadership() {
                                     <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
-                            <h3 className="person-name">Brig Syed Imran Akhtar</h3>
+                            <h3 className="person-name">Brig Dr Syed Imran Akhtar (retd)</h3>
                             <p className="person-title">Company Secretary</p>
                         </div>
                     </div>

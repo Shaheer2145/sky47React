@@ -1400,6 +1400,9 @@ body.dark_theme .services_sec .tab-indicator {
     height: 285px;
     width: 408px;
     margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .about_future_data_sec .swiper-slide {
@@ -1508,6 +1511,7 @@ body.dark_theme .services_sec .swiper-slide p {
 .services_sec .swiper-slide p {
     font-size: 16px;
     font-weight: 400;
+    margin-bottom: 0px;
 }
 
 .box_content_right {
@@ -1880,7 +1884,7 @@ body.dark_theme .map_button {
 
 /* ==== Dark Contact Us page Contact Details Section Style Start ==== */
 .contact-container {
-    width: 634px;
+    width: 50%;
     height: auto;
     min-height: 332.6px;
     padding-top: 20px;
@@ -1888,6 +1892,7 @@ body.dark_theme .map_button {
     display: flex;
     flex-direction: column;
     gap: 48px;
+    box-sizing: border-box;
 }
 
 .contact-header {
@@ -1993,35 +1998,29 @@ body.dark_theme .map_button {
 /* Main Container for Contact Section */
 .contact-main-container {
     display: flex;
-    width: 100%;
-    max-width: 1500px;
+    width: 1565px;
     margin: 0 auto;
     gap: 40px;
-    padding: 60px 150px;
+    padding: 60px 0px;
     box-sizing: border-box;
     justify-content: center;
-
 }
 
 /* Left Section - Contact Details */
 .contact-main-container .contact-container {
-    flex: 0 0 55%;
     padding-right: 20px;
 }
 
 /* Right Section - Contact Form */
 .contact-main-container .form-container {
-    flex: 0 0 50%;
     padding-left: 20px;
 }
 
 
 .contactus_page_detail_sec .form-container {
     position: relative;
-    width: 45%;
-    max-width: 100%;
+    width: 50%;
     background: #fff;
-    /* Or transparent if needed */
     border-radius: 32px;
     padding: 50px 70px;
     display: flex;
@@ -2032,6 +2031,10 @@ body.dark_theme .map_button {
     backdrop-filter: blur(300px);
     z-index: 1;
     overflow: hidden;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
 }
 
 
@@ -2050,11 +2053,6 @@ body.dark_theme .map_button {
     z-index: -1;
 }
 
-.contactus_page_detail_sec .form-container {
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-}
 
 .dark_theme .contactus_page_detail_sec .form-container {
     background: linear-gradient(90deg, rgba(40, 179, 75, 0.15) 0%, rgba(40, 168, 224, 0.15) 100%);
@@ -2225,7 +2223,7 @@ body.dark_theme .map_button {
 
 /* ==== Dark Contact us Page Faqs Section ==== */
 .faqs-container {
-    width: 1500px;
+    width: 1565px;
     height: auto;
     min-height: 400px;
     margin: 0 auto;
@@ -3014,7 +3012,7 @@ body.dark_theme .main-heading {
 }
 
 .what_we_stand_for_container {
-    width: 1654px;
+    width: 1565px;
     margin: 0 auto;
 }
 
@@ -3043,12 +3041,15 @@ body.dark_theme .main-heading {
 }
 
 .what_we_stand_for .service-card {
-    width: 19%;
+    width: 19.5%;
     height: 240px;
     padding: 32px;
     border-radius: 24px;
     border: 1px solid transparent;
     transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .what_we_stand_for .card-icon {
@@ -3071,7 +3072,7 @@ body.dark_theme .main-heading {
     font-weight: 400;
     font-size: 16px;
     line-height: 150%;
-    color: #666666;
+    margin-bottom: 0px;
 }
 
 .what_we_stand_for .cta-button {
@@ -3313,7 +3314,7 @@ body.dark_theme .what_we_stand_for .service-card:hover {
     position: fixed;
     bottom: 7%;
     right: 2.5%;
-    z-index: 999;
+    z-index: 99;
 }
 
 body.dark_theme .service_page_slide_main h4,
@@ -3461,12 +3462,13 @@ body.dark_theme .our-open-roles .role-details span {
 }
 
 /* ==== Dark Careers Page Why Choose Us Sections Style Start ==== */
+.sky47-join-wrapper .main-heading {
+    text-align: left;
+    padding-left: 15px;
+}
+
 .sky47-join-wrapper {
-    max-width: 1920px;
-    width: 100%;
-    padding: 66px 215px;
-    box-sizing: border-box;
-    margin: 0 auto;
+    padding: 0px 0px 80px;
 }
 
 
@@ -3604,7 +3606,7 @@ body.dark_theme .sky47-card-container .sky47-card .frame-ellipse-2 {
 }
 
 .more_container {
-    width: 80%;
+    width: 1565px;
     margin: 0 auto;
     display: flex;
     align-items: center;
@@ -3731,6 +3733,7 @@ body.dark_theme .more-section .section-subtitle {
     font-weight: 600;
     color: #FFFFFF;
     margin: 0;
+    padding-right: 10px;
 }
 
 .person-title {
@@ -3884,6 +3887,7 @@ body.dark_theme .facilities .tab-container {
     transition: transform 0.3s ease;
     position: relative;
     margin-bottom: 15px;
+    justify-content: center;
 }
 
 .book_a_tour_sec {
@@ -3967,6 +3971,7 @@ body.dark_theme .facilities .cards-container .frame-ellipse-2 {
     font-size: 19px;
     line-height: 100%;
     margin-bottom: 16px;
+    white-space: nowrap;
 }
 
 .facilities .card-text {
@@ -3974,6 +3979,7 @@ body.dark_theme .facilities .cards-container .frame-ellipse-2 {
     font-weight: 400;
     font-size: 16px;
     line-height: 22px;
+    margin-bottom: 0px;
 }
 
 .dark_theme .facilities .card-text,
@@ -4207,7 +4213,7 @@ form.filter_job_main .filter_right {
     }
 
     .counters_section .card-wrapper {
-        gap: 27px;
+        gap: 35px;
     }
 
     .counters_section .card-content h3 {
@@ -4215,8 +4221,6 @@ form.filter_job_main .filter_right {
     }
 
     .faqs-container {
-        width: 100%;
-        max-width: 1400px;
         padding: 40px 20px;
     }
 
@@ -4234,8 +4238,18 @@ form.filter_job_main .filter_right {
 @media (max-width: 1780px) {
 
     .contact_section .contact_wrapper,
-    .creativity-section {
+    .creativity-section,
+    .contact-main-container,
+    .faqs-container, .more_container {
         width: 90%;
+    }
+
+    .contactus_page_detail_sec .form-container {
+        width: 65%;
+    }
+
+    .contact-container {
+        width: 35%;
     }
 
     .hero-container {
@@ -4303,6 +4317,10 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 1540px) {
+    .facilities .card {
+        width: auto;
+    }
+
     .person-info {
         width: 82%;
         left: 7px;
@@ -4365,10 +4383,6 @@ form.filter_job_main .filter_right {
         line-height: 24px;
     }
 
-    .services_sec .tab-btn {
-        font-size: 14px !important;
-    }
-
     .hero_content p {
         margin-bottom: 25px;
     }
@@ -4377,7 +4391,9 @@ form.filter_job_main .filter_right {
     .about_content_wrapper h2.main_heading,
     .services_sec .services_sec_head h2,
     .contact_section .contact_column_left h2,
-    .our_team_sec h2.main-heading {
+    .our_team_sec h2.main-heading,
+    .what_we_stand_for .main-heading,
+    .scalable_secure_section .hero-title {
         font-size: 30px;
     }
 
@@ -4388,7 +4404,8 @@ form.filter_job_main .filter_right {
     .about_content_wrapper h3.sub_heading,
     .services_sec .swiper-slide h4,
     .contact_section h3.contact_subtitle,
-    h5.footer_title {
+    h5.footer_title,
+    .what_we_stand_for .card-title {
         font-size: 16px;
     }
 
@@ -4399,10 +4416,6 @@ form.filter_job_main .filter_right {
     a.white_btn svg {
         height: 17px;
         width: 17px;
-    }
-
-    .contact_section a.green_btn {
-        font-size: 14px;
     }
 
     .about_largest_ai_sec .largest_ai_col,
@@ -4434,6 +4447,7 @@ form.filter_job_main .filter_right {
     body.light_theme .services_sec .tab-btn {
         padding: 15px 10px;
     }
+
 }
 
 @media (max-width: 1440px) {
@@ -4445,10 +4459,6 @@ form.filter_job_main .filter_right {
 
     .people-grid {
         grid-template-columns: repeat(3, 1fr);
-    }
-
-    .more-section {
-        padding: 32px 100px;
     }
 
     .section-title {
@@ -4476,7 +4486,8 @@ form.filter_job_main .filter_right {
         height: 250px;
     }
 
-    .services_sec .box_img_left {
+    .services_sec .box_img_left,
+    .what_we_stand_for .card-icon {
         width: 45px;
         height: 45px;
     }
@@ -4507,14 +4518,6 @@ form.filter_job_main .filter_right {
         font-size: 16px;
     }
 
-    .sky47-join-wrapper {
-        max-width: 100%;
-        width: 95%;
-        padding: 32px 0px;
-        box-sizing: border-box;
-        margin: 0 auto;
-    }
-
 }
 
 @media (max-width: 1366px) {
@@ -4526,6 +4529,7 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 1281px) {
+
     .people-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -4544,8 +4548,20 @@ form.filter_job_main .filter_right {
         justify-content: center;
     }
 
-    .creativity-section {
+    .creativity-section,
+    .contact-main-container,
+    .faqs-container, .more_container {
         padding: 50px 30px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-main-container {
+        flex-direction: column;
+    }
+
+    .contact-container,
+    .contactus_page_detail_sec .form-container {
         width: 100%;
     }
 
@@ -4605,11 +4621,6 @@ form.filter_job_main .filter_right {
         font-size: 30px;
     }
 
-    .counters_section .card p {
-        font-size: 16px;
-        line-height: 22px;
-    }
-
     .counters_section .card img {
         width: 45px;
         height: 45px;
@@ -4617,6 +4628,10 @@ form.filter_job_main .filter_right {
 
     .what_we_stand_for {
         padding: 80px 0px 10px 0px;
+    }
+
+    .sky47-join-wrapper {
+        padding: 0px 0px 80px;
     }
 
     .what_we_stand_for .service-card {
@@ -4634,18 +4649,6 @@ form.filter_job_main .filter_right {
         width: 15px;
     }
 
-    a.white_btn,
-    .about_content_wrapper p.about_description {
-        font-size: 12px;
-    }
-
-    section.partner_section h2.logo_heading,
-    .about_content_wrapper h2.main_heading,
-    .services_sec .services_sec_head h2,
-    .contact_section .contact_column_left h2,
-    .our_team_sec h2.main-heading {
-        font-size: 25px;
-    }
 
     .behind_text {
         font-size: 14px;
@@ -4656,23 +4659,8 @@ form.filter_job_main .filter_right {
         height: 500px;
     }
 
-    .about_content_wrapper h3.sub_heading,
-    .services_sec .swiper-slide h4,
-    .contact_section h3.contact_subtitle,
-    h5.footer_title {
-        font-size: 14px;
-    }
-
-    .services_sec .swiper-slide p {
-        font-size: 12px;
-    }
-
     .services_sec .services_sec_head {
         margin: 0 auto 30px;
-    }
-
-    .services_sec .tab-btn {
-        font-size: 12px !important;
     }
 
     body.dark_theme .services_sec .tab-btn {
@@ -4689,10 +4677,6 @@ form.filter_job_main .filter_right {
 
     .services_sec {
         min-height: 480px;
-    }
-
-    .contact_section a.green_btn {
-        font-size: 12px;
     }
 
     .contact_section a.green_btn {
@@ -4771,10 +4755,6 @@ form.filter_job_main .filter_right {
         font-size: 12px;
     }
 
-    body.light_theme .services_sec .tab-btn {
-        padding: 10px 10px;
-    }
-
     .contact_section .contact_wrapper {
         width: 100%;
     }
@@ -4791,6 +4771,10 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width:1152px) {
+    .facilities .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .person-info {
         width: 80%;
     }
@@ -4810,14 +4794,6 @@ form.filter_job_main .filter_right {
         line-height: 45px;
     }
 
-    section.partner_section h2.logo_heading,
-    .about_content_wrapper h2.main_heading,
-    .services_sec .services_sec_head h2,
-    .contact_section .contact_column_left h2,
-    .our_team_sec h2.main-heading {
-        font-size: 20px;
-    }
-
     body.dark_theme .services_sec .tabs {
         width: 60%;
     }
@@ -4825,17 +4801,6 @@ form.filter_job_main .filter_right {
     body.dark_theme .services_sec .tab-indicator {
         left: 14px;
         width: 29.5%;
-    }
-
-    .about_content_wrapper h3.sub_heading,
-    .services_sec .swiper-slide h4,
-    .contact_section h3.contact_subtitle,
-    h5.footer_title {
-        font-size: 12px;
-    }
-
-    .services_sec .swiper-slide p {
-        font-size: 11px;
     }
 
     .services_sec .swiper-slide:hover {
@@ -4886,6 +4851,10 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width:1025px) {
+    .what_we_stand_for .card-description {
+        font-size: 14px;
+    }
+
     .person-card {
         height: 485px;
         max-width: 96%;
@@ -4987,10 +4956,6 @@ form.filter_job_main .filter_right {
         padding: 7px 15px 7px 15px;
     }
 
-    .sky47-join-wrapper {
-        padding: 66px 30px;
-    }
-
     .sky47-card {
         width: 31%;
         padding: 25px;
@@ -5006,7 +4971,7 @@ form.filter_job_main .filter_right {
     }
 
     .our-open-roles .section-title {
-        font-size: 40px;
+        font-size: 30px;
         line-height: 40px;
     }
 
@@ -5027,6 +4992,9 @@ form.filter_job_main .filter_right {
     .what_we_stand_for {
         padding-top: 80px;
     }
+    .sky47-join-wrapper {
+        padding: 0px 0px 80px;
+    } 
 
     .what_we_stand_for_btn {
         margin-top: 65px;
@@ -5045,6 +5013,7 @@ form.filter_job_main .filter_right {
 
     .what_we_stand_for .service-card {
         width: 40%;
+        height: 165px;
     }
 
     .counters_section {
@@ -5070,7 +5039,11 @@ form.filter_job_main .filter_right {
     }
 
     .contactus_page_detail_sec .form-container {
-        width: 85%;
+        width: 100%;
+    }
+
+    .faqs-container {
+        padding: 40px 40px;
     }
 
     .more-section {
@@ -5100,6 +5073,8 @@ form.filter_job_main .filter_right {
         border-bottom: 2px solid rgba(40, 168, 224, 0.30);
         padding-left: 75px;
         box-sizing: border-box;
+        padding-bottom: 40px;
+        height: auto;
     }
 
     .counters_section .card:nth-last-child(1) {
@@ -5160,11 +5135,11 @@ form.filter_job_main .filter_right {
     }
 
     nav.header_nav ul li {
-        margin-bottom: 50px;
+        margin-bottom: 35px;
     }
 
     nav.header_nav ul li a {
-        font-size: 50px;
+        font-size: 35px;
     }
 
     nav.header_nav ul li a svg {
@@ -5249,12 +5224,16 @@ form.filter_job_main .filter_right {
     }
 
     nav.header_nav .custom_menu_toggle {
-        font-size: 50px;
+        font-size: 35px;
         font-weight: 600;
     }
 
+    .right_header_content {
+        gap: 0px;
+    }
+
     nav.header_nav .custom_menu_navbar_icon {
-        font-size: 67px;
+        font-size: 55px;
         font-weight: bold;
     }
 
@@ -5372,7 +5351,7 @@ form.filter_job_main .filter_right {
 
     .services_sec {
         min-height: 450px;
-        margin-top: 50px;
+        margin-top: 0px;
     }
 
 
@@ -5503,6 +5482,15 @@ form.filter_job_main .filter_right {
     button.filter_btn {
         padding: 7px 15px 7px 15px;
         height: auto;
+        width: 50%;
+    }
+
+    form.filter_job_main .filter_left {
+        flex-direction: column;
+    }
+
+    form.filter_job_main input, form.filter_job_main select {
+        width: 100%;
     }
 
     .our-open-roles {
@@ -5756,10 +5744,6 @@ form.filter_job_main .filter_right {
 
     .what_we_stand_for .card-title {
         font-size: 20px;
-    }
-
-    .what_we_stand_for .card-description {
-        font-size: 14px;
     }
 
     .what_we_stand_for .cta-button {
@@ -6019,11 +6003,6 @@ form.filter_job_main .filter_right {
     .linkedin-button {
         padding: 14px 28px;
         font-size: 15px;
-    }
-
-    .sky47-join-wrapper {
-        padding: 0px 30px 40px;
-        margin-bottom: 50px;
     }
 
     .sky47-join-heading {
@@ -6322,10 +6301,6 @@ form.filter_job_main .filter_right {
         flex: none;
     }
 
-    .our-open-roles .section-title {
-        font-size: 28px;
-    }
-
     .our-open-roles .apply-btn {
         align-self: flex-end;
         width: auto;
@@ -6338,9 +6313,7 @@ form.filter_job_main .filter_right {
     }
 
     .contact-main-container {
-        flex-direction: column;
-        gap: 40px;
-        padding: 40px 20px;
+        padding: 40px 40px;
     }
 
     .contact-main-container .contact-container,
@@ -6349,6 +6322,11 @@ form.filter_job_main .filter_right {
         width: 100%;
         margin: 0 auto;
         padding: 0;
+    }
+
+    .dark_theme .form-select,
+    .light_theme .form-select {
+        background-size: 3%;
     }
 
     .about_content_wrapper h3.sub_heading,
@@ -6418,6 +6396,16 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 480px) {
+    .contact-main-container {
+        padding-top: 0px;
+    }
+
+    .contact-container {
+        min-height: auto;
+        margin-bottom: 40px !important;
+        gap: 24px;
+    }
+
     div#preloader img {
         width: 250px;
     }
@@ -6516,7 +6504,7 @@ form.filter_job_main .filter_right {
     }
 
     .our-open-roles .role-details {
-        gap: 21px;
+        gap: 5px;
     }
 
     .our-open-roles {
@@ -6791,10 +6779,6 @@ form.filter_job_main .filter_right {
     .submit-btn {
         padding: 16px;
         font-size: 15px;
-    }
-
-    .contact-container {
-        gap: 24px;
     }
 
     .contact-title {
@@ -7255,7 +7239,7 @@ form.filter_job_main .filter_right {
     }
 
     .services_sec .swiper-slide {
-        height: 200px;
+        height: auto;
         width: 100%;
     }
 
@@ -7464,6 +7448,7 @@ form.filter_job_main .filter_right {
     .person-info {
         width: 75%;
     }
+
     .hero_sec {
         min-height: 100vh;
     }

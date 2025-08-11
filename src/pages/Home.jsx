@@ -71,7 +71,7 @@ function Home() {
         animate={partnerInView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.8 }}
       >
-        <OurPartnerSection />
+      <OurPartnerSection/>
       </motion.div>
       {popup && <PopupSection popup={(x)=> OpenPopup(x)} />}
     </>

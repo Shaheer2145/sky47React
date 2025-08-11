@@ -118,8 +118,8 @@ function AboutUs() {
                 </div>
               </div>
               <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Carrier-Neutral-by-Design.png" alt="High-Performance Storage" className="card-icon" />
-              <h3 className="card-title">Carrier-Neutral by Design</h3>
-              <p className="card-description">Engineered with Tier III / IV-grade reliability, our platform supports uninterrupted critical operations.</p>
+              <h3 className="card-title">Carrier Neutral by Design</h3>
+              <p className="card-description">Engineered with Tier III/VI grade reliability, our platform supports uninterrupted critical operations.</p>
             </div>
 
             <div className="service-card">
@@ -131,7 +131,7 @@ function AboutUs() {
                 </div>
               </div>
               <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/AI-Optimized-Architecture.png" alt="Container-Ready Architecture" className="card-icon" />
-              <h3 className="card-title">AI-Optimized Architecture</h3>
+              <h3 className="card-title">AI Optimized Architecture</h3>
               <p className="card-description">Seamlessly connected to multiple ISPs and subsea cables, Sky47 offers unmatched cloud interconnect and digital exchange capabilities.</p>
             </div>
           </div>
