@@ -61,7 +61,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
         <section className="services_sec services_sec_post_page">
             <div className="service_page_slide_main" id="sky47_space">
                 <h4 className="head">Sky47 Space</h4>
-                <p className="para">High density, Tier III/VI certified colocation solutions built for enterprise scale, hyperscaler needs, and AI workloads.</p>
+                <p className="para">High density, Tier III / IV certified colocation solutions built for enterprise scale, hyperscaler needs, and AI workloads.</p>
                 <div className="swiper mySwiper1">
                     <div className="swiper-wrapper">
                         {sliderData

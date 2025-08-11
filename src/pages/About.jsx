@@ -119,7 +119,7 @@ function AboutUs() {
               </div>
               <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Carrier-Neutral-by-Design.png" alt="High-Performance Storage" className="card-icon" />
               <h3 className="card-title">Carrier Neutral by Design</h3>
-              <p className="card-description">Engineered with Tier III/VI grade reliability, our platform supports uninterrupted critical operations.</p>
+              <p className="card-description">Engineered with Tier III / IV grade reliability, our platform supports uninterrupted critical operations.</p>
             </div>
 
             <div className="service-card">

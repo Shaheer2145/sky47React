@@ -274,7 +274,7 @@ function ContactUs() {
             },
             {
               question: "What SLAs do you offer for cloud uptime?",
-              answer: "We offer up to 99.99% uptime SLA backed by Tier III certified infrastructure."
+              answer: "We offer up to 99.99% uptime SLA backed by Tier III / IV certified infrastructure."
             },
             {
               question: "Can I get a custom solution for hybrid environments?",
