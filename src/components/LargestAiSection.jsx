@@ -1,4 +1,5 @@
 import React, { useRef, useEffect } from 'react';
+import DOMPurify from 'dompurify';
 
 const LargestAiSection = ({ data }) => {
     const videoRef = useRef(null);
@@ -52,14 +53,14 @@ const LargestAiSection = ({ data }) => {
                         <p className="behind_text">Behind the Build</p>
 
                         <h2
-                            dangerouslySetInnerHTML={{ __html: data?.main_heading }}
+                            dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(data?.main_heading || "") }}
                             className="main_heading"
                         ></h2>
 
                         <h3 className="sub_heading">{data?.sub_heading}</h3>
 
                         <p
-                            dangerouslySetInnerHTML={{ __html: data?.paragraph }}
+                            dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(data?.paragraph || "") }}
                             className="about_description"
                         ></p>
 

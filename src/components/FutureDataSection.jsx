@@ -1,4 +1,5 @@
 import React, { useRef, useEffect } from 'react';
+import DOMPurify from 'dompurify';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Navigation, Pagination } from 'swiper/modules';
 import 'swiper/css';
@@ -102,11 +103,11 @@ const FutureDataSection = ({ data }) => {
                 </div>
               </div>
               <div
-                dangerouslySetInnerHTML={{ __html: item?.acf?.post_icon }}
+                dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(item?.acf?.post_icon || "") }}
                 className="box_img_left"
               />
               <div className="box_content_right">
-                <h4 dangerouslySetInnerHTML={{ __html: item?.title?.rendered }} />
+                <h4 dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(item?.title?.rendered || "") }} />
                 <p>{stripHtml(item?.content?.rendered)}</p>
               </div>
             </div>

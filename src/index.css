@@ -4165,6 +4165,16 @@ form.filter_job_main .filter_right {
 }
 
 
+.dark_theme .contactus_page_detail_sec .submit-btn{
+    color: #000;
+}
+.dark_theme .accordion-header.active{
+    background: transparent;
+}
+.accordion-item{
+border:0px; 
+}
+
 
 /* ==== Resposive Devices Style Start ==== */
 @media (max-width: 1920px) {
@@ -7436,6 +7446,10 @@ form.filter_job_main .filter_right {
         opacity: 0;
         height: 24px;
         width: 65px;
+        display:none;
+    }
+    .head_menu_open_body .theme_changer{
+        display:flex;
     }
 
     .head_menu_open_body .theme_changer {

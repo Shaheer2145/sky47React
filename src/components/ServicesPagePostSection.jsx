@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import DOMPurify from 'dompurify';
 import Swiper from 'swiper';
 import { Navigation, Pagination } from 'swiper/modules';
 import 'swiper/css';
@@ -76,7 +77,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
                                             <div className="frame-ellipse-2"></div>
                                         </div>
                                     </div>
-                                    <div dangerouslySetInnerHTML={{ __html: item?.acf?.post_icon }} className="box_img_left">
+                                    <div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(item?.acf?.post_icon || "") }} className="box_img_left">
                                     </div>
                                     <div className="box_content_right">
                                         <h4>{item?.title?.rendered}</h4>
@@ -106,7 +107,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
                                             <div className="frame-ellipse-2"></div>
                                         </div>
                                     </div>
-                                    <div dangerouslySetInnerHTML={{ __html: item?.acf?.post_icon }} className="box_img_left">
+                                    <div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(item?.acf?.post_icon || "") }} className="box_img_left">
                                     </div>
                                     <div className="box_content_right">
                                         <h4>{item?.title?.rendered}</h4>
@@ -136,7 +137,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
                                             <div className="frame-ellipse-2"></div>
                                         </div>
                                     </div>
-                                    <div dangerouslySetInnerHTML={{ __html: item?.acf?.post_icon }} className="box_img_left">
+                                    <div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(item?.acf?.post_icon || "") }} className="box_img_left">
                                     </div>
                                     <div className="box_content_right">
                                         <h4>{item?.title?.rendered}</h4>
@@ -166,7 +167,7 @@ const OurServiceSection = ({ sliderData, popup }) => {
                                             <div className="frame-ellipse-2"></div>
                                         </div>
                                     </div>
-                                    <div dangerouslySetInnerHTML={{ __html: item?.acf?.post_icon }} className="box_img_left">
+                                    <div dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(item?.acf?.post_icon || "") }} className="box_img_left">
                                     </div>
                                     <div className="box_content_right">
                                         <h4>{item?.title?.rendered}</h4>

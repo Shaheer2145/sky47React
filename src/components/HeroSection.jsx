@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react'; 
+import DOMPurify from 'dompurify';
 const HeroSection = ({data, popup}) => {
 
   if(data?.background_video){
@@ -10,10 +11,10 @@ return (
             </video>
             <div className="hero_content">
                 
-                <h1 dangerouslySetInnerHTML={{__html: data?.main_heading}} className="hero_sec_heading">
+                <h1 dangerouslySetInnerHTML={{__html: DOMPurify.sanitize(data?.main_heading || "")}} className="hero_sec_heading">
                 </h1>
 
-                <p dangerouslySetInnerHTML={{__html: data?.paragraph}}>
+                <p dangerouslySetInnerHTML={{__html: DOMPurify.sanitize(data?.paragraph || "")}}>
                 </p>
 
                 <div className="hero_buttons">

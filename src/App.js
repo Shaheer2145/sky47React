@@ -10,8 +10,6 @@ import Careers from './pages/Careers';
 import Leadership from './pages/Leadership';
 import Facilities from './pages/Facilities';
 import React from 'react';
-// const logo = './public/assets/img/LoaderSky47.gif';
-const logo = './../assets/img/LoaderSky47.gif';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
