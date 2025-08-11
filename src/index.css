@@ -6814,6 +6814,7 @@ form.filter_job_main .filter_right {
         font-size: 15px;
         padding: 12px 16px;
         height: 48px;
+        line-height: 23px;
     }
 
     .form-textarea {
@@ -7472,7 +7473,15 @@ form.filter_job_main .filter_right {
         margin: 23px 0 45px;
     }
 
-
+    .talkto_our_experts_popup .form-row.checkbox_main {
+        flex-direction: unset;
+        margin-top: 22px;
+    }
+    
+    .talkto_our_experts_popup .form-row.checkbox_main p {
+        margin-top: 0px;
+    }
+    
     .theme_changer {
         position: fixed;
         top: 3%;
