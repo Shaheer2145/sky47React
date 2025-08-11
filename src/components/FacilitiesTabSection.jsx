@@ -90,7 +90,7 @@ const OurFacilitiesTabSection = () => {
         //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-9.png",
         //             alt: "Mission-Built Infrastructure",
         //             heading: "Lahore Lorem Ipsum 1",
-        //             text: "Developing Tier III/IV-certified, purpose-built data centers across Pakistan  designed from the ground up for performance, security, and scale."
+        //             text: "Developing Tier III / IV-certified, purpose-built data centers across Pakistan  designed from the ground up for performance, security, and scale."
         //         },
         //         {
         //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-1-1.png",
@@ -121,7 +121,7 @@ const OurFacilitiesTabSection = () => {
         //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-9.png",
         //             alt: "Mission-Built Infrastructure",
         //             heading: "Karachi Lorem Ipsum 1",
-        //             text: "Developing Tier III/IV-certified, purpose-built data centers across Pakistan  designed from the ground up for performance, security, and scale."
+        //             text: "Developing Tier III / IV-certified, purpose-built data centers across Pakistan  designed from the ground up for performance, security, and scale."
         //         },
         //         {
         //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-1-1.png",
