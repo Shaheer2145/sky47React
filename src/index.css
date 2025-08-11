@@ -1400,9 +1400,8 @@ body.dark_theme .services_sec .tab-indicator {
     height: 285px;
     width: 408px;
     margin-right: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    display: grid;
+    align-items: center;
 }
 
 .about_future_data_sec .swiper-slide {
@@ -4500,7 +4499,7 @@ form.filter_job_main .filter_right {
     }
 
     .services_sec .box_img_left,
-    .what_we_stand_for .card-icon {
+    .what_we_stand_for .card-icon, .facilities .card-icon {
         width: 45px;
         height: 45px;
     }
@@ -4822,7 +4821,12 @@ form.filter_job_main .filter_right {
     }
 
     .services_sec .swiper-slide h4 {
-        margin-bottom: 15px;
+                margin-bottom: 0px;
+        margin-top: 10px;
+    }
+
+    .services_sec .swiper-slide p{
+            margin-top: 6px;
     }
 
     .services_sec .swiper-slide {
@@ -4865,10 +4869,10 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width:1025px) {
-    .services_sec .swiper-slide svg {
+    /* .services_sec .swiper-slide svg {
         width: 50px;
         height: 50px;
-    }
+    } */
 
     .what_we_stand_for .card-description {
         font-size: 14px;

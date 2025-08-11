@@ -255,8 +255,8 @@ function PopupSection({ popup, title = null, img = null }) {
               {img == "facilities" ? "" : <div className="privacy_checkbox_main">
                 <div className='form-row checkbox_main'>
                   <input type="checkbox" name="gdprConsent" checked={formData.gdprConsent} onChange={(e) => setFormData({ ...formData, gdprConsent: e.target.checked })} />
-                  <p>I consent to the collection and processing of my personal data in accordance with </p>
-                  <a href="/privacy-policy" target="_blank" rel="noopener noreferrer">Sky47’s Privacy Policy.</a>
+                  <p>I consent to the collection and processing of my personal data in accordance with <a href="/privacy-policy" target="_blank" rel="noopener noreferrer">Sky47’s Privacy Policy.</a></p>
+                  
                 </div>
                 {formErrors.gdprConsent && <p className="form-error">{formErrors.gdprConsent}</p>}
               </div>}

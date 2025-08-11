@@ -45,8 +45,8 @@ const OurFacilitiesTabSection = () => {
                 },
                 {
                     img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Tier-3-Uptime-Institute-Certified.png",
-                    alt: "Tier III/VI Uptime Institute Certified",
-                    heading: "Tier III/VI Uptime Institute Certified",
+                    alt: "Tier III/IV Uptime Institute Certified",
+                    heading: "Tier III/IV Uptime Institute Certified",
                     text: "Ensuring 99.982% uptime with N+1 architecture and concurrent maintainability."
                 },
                 {
