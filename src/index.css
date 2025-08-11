@@ -4894,6 +4894,10 @@ form.filter_job_main .filter_right {
         padding-top: 40px !important;
     }
 
+    .popup_main.talkto_our_experts_popup {
+        overflow-y: scroll;
+    }
+
     .Modal_main button.close_btn {
         right: 6%;
         top: 5%;
@@ -5526,6 +5530,7 @@ form.filter_job_main .filter_right {
     .popup_main.talkto_our_experts_popup {
         height: 85%;
     }
+
 
     .popup_main .left-section {
         height: 250px;
