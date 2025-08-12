@@ -70,10 +70,10 @@ select {
 
 .dark_theme .form-select,
 .light_theme .form-select {
-    background-image: url(https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/dropdown_arrow2-512.png);
+    background-image: url(https://sky47.com.pk/admin/wp-content/uploads/2025/08/dropdown_arrow2-512.png);
     background-size: 6%;
     background-repeat: no-repeat;
-    background-position: 97% 50%;
+    background-position: 93% 50%;
 }
 
 
@@ -891,7 +891,9 @@ video.hero_bg_video {
     width: 100%;
     left: 0;
     right: 0;
-    top: 20%;
+    top: 25%;
+    bottom: 0;
+    display: block;
 }
 
 .hero_content h1 {
@@ -951,7 +953,7 @@ body.dark_theme section.partner_section {
 }
 
 section.partner_section .partner_container {
-    width: 80%;
+    width: 1570px;
     margin: 0 auto;
 }
 
@@ -1053,6 +1055,8 @@ section.partner_section .logo_slider img {
     align-items: center;
     width: 100%;
     justify-content: space-between;
+    width: 1570px;
+    margin: 0 auto;
 }
 
 .about_img_wrapper {
@@ -1165,11 +1169,11 @@ body.dark_theme .about_content_wrapper .ellipse-2 {
 }
 
 .about_content_wrapper h2.main_heading {
-    font-size: 55px;
+    font-size: 50px;
     font-weight: 700;
     color: rgb(255, 255, 255);
     margin: 0px 0px 2rem;
-    line-height: 1.2;
+    line-height: 53.2px;
 }
 
 .pakistan_text {
@@ -1199,6 +1203,7 @@ section.about_future_data_sec {
     min-height: 100%;
     width: 100%;
     margin-top: -8%;
+    width: 1920px;
 }
 
 section.about_future_data_sec .aboutsky47_slider {
@@ -1265,7 +1270,7 @@ body.dark_theme .about_future_data_sec .swiper-slide:hover {
     position: relative;
     min-height: 610px;
     overflow-x: hidden;
-    width: 89%;
+    width: 1570px;
     margin: 0 auto;
     padding: 0px 0px 50px;
 }
@@ -1405,7 +1410,7 @@ body.dark_theme .services_sec .tab-indicator {
 }
 
 .about_future_data_sec .swiper-slide {
-    height: 300px;
+    height: 282px;
 }
 
 
@@ -1526,7 +1531,7 @@ body.dark_theme .services_sec .swiper-slide p {
 
 /* ==== Dark Contact Us Section Style Start ==== */
 body.dark_theme .contact_section {
-    background-image: url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/mps_bg.png');
+    background-image: url('https://sky47.com.pk/admin/wp-content/uploads/2025/07/mps_bg.png');
 }
 
 .dark_theme .contactus_page_detail_sec label.form-label {
@@ -1558,7 +1563,7 @@ body.dark_theme .contact_section {
 }
 
 .contact_section .contact_wrapper {
-    width: 1920px;
+    width: 1565px;
     margin: 0 auto;
 }
 
@@ -2181,11 +2186,11 @@ body.dark_theme .map_button {
 }
 
 .dark_theme .submit-btn svg path {
-    fill: #fff;
+    fill: #000;
 }
 
 .dark_theme .submit-btn svg rect {
-    stroke: #fff;
+    stroke: #000;
 }
 
 .submit-btn:hover {
@@ -2391,7 +2396,7 @@ video {
 
 /* ==== Dark Our Team Section Style Start ==== */
 body.dark_theme .our_team_sec {
-    background-image: url(http://localhost:3000/frontend/static/media/our_team_sec.92dbe11adbcd9fd23df1.png);
+    background-image: url(http://localhost:3000/https://sky47.com.pk/admin/static/media/our_team_sec.92dbe11adbcd9fd23df1.png);
 }
 
 .our_team_sec {
@@ -2645,8 +2650,10 @@ body.dark_theme .our_team_sec h2.main-heading {
 }
 
 .footer_container {
-    padding-right: 3rem;
-    padding-left: 3rem;
+    padding-right: 0;
+    padding-left: 0;
+    width: 1570px;
+    margin: 0 auto;
 }
 
 .footer_row {
@@ -2664,7 +2671,7 @@ body.dark_theme .our_team_sec h2.main-heading {
 }
 
 .company_links_col {
-    width: 17%;
+    width: 19%;
 }
 
 .footer_inner_sec {
@@ -2713,7 +2720,7 @@ body.dark_theme .footer_inner_sec ul li a:hover {
 }
 
 .important_links_col {
-    width: 25.5%;
+    width: 27.5%;
 }
 
 h5.footer_title {
@@ -2725,7 +2732,7 @@ h5.footer_title {
 }
 
 .foot_about_col {
-    width: 32%;
+    width:25%;
 }
 
 .footer_bottom {
@@ -3042,7 +3049,7 @@ body.dark_theme .main-heading {
 .what_we_stand_for .service-card {
     width: 19.5%;
     height: 240px;
-    padding: 32px;
+    padding: 31px;
     border-radius: 24px;
     border: 1px solid transparent;
     transition: all 0.3s ease;
@@ -3970,7 +3977,7 @@ body.dark_theme .facilities .cards-container .frame-ellipse-2 {
     font-size: 19px;
     line-height: 100%;
     margin-bottom: 16px;
-    white-space: nowrap;
+    /* white-space: nowrap; */
 }
 
 .facilities .card-text {
@@ -4211,11 +4218,27 @@ form.filter_job_main .filter_right {
         width: 100%;
         max-width: 1920px;
     }
+
+    section.about_future_data_sec{
+        width: 1570px;
+    }
+
+    section.about_future_data_sec .aboutsky47_slider{
+            width: 83%;
+    }
+    .about_future_data_sec .nav_button.next {
+        right: 2%;
+    }
+    .about_future_data_sec .nav_button.prev {
+        left: 2%;
+    }
 }
 
 @media (max-width: 1800px) {
     .counters_section {
-        width: 80%;
+        width: 90%;
+        padding: 57px 0px 0px 0px;
+        margin-bottom: 26px;
     }
 
     .counters_section .card p {
@@ -4244,6 +4267,7 @@ form.filter_job_main .filter_right {
         width: 100%;
         max-width: 433px;
     }
+
 }
 
 @media (max-width: 1780px) {
@@ -4252,10 +4276,27 @@ form.filter_job_main .filter_right {
     .creativity-section,
     .contact-main-container,
     .faqs-container,
-    .more_container {
+    .more_container, .about_section_row, section.partner_section .partner_container, section.our_service_sec_home,.footer_container, section.about_future_data_sec {
         width: 90%;
     }
 
+    .about_largest_ai_sec .content_section ul li, a.white_btn, .about_content_wrapper p.about_description{
+            font-size: 16px;
+    }
+    .about_content_wrapper h2.main_heading{
+        line-height: 30.2px;
+    }
+
+    section.about_future_data_sec .aboutsky47_slider{
+        width: 82%;
+    }
+
+    .about_future_data_sec .nav_button.prev{
+        left: 0px;
+    }
+    .about_future_data_sec .nav_button.next{
+        right: 0;
+    }
     .contactus_page_detail_sec .form-container {
         width: 65%;
     }
@@ -4330,16 +4371,46 @@ form.filter_job_main .filter_right {
 
 @media (max-width: 1540px) {
     .facilities .card {
-        width: auto;
+        width: 100%;
+        box-sizing: border-box;
+        height: auto;
+        padding: 33px 27px;
+    }
+
+    .facilities .card-icon {
+        width: 45px;
+        height: 45px;
     }
 
     .person-info {
-        width: 82%;
-        left: 7px;
+        width: 96%;
+        left: 2%;
+        bottom: 2%;
+        box-sizing: border-box;
+        padding: 15px 11px;
+        height: 115px;
+    }
+
+    .services_sec .swiper-slide {
+
+        height: auto;
+        align-items: normal;
+    }
+
+    .services_sec .box_img_left,
+    .what_we_stand_for .card-icon,
+    .facilities .card-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .facilities .card-heading {
+
+        font-size: 16px;
     }
 
     .people-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: 24% 24% 24% 24%;
     }
 
     .person-card {
@@ -4347,7 +4418,7 @@ form.filter_job_main .filter_right {
     }
 
     .what_we_stand_for_container {
-        width: 80%;
+        width: 90%;
     }
 
     .services_sec_post_page {
@@ -4359,11 +4430,21 @@ form.filter_job_main .filter_right {
     }
 
     .what_we_stand_for .service-card {
-        width: 43%;
+        width: 24%;
+        box-sizing: border-box;
+        height: auto;
+    }
+
+
+
+    .what_we_stand_for .cards-container {
+        align-items: normal;
+
     }
 
     .facilities .cards-container {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: 24% 24% 24% 24%;
+        align-items: normal;
     }
 
     a.white_btn {
@@ -4382,6 +4463,12 @@ form.filter_job_main .filter_right {
 
     body.light_theme .contact_cta_main .theme_changer::before {
         transform: translateX(47px);
+    }
+
+
+    .our-open-roles .role-title,
+    .our-open-roles .section-title {
+        font-size: 32px;
     }
 
     /* .hero_content h1 {
@@ -4435,6 +4522,11 @@ form.filter_job_main .filter_right {
         height: 583px;
     }
 
+
+    .our-open-roles {
+        max-width: 90%;
+    }
+
     .our_team_sec {
         padding-top: 65px;
     }
@@ -4460,14 +4552,29 @@ form.filter_job_main .filter_right {
         padding: 15px 10px;
     }
 
+    .right-section {
+
+        width: 72%;
+        overflow-y: scroll;
+        height: 100%;
+        padding-right: 12px;
+        justify-content: start;
+    }
+
+    .hero_sec {
+
+        height: 61vh;
+        min-height: 800px;
+    }
+
 }
 
 @media (max-width: 1440px) {
-    .person-info {
+    /* .person-info {
         width: 75%;
         left: 20px;
         bottom: 14px;
-    }
+    } */
 
     .people-grid {
         grid-template-columns: repeat(3, 1fr);
@@ -4495,11 +4602,12 @@ form.filter_job_main .filter_right {
 
     .services_sec .swiper-slide {
         padding: 23px;
-        height: 250px;
+        /* height: 250px; */
     }
 
     .services_sec .box_img_left,
-    .what_we_stand_for .card-icon, .facilities .card-icon {
+    .what_we_stand_for .card-icon,
+    .facilities .card-icon {
         width: 45px;
         height: 45px;
     }
@@ -4530,14 +4638,18 @@ form.filter_job_main .filter_right {
         font-size: 16px;
     }
 
+    section.about_future_data_sec .aboutsky47_slider{
+                width: 72%;
+    }
+
 }
 
 @media (max-width: 1366px) {
-    .person-info {
+    /* .person-info {
         left: 17px;
         bottom: 14px;
         gap: 0px;
-    }
+    } */
 }
 
 @media (max-width: 1281px) {
@@ -4551,9 +4663,9 @@ form.filter_job_main .filter_right {
         max-width: 100%;
     }
 
-    .person-info {
+    /* .person-info {
         width: 83%;
-    }
+    } */
 
     .sky47-card-container {
         gap: 15px;
@@ -4574,7 +4686,35 @@ form.filter_job_main .filter_right {
     }
 
     .contact-container,
-    .contactus_page_detail_sec .form-container {
+    .contactus_page_detail_sec .form-container,
+    .form-group.message-group,
+    .form-textarea {
+        width: 100%;
+    }
+
+    .popup_main {
+        gap: 22px;
+    }
+
+    .left-section {
+        width: 26%;
+    }
+
+    .right-section {
+        width: 72%;
+        overflow-y: scroll;
+        height: 100%;
+        padding-right: 12px;
+        justify-content: start;
+    }
+
+    .form-row.form-row-2 {
+
+        display: grid;
+        grid-template-columns: 48% 48%;
+    }
+
+    .form-row.form-row-2 .form-group {
         width: 100%;
     }
 
@@ -4618,7 +4758,8 @@ form.filter_job_main .filter_right {
     .hero-container {
         max-width: 100%;
     }
-/* 
+
+    /* 
     .hero_content h1 {
         font-size: 50px;
         line-height: 60px;
@@ -4647,8 +4788,16 @@ form.filter_job_main .filter_right {
         padding: 0px 0px 80px;
     }
 
+    .what_we_stand_for_container {
+        width: 95%;
+    }
+
     .what_we_stand_for .service-card {
-        width: 42%;
+        width: 48%;
+    }
+
+    body.light_theme .services_sec .tabs {
+        width: 61.9%;
     }
 
     .hero_content p,
@@ -4684,22 +4833,32 @@ form.filter_job_main .filter_right {
         bottom: 90px;
     }
 
-    .services_sec .swiper-slide {
+    /* .services_sec .swiper-slide {
         height: 220px;
-    }
+    } */
 
-    .services_sec {
+    /* .services_sec {
         min-height: 480px;
-    }
+    } */
 
     .contact_section a.green_btn {
         width: 250px;
         height: 40px;
     }
 
+    .about_section_row {
+        align-items: normal;
+    }
+
     .about_largest_ai_sec .largest_ai_col,
     .about_largest_ai_sec .about_img_wrapper {
-        height: 499px;
+        height: auto;
+        padding: 37px 0px;
+        box-sizing: border-box;
+    }
+
+    .about_largest_ai_sec .about_img_wrapper {
+        padding: 0px;
     }
 
     .our_team_sec .slide-item.active {
@@ -4788,9 +4947,9 @@ form.filter_job_main .filter_right {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .person-info {
+    /* .person-info {
         width: 80%;
-    }
+    } */
 
     .people-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -4821,12 +4980,12 @@ form.filter_job_main .filter_right {
     }
 
     .services_sec .swiper-slide h4 {
-                margin-bottom: 0px;
+        margin-bottom: 0px;
         margin-top: 10px;
     }
 
-    .services_sec .swiper-slide p{
-            margin-top: 6px;
+    .services_sec .swiper-slide p {
+        margin-top: 6px;
     }
 
     .services_sec .swiper-slide {
@@ -4884,11 +5043,12 @@ form.filter_job_main .filter_right {
         left: 15px;
     }
 
+    /* 
     .person-info {
         width: 75%;
         max-width: 100%;
         left: 24px;
-    }
+    } */
 
     .popup_main {
         width: 90%;
@@ -4904,7 +5064,7 @@ form.filter_job_main .filter_right {
 
     .Modal_main button.close_btn {
         right: 6%;
-        top: 5%;
+        top: 11%;
         z-index: 9999;
         background: white;
         border-radius: 50%;
@@ -4919,9 +5079,17 @@ form.filter_job_main .filter_right {
 
     .popup_main .section-title {
         margin-right: unset;
-        margin-bottom: 50px;
+        margin-bottom: 0;
         font-size: 28px;
-        margin-top: 50px;
+        margin-top: 27px;
+    }
+
+    .right-section {
+
+        overflow-y: hidden;
+        margin-bottom: 24px;
+        justify-content: normal;
+        height: auto;
     }
 
     .popup_main .section-para {
@@ -5030,7 +5198,7 @@ form.filter_job_main .filter_right {
     }
 
     .what_we_stand_for_container {
-        width: 100%;
+        /* width: 100%; */
         padding-left: 0px;
         padding-right: 0px;
     }
@@ -5040,8 +5208,8 @@ form.filter_job_main .filter_right {
     }
 
     .what_we_stand_for .service-card {
-        width: 40%;
-        height: 165px;
+        width: 100%;
+        height: auto;
     }
 
     .counters_section {
@@ -5530,6 +5698,9 @@ form.filter_job_main .filter_right {
 
 @media (max-width: 768px) {
 
+    .about_largest_ai_sec .largest_ai_col, .about_largest_ai_sec .about_img_wrapper{
+                padding: 0px 0px;
+    }
     .popup_main,
     .popup_main.talkto_our_experts_popup {
         height: 85%;
@@ -5759,6 +5930,7 @@ form.filter_job_main .filter_right {
         flex-direction: column;
         padding: 0px;
         gap: 25px;
+        align-items: center;
     }
 
     .what_we_stand_for .service-card {
@@ -5986,10 +6158,12 @@ form.filter_job_main .filter_right {
     }
 
     .person-info {
-        height: 85px;
+
+        height: 94px;
+        /* height: 85px;
         padding: 20px 24px;
         width: 80%;
-        left: 8px;
+        left: 8px; */
     }
 
     .person-name {
@@ -6647,7 +6821,7 @@ form.filter_job_main .filter_right {
     }
 
     .facilities .card {
-        padding: 4px 20px;
+        padding: 21px 20px;
         gap: 4px;
         width: 88%;
         margin: 0 auto;
@@ -6688,7 +6862,7 @@ form.filter_job_main .filter_right {
     .what_we_stand_for .service-card {
         padding: 20px;
         gap: 0;
-        width: 88%;
+        width:95%;
     }
 
     .what_we_stand_for .main-heading {
@@ -6886,7 +7060,7 @@ form.filter_job_main .filter_right {
     }
 
     .linkedin-icon {
-        top: 51px;
+        top: 27px;
         right: 22px;
     }
 
@@ -6906,7 +7080,7 @@ form.filter_job_main .filter_right {
 
     .person-info {
         height: 75px;
-        width: 80%;
+        width: 92%;
         padding: 16px 20px;
         left: 13px;
     }
@@ -7388,10 +7562,10 @@ form.filter_job_main .filter_right {
         margin-bottom: 65px;
     }
 
-    .footer_container {
+    /* .footer_container {
         padding-left: 30px;
         padding-right: 30px;
-    }
+    } */
 
     .important_links_col,
     .company_links_col,
@@ -7477,11 +7651,11 @@ form.filter_job_main .filter_right {
         flex-direction: unset;
         margin-top: 22px;
     }
-    
+
     .talkto_our_experts_popup .form-row.checkbox_main p {
         margin-top: 0px;
     }
-    
+
     .theme_changer {
         position: fixed;
         top: 3%;

@@ -5,7 +5,7 @@ import { Helmet } from 'react-helmet';
 
 function Leadership() {
     const fetcher = (...args) => fetch(...args).then(res => res.json())
-    const { data: LeadershipData, error, isLoading } = useSWR('https://sky47.activ8.digital/cms/wp-json/wp/v2/pages/189', fetcher);
+    const { data: LeadershipData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/189', fetcher);
 
     return (
         <>
@@ -18,11 +18,11 @@ function Leadership() {
             {/* Leadership page Team members section start */}
             <div className="people-section">
                 <div className="people-grid">
-                    {/* <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Faheem-Haider.jpg')" }}>
+                    {/* <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Faheem-Haider.jpg')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/haiderfaheem/?originalSubdomain=uk" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Mr. Faheem Haider</h3>
@@ -34,7 +34,7 @@ function Leadership() {
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/abbashassan/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Hassan Abbass</h3>
@@ -46,7 +46,7 @@ function Leadership() {
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/muhammad-ali-135/" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Muhammad Ali</h3>
@@ -58,7 +58,7 @@ function Leadership() {
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/syedimranakhtar/?originalSubdomain=pk" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Brig Dr Syed Imran Akhtar (retd)</h3>
@@ -66,11 +66,11 @@ function Leadership() {
                         </div>
                     </div>
 
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Bilal.png')" }}>
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Bilal.png')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/bilal-rafi-0a2484142/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_apphttps://www.linkedin.com/in/bilal-rafi-0a2484142?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_apphttps://www.linkedin.com/in/bilal-rafi-0a2484142?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Bilal Rafi </h3>
@@ -78,11 +78,11 @@ function Leadership() {
                         </div>
                     </div>
 
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Toseef.jpg')" }}>
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Toseef.jpg')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/tauseefaslam/" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Tauseef Aslam </h3>
@@ -94,7 +94,7 @@ function Leadership() {
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/ashar-irshad-ab13535/" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Ashar Irshad</h3>
@@ -102,11 +102,11 @@ function Leadership() {
                         </div>
                     </div>
 
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Omer-Sarwar.png')" }}>
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Omer-Sarwar.png')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/omer-sarwar-6670ba11?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Omer Sarwar</h3>
@@ -114,11 +114,11 @@ function Leadership() {
                         </div>
                     </div>
 
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Qasim.png')" }}>
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Qasim.png')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/qasim-nawaz-b852726" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Qasim Nawaz</h3>
@@ -126,11 +126,11 @@ function Leadership() {
                         </div>
                     </div>
 
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Brig-Rashid-Mehmood-Malik-Retd.png')" }}>
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Brig-Rashid-Mehmood-Malik-Retd.png')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="#" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Brig Rashid Mehmood Malik (Retd)</h3>
@@ -142,7 +142,7 @@ function Leadership() {
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/ali-raza-7876851a/" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Ali Raza</h3>
@@ -150,11 +150,11 @@ function Leadership() {
                         </div>
                     </div>
 
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/06.png')" }}>
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/06.png')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
                                 <a href="https://www.linkedin.com/in/omar-ahmad-3b0a8216/" target="_blank">
-                                    <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
+                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
                             <h3 className="person-name">Omar Ahmed</h3>

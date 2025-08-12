@@ -6,7 +6,7 @@ import { Helmet } from 'react-helmet';
 
 function Careers() {
     const fetcher = (...args) => fetch(...args).then(res => res.json());
-    const { data: CareersData, error, isLoading } = useSWR('https://sky47.activ8.digital/cms/wp-json/wp/v2/pages/183', fetcher);
+    const { data: CareersData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/183', fetcher);
 
     const [keyword, setKeyword] = useState('');
     const [location, setLocation] = useState('');
@@ -140,7 +140,7 @@ function Careers() {
                                     <div className="frame-ellipse-2"></div>
                                 </div>
                             </div>
-                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Make-An-Impact.png" alt="Elastic Compute" className="card-icon" />
+                            <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Make-An-Impact.png" alt="Elastic Compute" className="card-icon" />
                             <h3 className="card-title">Make an Impact</h3>
                             <p className="card-description">Shape the future of AI, cloud, and digital infrastructure. Your work will drive real change at a national scale.</p>
                         </div>
@@ -153,7 +153,7 @@ function Careers() {
                                     <div className="frame-ellipse-2"></div>
                                 </div>
                             </div>
-                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Lead-From-Day-One.png" alt="Virtual Networking" className="card-icon" />
+                            <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Lead-From-Day-One.png" alt="Virtual Networking" className="card-icon" />
                             <h3 className="card-title">Lead from Day One</h3>
                             <p className="card-description">Take full ownership from day one drive solutions and deliver impact where it counts.</p>
                         </div>
@@ -166,7 +166,7 @@ function Careers() {
                                     <div className="frame-ellipse-2"></div>
                                 </div>
                             </div>
-                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Collaborate-with-Experts.png" alt="High-Performance Storage" className="card-icon" />
+                            <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Collaborate-with-Experts.png" alt="High-Performance Storage" className="card-icon" />
                             <h3 className="card-title">Collaborate with Experts</h3>
                             <p className="card-description">Work alongside top engineers, designers, and strategists solving complex problems.</p>
                         </div>
@@ -179,7 +179,7 @@ function Careers() {
                                     <div className="frame-ellipse-2"></div>
                                 </div>
                             </div>
-                            <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Growth-With-US.png" alt="Container-Ready Architecture" className="card-icon" />
+                            <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Growth-With-US.png" alt="Container-Ready Architecture" className="card-icon" />
                             <h3 className="card-title">Grow with Us</h3>
                             <p className="card-description">We’re scaling fast. So will your responsibilities, skills, and career.</p>
                         </div>

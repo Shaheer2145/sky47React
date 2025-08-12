@@ -94,7 +94,7 @@ function ContactUs() {
     setLoading(true);
 
     try {
-      const res = await fetch('https://sky47.activ8.digital/cms/wp-json/custom/v1/contact-form/', {
+      const res = await fetch('https://sky47.com.pk/admin/wp-json/custom/v1/contact-form/', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -122,7 +122,7 @@ function ContactUs() {
 
 
   const fetcher = (...args) => fetch(...args).then(res => res.json())
-  const { data: ContactData, error, isLoading } = useSWR('https://sky47.activ8.digital/cms/wp-json/wp/v2/pages/171', fetcher);
+  const { data: ContactData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/171', fetcher);
 
 
   // Accordion toggle logic using React state
@@ -294,7 +294,7 @@ function ContactUs() {
             },
             {
               question: "Can government and public sector entities host with Sky47?",
-              answer: "Can government and public sector entities host with Sky47?"
+              answer: "Yes, we’re designed to meet public sector compliance, procurement, and security standards."
             },
             {
               question: "Is remote hands support included in colocation?",

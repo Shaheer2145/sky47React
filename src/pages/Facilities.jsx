@@ -12,7 +12,7 @@ import { useEffect, useState } from 'react';
 function Facilities() {
     const [popup, setPopup] = useState(false);
     const fetcher = (...args) => fetch(...args).then(res => res.json())
-    const { data: FacilitiesData, error, isLoading } = useSWR('https://sky47.activ8.digital/cms/wp-json/wp/v2/pages/196', fetcher);
+    const { data: FacilitiesData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/196', fetcher);
 
     return (
         <>

@@ -13,7 +13,7 @@ function AboutUs() {
 
 
   const fetcher = (...args) => fetch(...args).then(res => res.json())
-  const { data: AboutData, error, isLoading } = useSWR('https://sky47.activ8.digital/cms/wp-json/wp/v2/pages/148', fetcher);
+  const { data: AboutData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/148', fetcher);
   // Counter animation effect
   useEffect(() => {
     const animateCounters = () => {
@@ -91,7 +91,7 @@ function AboutUs() {
                   <div className="frame-ellipse-2"></div>
                 </div>
               </div>
-              <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Soverrignty-First.png" alt="Elastic Compute" className="card-icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Sovereignity.png" alt="Elastic Compute" className="card-icon" />
               <h3 className="card-title">Sovereignty First</h3>
               <p className="card-description">We ensure full local data control, regulatory alignment, and infrastructure sovereignty across every service we deliver.</p>
             </div>
@@ -104,9 +104,9 @@ function AboutUs() {
                   <div className="frame-ellipse-2"></div>
                 </div>
               </div>
-              <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Engineered-for-Scale.png" alt="Virtual Networking" className="card-icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Engineered-for-Scale.png" alt="Virtual Networking" className="card-icon" />
               <h3 className="card-title">Engineered for Scale</h3>
-              <p className="card-description">Our architecture supports high-density compute, HPC workloads, and AI-native applications ready to lead tomorrow's breakthroughs.</p>
+              <p className="card-description">Engineered with Tier III/IV grade reliability, our platform supports uninterrupted critical operations round the clock.</p>
             </div>
 
             <div className="service-card">
@@ -117,9 +117,9 @@ function AboutUs() {
                   <div className="frame-ellipse-2"></div>
                 </div>
               </div>
-              <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Carrier-Neutral-by-Design.png" alt="High-Performance Storage" className="card-icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Carrier-Neutral-by-Design.png" alt="High-Performance Storage" className="card-icon" />
               <h3 className="card-title">Carrier Neutral by Design</h3>
-              <p className="card-description">Engineered with Tier III/IV grade reliability, our platform supports uninterrupted critical operations.</p>
+              <p className="card-description">Seamlessly connected to multiple ISPs and subsea cables, Sky47 offers unmatched cloud interconnect and digital exchange capabilities.</p>
             </div>
 
             <div className="service-card">
@@ -130,9 +130,9 @@ function AboutUs() {
                   <div className="frame-ellipse-2"></div>
                 </div>
               </div>
-              <img src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/AI-Optimized-Architecture.png" alt="Container-Ready Architecture" className="card-icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/AI-Optimized-Architecture.png" alt="Container-Ready Architecture" className="card-icon" />
               <h3 className="card-title">AI Optimized Architecture</h3>
-              <p className="card-description">Seamlessly connected to multiple ISPs and subsea cables, Sky47 offers unmatched cloud interconnect and digital exchange capabilities.</p>
+              <p className="card-description">Our architecture supports high density compute, HPC workloads, and AI native applications ready to lead tomorrow's breakthroughs.</p>
             </div>
           </div>
           <div className="what_we_stand_for_btn">

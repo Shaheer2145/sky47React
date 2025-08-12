@@ -26,61 +26,61 @@ const OurFacilitiesTabSection = () => {
             label: "Islamabad",
             cards: [
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Icons-All.png",
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Icons-All.png",
                     alt: "3+ Data Centers",
                     heading: "3+ Data Centers",
                     text: "Strategically located for regional redundancy and national coverage."
                 },
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Icons-All-1.png",
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Icons-All-1.png",
                     alt: "50MW+ Scalable Power Capacity",
                     heading: "50MW+ Scalable Power Capacity",
                     text: "Designed to support high-density compute, cloud, and AI workloads."
                 },
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Icons-All-2.png",
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Icons-All-2.png",
                     alt: "3000+ Rack Capacity",
                     heading: "3000+ Rack Capacity",
                     text: "Modular colocation space built for enterprises, hyperscalers, and AI innovators."
                 },
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Tier-3-Uptime-Institute-Certified.png",
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Tier-3-Uptime-Institute-Certified.png",
                     alt: "Tier III/IV Uptime Institute Certified",
                     heading: "Tier III/IV Uptime Institute Certified",
                     text: "Ensuring 99.982% uptime with N+1 architecture and concurrent maintainability."
                 },
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Carrier-Neutral-with-Multi-ISP.png",
-                    alt: "Carrier-Neutral",
-                    heading: "Carrier-Neutral",
-                    text: "Diverse paths for low-latency, redundant interconnectivity."
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Carrier-Neutral-with-Multi-ISP.png",
+                    alt: "Carrier Neutral",
+                    heading: "Carrier Neutral",
+                    text: "Diverse paths for low latency, redundant interconnectivity."
                 },
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Smart-Cooling-and-Power-Management.png",
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Smart-Cooling-and-Power-Management.png",
                     alt: "Smart Cooling & Power Management",
                     heading: "Smart Cooling & Power",
-                    text: "Precision liquid cooling, hot/cold aisle containment, and sustainability-focused design."
+                    text: "Precision liquid cooling, hot/cold aisle containment, and sustainability focused design."
                 },
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/High-Density-Ready.png",
-                    alt: "High-Density Ready",
-                    heading: "High-Density Ready",
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/High-Density-Ready.png",
+                    alt: "High Density Ready",
+                    heading: "High Density Ready",
                     text: "Supports up to 50kW racks with liquid cooling capabilities for AI/ML environments."
                 },
                 {
-                    img: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Fully-Compliant-Secure.png",
+                    img: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Fully-Compliant-Secure.png",
                     alt: "Fully Compliant & Secure",
                     heading: "Fully Compliant & Secure",
                     text: "Biometric access, 24/7 CCTV, mantraps, and ISO 27001 compliance."
                 }
             ],
             images: [
-                { type: "video", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/facility_v1.mp4" },
-                { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/1-scaled.jpg" },
-                { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/2-scaled.jpg" },
-                { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/3-scaled.jpg" },
-                { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/4-scaled.jpg" },
-                { type: "video", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/facility_v2.mp4" }
+                { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/facility_v1.mp4" },
+                { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/1-scaled.jpg" },
+                { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/2-scaled.jpg" },
+                { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/3-scaled.jpg" },
+                { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/4-scaled.jpg" },
+                { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/facility_v2.mp4" }
             ]
         },
         // {
@@ -138,10 +138,10 @@ const OurFacilitiesTabSection = () => {
         //     ],
         //     images: [
         //         { type: "video", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" },
-        //         { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/1-scaled.jpg" },
-        //         { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/2-scaled.jpg" },
-        //         { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/3-scaled.jpg" },
-        //         { type: "img", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/4-scaled.jpg" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/1-scaled.jpg" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/2-scaled.jpg" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/3-scaled.jpg" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/4-scaled.jpg" },
         //         { type: "video", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" }
         //     ]
         // }

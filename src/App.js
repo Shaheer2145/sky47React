@@ -24,7 +24,7 @@ function ScrollToTop() {
 function App() {
   const fetcher = (...args) => fetch(...args).then(res => res.json());
 
-  const { data: navigationData } = useSWR('https://sky47.activ8.digital/cms/wp-json/custom/v1/menu', fetcher);
+  const { data: navigationData } = useSWR('https://sky47.com.pk/admin/wp-json/custom/v1/menu', fetcher);
   
   React.useEffect(() => {
     const preloader = document.getElementById('preloader');
@@ -67,7 +67,7 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter basename="/frontend">
+    <BrowserRouter basename="/vapt">
      
       <ScrollToTop />
       <Header data={navigationData} />

@@ -125,7 +125,7 @@ function PopupSection({ popup, title = null, img = null }) {
     setLoading(true);
 
     try {
-      const res = await fetch('https://sky47.activ8.digital/cms/wp-json/custom/v1/contact-form/', {
+      const res = await fetch('https://sky47.com.pk/admin/wp-json/custom/v1/contact-form/', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -161,7 +161,7 @@ function PopupSection({ popup, title = null, img = null }) {
             </svg>
           </button>
           <div className="left-section">
-            <img src={img === "facilities" ? "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Book-Tour-Image.png" : "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Talk-to-our-Experts.png"}
+            <img src={img === "facilities" ? "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Book-Tour-Image.png" : "https://sky47.com.pk/admin/wp-content/uploads/2025/08/Talk-to-our-Experts.png"}
               alt="Customer Support" className="hero-image" />
           </div>
 
@@ -200,7 +200,7 @@ function PopupSection({ popup, title = null, img = null }) {
                 </div>}
               </div>
 
-              <div className="form-row">
+              <div className="form-row form-row-2">
                 {img == "facilities" ? "" : <div className="form-group">
                   <label className="form-label">Designation</label>
                   <input type="text" className="form-input" name="designation" placeholder="Enter Designation......." value={formData.designation} onChange={handleChange} />
