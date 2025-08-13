@@ -6600,6 +6600,9 @@ form.filter_job_main .filter_right {
 }
 
 @media (max-width: 480px) {
+    .flag-popup-overlay .flag-popup-content {
+        max-width: 96% !important;
+    }
 
     .what_we_stand_for {
         margin-bottom: 30px;

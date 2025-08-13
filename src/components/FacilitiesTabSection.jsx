@@ -75,12 +75,12 @@ const OurFacilitiesTabSection = () => {
                 }
             ],
             images: [
-                { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/facility_v1.mp4" },
+                { type: "video", src: "https://streamable.com/e/cpwzzk?autoplay=1" },
                 { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/1-scaled.jpg" },
                 { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/2-scaled.jpg" },
                 { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/3-scaled.jpg" },
                 { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/4-scaled.jpg" },
-                { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/facility_v2.mp4" }
+                { type: "video", src: "https://streamable.com/e/4xzmpm?autoplay=1&muted=1&nocontrols=1%22" }
             ]
         },
     ];
