@@ -171,21 +171,21 @@ function ContactUs() {
 
           <div className="contact-info">
             <div className="contact-item">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/envlp.png" alt="Email" className="contact-icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/envlp.png" alt="Email" className="contact-icon" />
               <a href="mailto:info@sky47.com.pk" className="contact-link">
                 <span className="contact-text">info@sky47.com.pk</span>
               </a>
             </div>
 
             <div className="contact-item">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/phone.png" alt="Phone" className="contact-icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/phone.png" alt="Phone" className="contact-icon" />
               <a href="tel:+923000990810" className="contact-link">
                 <span className="contact-text">+92 300-0990810</span>
               </a>
             </div>
 
             <div className="contact-item">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/location.png" alt="Location" className="contact-icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/location.png" alt="Location" className="contact-icon" />
               <a href="https://maps.app.goo.gl/oFL52vNgstD7gkHq5" target="_blank" className="contact-link">
                 <span className="contact-text">Farid Business Park, I-10/3, Islamabad</span>
               </a>

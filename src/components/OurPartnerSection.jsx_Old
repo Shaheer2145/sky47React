@@ -73,12 +73,12 @@ const OurPartnerSection = ({ data }) => {
       </div>
 
       <div className="nav_button prev" ref={prevRef}>
-        <img className="dark_left" src="https://sky47.activ8.digital/final/V1/assets/img/dark_left.png" alt="Prev" />
-        <img className="light_left" src="https://sky47.activ8.digital/final/V1/assets/img/light_left.png" alt="Prev" />
+        <img className="dark_left" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/dark_left.png" alt="Prev" />
+        <img className="light_left" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/light_left.png" alt="Prev" />
       </div>
       <div className="nav_button next" ref={nextRef}>
-        <img className="dark_right" src="https://sky47.activ8.digital/final/V1/assets/img/dark_right.png" alt="Next" />
-        <img className="light_right" src="https://sky47.activ8.digital/final/V1/assets/img/light_right.png" alt="Next" />
+        <img className="dark_right" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/dark_right.png" alt="Next" />
+        <img className="light_right" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/light_right.png" alt="Next" />
       </div>
     </section>
   );
