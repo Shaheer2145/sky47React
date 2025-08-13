@@ -84,7 +84,7 @@ const Footer = () => {
                                             </svg> info@sky47.com.pk
                                         </a>
                                     </li>
-                                    <li>
+                                    {/* <li>
                                         <a href="tel:+923000990810">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="29" height="28" viewBox="0 0 29 28"
                                                 fill="none">
@@ -94,7 +94,7 @@ const Footer = () => {
                                                     strokeLinejoin="round" />
                                             </svg> +92 300-0990810
                                         </a>
-                                    </li>
+                                    </li> */}
                                     <li>
                                         <a href="https://maps.app.goo.gl/oFL52vNgstD7gkHq5" target="_blank">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="27" viewBox="0 0 22 27"

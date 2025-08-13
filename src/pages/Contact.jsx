@@ -177,12 +177,12 @@ function ContactUs() {
               </a>
             </div>
 
-            <div className="contact-item">
+            {/* <div className="contact-item">
               <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/phone.png" alt="Phone" className="contact-icon" />
               <a href="tel:+923000990810" className="contact-link">
                 <span className="contact-text">+92 300-0990810</span>
               </a>
-            </div>
+            </div> */}
 
             <div className="contact-item">
               <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/location.png" alt="Location" className="contact-icon" />
