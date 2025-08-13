@@ -87,62 +87,62 @@ const OurFacilitiesTabSection = () => {
         //     label: "Lahore",
         //     cards: [
         //         {
-        //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-9.png",
+        //             img: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Icons-All-9.png",
         //             alt: "Mission-Built Infrastructure",
         //             heading: "Lahore Lorem Ipsum 1",
         //             text: "Developing Tier III / IV-certified, purpose-built data centers across Pakistan  designed from the ground up for performance, security, and scale."
         //         },
         //         {
-        //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-1-1.png",
+        //             img: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Icons-All-1-1.png",
         //             alt: "AI Powered by Design",
         //             heading: "Lahore Lorem Ipsum 2",
         //             text: "Every Sky47 facility is GPU-optimized enabling high-performance AI/ML workloads, deep learning, and GPU-as-a-Service (GPUaaS)."
         //         },
         //         {
-        //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-2-1.png",
+        //             img: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Icons-All-2-1.png",
         //             alt: "Quantum & Cloud-Native Ready",
         //             heading: "Lahore Lorem Ipsum 3",
         //             text: "Architected for the future with modular, software-defined environments optimized for quantum, Kubernetes, and edge workloads."
         //         }
         //     ],
         //     images: [
-        //         { type: "video", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" },
-        //         { type: "img", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Rectangle-4221.png" },
-        //         { type: "img", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Rectangle-4223.png" },
-        //         { type: "img", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Rectangle-4221.png" },
-        //         { type: "img", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Rectangle-4223.png" },
-        //         { type: "video", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" }
+        //         { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Rectangle-4221.png" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Rectangle-4223.png" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Rectangle-4221.png" },
+        //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Rectangle-4223.png" },
+        //         { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" }
         //     ]
         // },
         // {
         //     label: "Karachi",
         //     cards: [
         //         {
-        //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-9.png",
+        //             img: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Icons-All-9.png",
         //             alt: "Mission-Built Infrastructure",
         //             heading: "Karachi Lorem Ipsum 1",
         //             text: "Developing Tier III / IV-certified, purpose-built data centers across Pakistan  designed from the ground up for performance, security, and scale."
         //         },
         //         {
-        //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-1-1.png",
+        //             img: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Icons-All-1-1.png",
         //             alt: "AI Powered by Design",
         //             heading: "Karachi Lorem Ipsum 2",
         //             text: "Every Sky47 facility is GPU-optimized enabling high-performance AI/ML workloads, deep learning, and GPU-as-a-Service (GPUaaS)."
         //         },
         //         {
-        //             img: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/Icons-All-2-1.png",
+        //             img: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/Icons-All-2-1.png",
         //             alt: "Quantum & Cloud-Native Ready",
         //             heading: "Karachi Lorem Ipsum 3",
         //             text: "Architected for the future with modular, software-defined environments optimized for quantum, Kubernetes, and edge workloads."
         //         }
         //     ],
         //     images: [
-        //         { type: "video", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" },
+        //         { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" },
         //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/1-scaled.jpg" },
         //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/2-scaled.jpg" },
         //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/3-scaled.jpg" },
         //         { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/4-scaled.jpg" },
-        //         { type: "video", src: "https://sky47b.activ8.digital/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" }
+        //         { type: "video", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/07/envato_video_gen_Jun_16_2025_13_09_45.mp4" }
         //     ]
         // }
     ];
