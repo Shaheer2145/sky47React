@@ -2,10 +2,10 @@ import MiniHeroSection from '../components/MiniHeroSection';
 import ContentBelowHeroBanner from '../components/ContentBelowHeroBanner';
 import useSWR from 'swr';
 import { Helmet } from 'react-helmet';
+import { secureFetcher, SECURITY_CONFIG } from '../config/security';
 
 function Leadership() {
-    const fetcher = (...args) => fetch(...args).then(res => res.json())
-    const { data: LeadershipData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/189', fetcher);
+    const { data: LeadershipData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/189`, secureFetcher);
 
     return (
         <>

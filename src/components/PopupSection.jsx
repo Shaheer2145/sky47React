@@ -1,9 +1,12 @@
 import React, { useEffect } from 'react';
 import useSWR from 'swr'
 import { useState } from 'react';
+import DOMPurify from 'dompurify';
+import { SECURITY_CONFIG, RateLimiter } from '../config/security';
 
 function PopupSection({ popup, title = null, img = null }) {
   const [formErrors, setFormErrors] = useState({});
+  const rateLimiter = new RateLimiter(SECURITY_CONFIG.RATE_LIMIT_DURATION);
 
   const [formData, setFormData] = useState({
     name: '',
@@ -17,6 +20,11 @@ function PopupSection({ popup, title = null, img = null }) {
     gdprConsent: false,
     form_title: ''
   });
+
+  // Input sanitization function
+  const sanitizeInput = (input) => {
+    return DOMPurify.sanitize(input, { ALLOWED_TAGS: [] });
+  };
 
   const validateForm = () => {
     const errors = {};
@@ -112,12 +120,20 @@ function PopupSection({ popup, title = null, img = null }) {
   const [status, setStatus] = useState(null);
 
   const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value });
+    const sanitizedValue = sanitizeInput(e.target.value);
+    setFormData({ ...formData, [e.target.name]: sanitizedValue });
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus(null);
+
+    // Rate limiting check
+    if (!rateLimiter.canProceed()) {
+      const remainingTime = Math.ceil(rateLimiter.getRemainingTime() / 1000);
+      setStatus(`Please wait ${remainingTime} seconds before submitting again.`);
+      return;
+    }
 
     const isValid = validateForm();
     if (!isValid) return;
@@ -125,11 +141,14 @@ function PopupSection({ popup, title = null, img = null }) {
     setLoading(true);
 
     try {
-      const res = await fetch('https://sky47.com.pk/admin/wp-json/custom/v1/contact-form/', {
+      const res = await fetch(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.CONTACT_ENDPOINT}`, {
         method: 'POST',
         headers: {
-          'Content-Type': 'application/json'
+          'Content-Type': 'application/json',
+          'Accept': 'application/json',
+          'Origin': window.location.origin
         },
+        credentials: 'omit', // Don't send cookies for cross-origin requests
         body: JSON.stringify(formData)
       });
 

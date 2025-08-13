@@ -84,9 +84,9 @@ const Header = ({ data }) => {
     <header className="custom_header">
       <div className="header_content">
         <div className="nav_logo">
-          <a href="/">
+          <Link to="/">
             <img src="assets/img/sky-47.png" alt="Logo" />
-          </a>
+          </Link>
         </div>
         <div className="right_header_content">
           <nav className="header_nav">

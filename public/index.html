@@ -10,6 +10,34 @@
   <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
   <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
 
+  <!-- Security Headers -->
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  
+  <!-- Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self' 'unsafe-inline' 'unsafe-eval' https://sky47.com.pk https://sky47b.activ8.digital;
+    style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://sky47.com.pk https://sky47b.activ8.digital;
+    font-src 'self' https://fonts.gstatic.com https://sky47.com.pk https://sky47b.activ8.digital;
+    img-src 'self' data: https: https://sky47.com.pk https://sky47b.activ8.digital https://maps.app.goo.gl;
+    connect-src 'self' https://sky47.com.pk https://sky47b.activ8.digital;
+    media-src 'self' https://sky47.com.pk https://sky47b.activ8.digital;
+    frame-src 'self' https://maps.app.goo.gl;
+    object-src 'none';
+    base-uri 'self';
+    form-action 'self' https://sky47.com.pk;
+  ">
+
+  <!-- Force HTTPS in production -->
+  <meta http-equiv="upgrade-insecure-requests" content="1">
+
   <!-- Custom style  -->
   <link rel="stylesheet" href="%PUBLIC_URL%/assets/css/light_style.css" />
   <link
@@ -26,12 +54,18 @@
   <!-- Open Graph basic tags -->
   <meta property="og:title" content="Sky47 Limited | Home" />
   <meta property="og:description"
-    content="Powering Pakistan’s First AI-Ready Digital Infrastructure" />
+    content="Powering Pakistan's First AI-Ready Digital Infrastructure" />
   <meta property="og:image" content="%PUBLIC_URL%/shareable_img.png" />
   <meta property="og:url" content="https://sky47.com.pk/vapt" />
   <meta property="og:type" content="website" />
 
-  <!-- <meta data-fr-http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://sky47.activ8.digital/;"> -->
+  <!-- Force HTTPS redirect script -->
+  <script>
+    // Force HTTPS in production
+    if (window.location.protocol === 'http:' && window.location.hostname !== 'localhost') {
+      window.location.href = window.location.href.replace('http:', 'https:');
+    }
+  </script>
 
 </head>
 

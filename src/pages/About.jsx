@@ -6,14 +6,15 @@ import PopupSection from '../components/PopupSection';
 import useSWR from 'swr'
 import { Helmet } from 'react-helmet';
 import { useEffect, useState } from 'react';
+import { secureFetcher, SECURITY_CONFIG } from '../config/security';
 
 function AboutUs() {
 
   const [popup, setPopup] = useState(false);
 
 
-  const fetcher = (...args) => fetch(...args).then(res => res.json())
-  const { data: AboutData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/148', fetcher);
+  const { data: AboutData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/148`, secureFetcher);
+  
   // Counter animation effect
   useEffect(() => {
     const animateCounters = () => {

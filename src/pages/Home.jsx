@@ -18,11 +18,19 @@ function Home() {
     setPopup(x);
   }
 
-  const fetcher = (...args) => fetch(...args).then(res => res.json())
-  const { data: homeData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/8', fetcher);
-  const { data: partnerData, error: partnerError, isLoading: partnertLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/ourpartnerslider?per_page=17&v=2', fetcher);
-  const { data: aboutFutureData, error: aboutFutureError, isLoading: aboutFutureLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/aboutfutureslider?per_page=17&v=2', fetcher);
-  const { data: servicessliderData, error: servicessliderError, isLoading: servicessliderLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/servicesslider?per_page=100&orderby=date&order=asc', fetcher);
+  // Enhanced fetcher with security headers
+  const secureFetcher = (url) => fetch(url, {
+    headers: {
+      'Accept': 'application/json',
+      'Origin': window.location.origin
+    },
+    credentials: 'omit'
+  }).then(res => res.json());
+
+  const { data: homeData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/8', secureFetcher);
+  const { data: partnerData, error: partnerError, isLoading: partnertLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/ourpartnerslider?per_page=17&v=2', secureFetcher);
+  const { data: aboutFutureData, error: aboutFutureError, isLoading: aboutFutureLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/aboutfutureslider?per_page=17&v=2', secureFetcher);
+  const { data: servicessliderData, error: servicessliderError, isLoading: servicessliderLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/servicesslider?per_page=100&orderby=date&order=asc', secureFetcher);
 
   // Section refs and inView hooks
   const [heroRef, heroInView] = useInView({ triggerOnce: true, threshold: 0.2 });

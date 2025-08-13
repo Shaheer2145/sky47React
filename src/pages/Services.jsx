@@ -5,6 +5,7 @@ import PopupSection from '../components/PopupSection';
 import { Helmet } from 'react-helmet';
 import useSWR from 'swr';
 import { useState } from 'react';
+import { secureFetcher, SECURITY_CONFIG } from '../config/security';
 
 function Services() {
     const [popup, setPopup] = useState(false);
@@ -12,10 +13,10 @@ function Services() {
     const OpenPopup = (x) => {
         setPopup(x);
     }
-    const fetcher = (...args) => fetch(...args).then(res => res.json())
-    const { data: ServicesData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/176', fetcher);
-
-    const { data: servicessliderData, error: servicessliderError, isLoading: servicessliderLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/servicesslider?per_page=100&orderby=date&order=asc', fetcher);
+    
+    const { data: ServicesData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/176`, secureFetcher);
+    const { data: servicessliderData, error: servicessliderError, isLoading: servicessliderLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_SERVICES_ENDPOINT}?per_page=100&orderby=date&order=asc`, secureFetcher);
+    
     return (
         <>
             <Helmet>

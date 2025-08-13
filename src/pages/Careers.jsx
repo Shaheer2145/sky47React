@@ -3,10 +3,10 @@ import MiniHeroSection from '../components/MiniHeroSection';
 import ContentBelowHeroBanner from '../components/ContentBelowHeroBanner';
 import useSWR from 'swr';
 import { Helmet } from 'react-helmet';
+import { secureFetcher, SECURITY_CONFIG } from '../config/security';
 
 function Careers() {
-    const fetcher = (...args) => fetch(...args).then(res => res.json());
-    const { data: CareersData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/183', fetcher);
+    const { data: CareersData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/183`, secureFetcher);
 
     const [keyword, setKeyword] = useState('');
     const [location, setLocation] = useState('');

@@ -10,6 +10,7 @@ import Careers from './pages/Careers';
 import Leadership from './pages/Leadership';
 import Facilities from './pages/Facilities';
 import React from 'react';
+import { secureFetcher, SECURITY_CONFIG } from './config/security';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -22,11 +23,27 @@ function ScrollToTop() {
 }
 
 function App() {
-  const fetcher = (...args) => fetch(...args).then(res => res.json());
-
-  const { data: navigationData } = useSWR('https://sky47.com.pk/admin/wp-json/custom/v1/menu', fetcher);
+  const { data: navigationData } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.MENU_ENDPOINT}`, secureFetcher);
   
   React.useEffect(() => {
+    // Security: Remove development information in production
+    if (window.location.hostname !== 'localhost') {
+      // Hide console logs in production
+      console.log = () => {};
+      console.warn = () => {};
+      console.error = () => {};
+    }
+
+    // Security: Prevent caching of sensitive pages
+    if (window.location.pathname.includes('/contact') || 
+        window.location.pathname.includes('/admin')) {
+      // Add no-cache headers for sensitive pages
+      const meta = document.createElement('meta');
+      meta.httpEquiv = 'Cache-Control';
+      meta.content = 'no-cache, no-store, must-revalidate';
+      document.head.appendChild(meta);
+    }
+
     const preloader = document.getElementById('preloader');
     const body = document.body;
 
