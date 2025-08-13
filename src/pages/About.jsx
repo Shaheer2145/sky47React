@@ -52,7 +52,7 @@ function AboutUs() {
         <div className="card-wrapper">
           <div className="card">
             <div className="card-content">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/Icons-All-8.png " alt="Location Icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Icons-All.png" alt="Location Icon" />
               <h3><span className="counter" data-target="3">0</span>+ Sites</h3>
             </div>
             <p>Strategically located data center campuses across Pakistan for regional resilience and low-latency delivery.</p>
@@ -60,7 +60,7 @@ function AboutUs() {
           <div className="separator"></div>
           <div className="card">
             <div className="card-content">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/leaf.png" alt="Leaf Icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Icons-All-1.png" alt="Leaf Icon" />
               <h3><span className="counter" data-target="50">0</span>MW+ Power</h3>
             </div>
             <p>High-capacity infrastructure designed to support hyperscale, AI, and enterprise-grade workloads.</p>
@@ -68,7 +68,7 @@ function AboutUs() {
           <div className="separator"></div>
           <div className="card">
             <div className="card-content">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/blocks.png" alt="Blocks Icon" />
+              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Icons-All-2.png" alt="Blocks Icon" />
               <h3><span className="counter" data-target="3000">0</span>+ Racks</h3>
             </div>
             <p>Scalable colocation space with high-density rack support for GPU clusters, cloud nodes, and critical systems.</p>
