@@ -84,7 +84,7 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter basename="/vapt">
+    <BrowserRouter>
      
       <ScrollToTop />
       <Header data={navigationData} />
