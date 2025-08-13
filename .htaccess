@@ -1,6 +1,6 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteBase /vapt/
+  RewriteBase /
 
   # Don't rewrite existing files or directories
   RewriteCond %{REQUEST_FILENAME} !-f
@@ -8,4 +8,100 @@
 
   # Redirect everything else to index.html
   RewriteRule ^ index.html [L]
+</IfModule>
+<IfModule mod_headers.c>
+    Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+
+# ========================================
+# SECURITY HEADERS FOR CLICKJACKING PROTECTION
+# ========================================
+
+# Enable mod_headers (if not already enabled)
+<IfModule mod_headers.c>
+    
+    # X-Frame-Options: DENY - Prevents clickjacking
+    Header always set X-Frame-Options "DENY"
+    
+    # Content Security Policy with frame-ancestors
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://sky47.com.pk https://sky47b.activ8.digital; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://sky47.com.pk https://sky47b.activ8.digital; font-src 'self' https://fonts.gstatic.com https://sky47.com.pk https://sky47b.activ8.digital; img-src 'self' data: https: https://sky47.com.pk https://sky47b.activ8.digital https://maps.app.goo.gl; connect-src 'self' https://sky47.com.pk https://sky47b.activ8.digital; media-src 'self' https://sky47.com.pk https://sky47b.activ8.digital; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://sky47.com.pk;"
+    
+    # Additional Security Headers
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    
+    # Cache Control for sensitive pages
+    <FilesMatch "\.(html|htm|php)$">
+        Header always set Cache-Control "no-cache, no-store, must-revalidate"
+        Header always set Pragma "no-cache"
+        Header always set Expires "0"
+    </FilesMatch>
+    
+</IfModule>
+
+# ========================================
+# ADDITIONAL SECURITY MEASURES
+# ========================================
+
+# Block access to sensitive files
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|inc|bak|sql)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Block access to WordPress files (if applicable)
+<FilesMatch "^(wp-config\.php|readme\.html|license\.txt)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Prevent directory browsing
+Options -Indexes
+
+# Block access to hidden files
+<FilesMatch "^\.">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# ========================================
+# FORCE HTTPS
+# ========================================
+
+# Redirect HTTP to HTTPS
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ========================================
+# PERFORMANCE & CACHING
+# ========================================
+
+# Enable compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+</IfModule>
+
+# Cache static assets
+<IfModule mod_expires.c>
+    ExpiresActive on
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
 </IfModule>
