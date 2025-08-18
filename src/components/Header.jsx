@@ -113,7 +113,7 @@ const Header = ({ data }) => {
                 </li> */}
             <div className="reserved_main_mob">
               <a href="/">
-                <img src="https://sky47.com.pk/admin/assets/img/sky-47.png" alt="Logo" />
+                <img src="assets/img/sky-47.png " alt="Logo" />
               </a>
               <p>Sky47 Copyright Reserved</p>
             </div>

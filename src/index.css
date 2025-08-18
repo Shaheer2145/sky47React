@@ -6604,6 +6604,12 @@ form.filter_job_main .filter_right {
         max-width: 96% !important;
     }
 
+      .flag-popup-overlay button{
+        
+    top: 87px !important;
+    right: 24px !important;
+    }
+
     .what_we_stand_for {
         margin-bottom: 30px;
     }

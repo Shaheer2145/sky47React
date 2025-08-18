@@ -40,13 +40,13 @@ function App() {
     // Check if popup was closed before
     const FlagpopupClosed = localStorage.getItem('FlagpopupClosed');
     if (!FlagpopupClosed) {
-      setShowPopup(true);
+      setShowPopup(false);
     }
   }, []);
 
   const handleClosePopup = () => {
     setShowPopup(false);
-    localStorage.setItem('FlagpopupClosed', 'true');
+    localStorage.setItem('FlagpopupClosed', 'false');
   };
 
   // ==== Preloader Logic (Your Existing Code) ====

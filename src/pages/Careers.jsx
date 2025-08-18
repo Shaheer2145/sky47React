@@ -14,25 +14,44 @@ function Careers() {
 
     const jobList = [
         {
+            title: 'Senior Executive Procurement𝘁',
+            type: 'Full time',
+            salary: '03 - 05 Years',
+            location: 'Karachi, Pakistan',
+            redirect: false,
+            apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-%F0%9D%97%A6%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BF-%F0%9D%97%98%F0%9D%98%85%F0%9D%97%B2%F0%9D%97%B0%F0%9D%98%82%F0%9D%98%81-activity-7360939403227127809-zvw_/?utm_source=share&utm_medium=member_ios&rcm=ACoAAAQD1hcB5fstHW3ZG72xUxsk2Hy0PLudb88',
+        },
+        {
+            title: 'Senior Manager Products',
+            type: 'Full time',
+            salary: '08+ Years',
+            location: 'Karachi, Pakistan',
+            redirect: false,
+            apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-senior-manager-products-activity-7360528200382169088-IW09/?utm_source=share&utm_medium=member_ios&rcm=ACoAAAQD1hcB5fstHW3ZG72xUxsk2Hy0PLudb88',
+        },
+        {
             title: 'Sales Coordinator',
             type: 'Full time',
             salary: '01 - 03 Years',
             location: 'Islamabad, Pakistan',
-            apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-sales-coordinator-location-activity-7356941164320645120-D8Uj?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADOKL6sBcgbeaZ9K8P7wLjtlklTwqJ0FuDw',
+            redirect: false,
+            apply_url: 'mailto:Careers@sky47.com.pk',
         },
         {
             title: 'Manager Cloud Products',
             type: 'Full time',
             salary: '04 - 06 Years',
             location: 'Karachi, Pakistan',
-            apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-manager-cloud-products-activity-7356203360342962178-Meef?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADOKL6sBcgbeaZ9K8P7wLjtlklTwqJ0FuDw',
+            redirect: false,
+            apply_url: 'mailto:Careers@sky47.com.pk',
         },
         {
             title: 'Senior Executive Procurement',
             type: 'Full time',
             salary: '03 - 05+ Years',
             location: 'Karachi, Pakistan',
-            apply_url: 'https://www.linkedin.com/posts/sky47limited_hiring-alert-%F0%9D%97%A6%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%BC%F0%9D%97%BF-%F0%9D%97%98%F0%9D%98%85%F0%9D%97%B2%F0%9D%97%B0%F0%9D%98%82%F0%9D%98%81-activity-7358354812582735873-SPD8?utm_source=share&utm_medium=member_desktop&rcm=ACoAACEbIj4BXDdaa2BzJ_lMqjnv_FITM_i4-oU',
+            redirect: false,
+            apply_url: 'mailto:Careers@sky47.com.pk',
         }
     ];
 

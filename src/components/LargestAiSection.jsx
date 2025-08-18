@@ -29,7 +29,7 @@ const LargestAiSection = ({ data }) => {
                             playsInline
                             style={{ width: '100%', display: 'block' }}
                         >
-                            <source src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/Sky47-Timelapse-03-1.mp4" type="video/mp4" />
+                            <source src="https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/Sky47-Timelapse-03-1.mp4" type="video/mp4" />
                             Your browser does not support the video tag.
                         </video>
                     </div>

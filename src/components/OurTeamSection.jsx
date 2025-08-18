@@ -45,10 +45,10 @@ const teamData = [
     linkedin: 'https://www.linkedin.com/in/omar-ahmad-3b0a8216/',
   },
   {
-    name: 'Ali Raza',
-    designation: 'Senior Manager Marketing - Commercial',
-    image: 'assets/img/05.png',
-    linkedin: 'https://www.linkedin.com/in/ali-raza-7876851a/',
+    name: 'Nazia Khan',
+    designation: 'Manager legal',
+    image: 'assets/img/legal-manager.jpg',
+    linkedin: 'https://www.linkedin.com/in/nazia-khan-171a18142/',
   },
 ];
 

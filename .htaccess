@@ -14,34 +14,6 @@
 </IfModule>
 
 
-# ========================================
-# SECURITY HEADERS FOR CLICKJACKING PROTECTION
-# ========================================
-
-# Enable mod_headers (if not already enabled)
-<IfModule mod_headers.c>
-    
-    # X-Frame-Options: DENY - Prevents clickjacking
-    Header always set X-Frame-Options "DENY"
-    
-    # Content Security Policy with frame-ancestors
-    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://sky47.com.pk https://sky47b.activ8.digital; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://sky47.com.pk https://sky47b.activ8.digital; font-src 'self' https://fonts.gstatic.com https://sky47.com.pk https://sky47b.activ8.digital; img-src 'self' data: https: https://sky47.com.pk https://sky47b.activ8.digital https://maps.app.goo.gl; connect-src 'self' https://sky47.com.pk https://sky47b.activ8.digital; media-src 'self' https://sky47.com.pk https://sky47b.activ8.digital; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://sky47.com.pk;"
-    
-    # Additional Security Headers
-    Header always set X-Content-Type-Options "nosniff"
-    Header always set X-XSS-Protection "1; mode=block"
-    Header always set Referrer-Policy "strict-origin-when-cross-origin"
-    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
-    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
-    
-    # Cache Control for sensitive pages
-    <FilesMatch "\.(html|htm|php)$">
-        Header always set Cache-Control "no-cache, no-store, must-revalidate"
-        Header always set Pragma "no-cache"
-        Header always set Expires "0"
-    </FilesMatch>
-    
-</IfModule>
 
 # ========================================
 # ADDITIONAL SECURITY MEASURES

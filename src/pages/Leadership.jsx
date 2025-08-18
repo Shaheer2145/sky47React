@@ -37,7 +37,7 @@ function Leadership() {
                                     <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
-                            <h3 className="person-name">Hassan Abbass</h3>
+                            <h3 className="person-name">Hassan Abbas</h3>
                             <p className="person-title">Chief Executive Officer</p>
                         </div>
                     </div>
@@ -61,7 +61,7 @@ function Leadership() {
                                     <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
-                            <h3 className="person-name">Brig Dr Syed Imran Akhtar (retd)</h3>
+                            <h3 className="person-name">Brig Dr Syed Imran Akhtar (Ret.)</h3>
                             <p className="person-title">Company Secretary</p>
                         </div>
                     </div>
@@ -133,20 +133,20 @@ function Leadership() {
                                     <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
-                            <h3 className="person-name">Brig Rashid Mehmood Malik (Retd)</h3>
+                            <h3 className="person-name">Brig Rashid Mehmood Malik (Ret.)</h3>
                             <p className="person-title">Head Admin & Security</p>
                         </div>
                     </div>
 
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/ali-raza.png')" }}>
+                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/legal-manager-1.jpg')" }}>
                         <div className="person-info">
                             <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/ali-raza-7876851a/" target="_blank">
+                                <a href="https://www.linkedin.com/in/nazia-khan-171a18142/" target="_blank">
                                     <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
                                 </a>
                             </div>
-                            <h3 className="person-name">Ali Raza</h3>
-                            <p className="person-title">Senior Manager Marketing</p>
+                            <h3 className="person-name">Nazia Khan</h3>
+                            <p className="person-title">Manager legal</p>
                         </div>
                     </div>
 
