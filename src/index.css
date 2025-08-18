@@ -3751,6 +3751,11 @@ body.dark_theme .more-section .section-subtitle {
     line-height: 28px;
 }
 
+p.person-title p {
+    margin: 0px;
+    padding: 0px;
+}
+
 .linkedin-icon {
     position: absolute;
     top: 26px;

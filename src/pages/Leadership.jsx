@@ -3,170 +3,87 @@ import ContentBelowHeroBanner from '../components/ContentBelowHeroBanner';
 import useSWR from 'swr';
 import { Helmet } from 'react-helmet';
 import { secureFetcher, SECURITY_CONFIG } from '../config/security';
+import DOMPurify from 'dompurify';
 
 function Leadership() {
-    const { data: LeadershipData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/189`, secureFetcher);
+    const { data: LeadershipData, error, isLoading } = useSWR(
+        `${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/189`,
+        secureFetcher
+    );
+
+    const { data: LeadershipPost, error: LeadershipPostError, isLoading: LeadershipPostIsLoading } = useSWR(
+        'https://sky47.activ8.digital/cms/wp-json/wp/v2/leadership?per_page=100&_embed',
+        secureFetcher
+    );
+
+    if (isLoading || LeadershipPostIsLoading) return <p>Loading...</p>;
+    if (error || LeadershipPostError) return <p>Error loading data.</p>;
+
+    // Sort LeadershipPost based on leadership_order.member_order
+    const sortedLeadershipPost = LeadershipPost?.sort((a, b) => {
+        const orderA = parseInt(a.acf?.leadership_order?.member_order || '9999', 10);
+        const orderB = parseInt(b.acf?.leadership_order?.member_order || '9999', 10);
+        return orderA - orderB;
+    });
 
     return (
         <>
             <Helmet>
                 <title>Sky47 | Leadership</title>
             </Helmet>
+
             <MiniHeroSection data={LeadershipData?.acf?.hero_banner} />
             <ContentBelowHeroBanner data={LeadershipData?.acf?.content_below_hero_banner} />
 
-            {/* Leadership page Team members section start */}
+            {/* Leadership Team Members Section */}
             <div className="people-section">
                 <div className="people-grid">
-                    {/* <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Faheem-Haider.jpg')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/haiderfaheem/?originalSubdomain=uk" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
+                    {sortedLeadershipPost?.map((member) => {
+                        const name = member.title.rendered;
+                        const designation = member.acf?.leadership_order?.member_designation || 'No designation';
+                        const linkedin = member.acf?.leadership_order?.['member_linked_in_profile_url'] || '#';
+                        const imageUrl = member._embedded?.['wp:featuredmedia']?.[0]?.source_url || 'https://sky47.com.pk/admin/wp-content/uploads/2025/07/placeholder.png';
+
+                        // Debug log
+                        console.log(`Member: ${name}`, {
+                            hasEmbedded: !!member._embedded,
+                            hasFeaturedMedia: !!member._embedded?.['wp:featuredmedia'],
+                            sourceUrl: member._embedded,
+                            memberOrder: member.acf?.leadership_order?.member_order,
+                            designation: member.acf?.leadership_order?.member_designation,
+                            linkedin: member.acf?.leadership_order?.['member_linked_in_profile_url'],
+                        });
+
+                        return (
+                            <div
+                                key={member.id}
+                                className="person-card"
+                                style={{ backgroundImage: `url(${imageUrl})` }}
+                            >
+                                <div className="person-info">
+                                    <div className="linkedin-icon">
+                                        <a href={linkedin} target="_blank" rel="noreferrer">
+                                            <img
+                                                src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png"
+                                                alt="linkedin-icon"
+                                            />
+                                        </a>
+                                    </div>
+                                    <h3 className="person-name">{name}</h3>
+                                    <p
+                                        className="person-title"
+                                        dangerouslySetInnerHTML={{
+                                            __html: DOMPurify.sanitize(designation || '')
+                                        }}
+                                    ></p>
+                                </div>
                             </div>
-                            <h3 className="person-name">Mr. Faheem Haider</h3>
-                            <p className="person-title">Chairman</p>
-                        </div>
-                    </div> */}
-                    
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/hassan-abbas.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/abbashassan/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Hassan Abbas</h3>
-                            <p className="person-title">Chief Executive Officer</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/muhammad-ali.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/muhammad-ali-135/" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Muhammad Ali</h3>
-                            <p className="person-title">Chief Technology Information Officer</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/brig-syed-imran-akhtar.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/syedimranakhtar/?originalSubdomain=pk" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Brig Dr Syed Imran Akhtar (Ret.)</h3>
-                            <p className="person-title">Company Secretary</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Bilal.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/bilal-rafi-0a2484142/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_apphttps://www.linkedin.com/in/bilal-rafi-0a2484142?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_apphttps://www.linkedin.com/in/bilal-rafi-0a2484142?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Bilal Rafi </h3>
-                            <p className="person-title">Chief Financial Officer</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Toseef.jpg')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/tauseefaslam/" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Tauseef Aslam </h3>
-                            <p className="person-title">Chief Information Security Officer</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/ashar-irshad.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/ashar-irshad-ab13535/" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Ashar Irshad</h3>
-                            <p className="person-title">Director Marketing</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Omer-Sarwar.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/omer-sarwar-6670ba11?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Omer Sarwar</h3>
-                            <p className="person-title">Director Sales</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Qasim.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/qasim-nawaz-b852726" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Qasim Nawaz</h3>
-                            <p className="person-title">Head of HR</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/Brig-Rashid-Mehmood-Malik-Retd.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="#" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Brig Rashid Mehmood Malik (Ret.)</h3>
-                            <p className="person-title">Head Admin & Security</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/legal-manager-1.jpg')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/nazia-khan-171a18142/" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Nazia Khan</h3>
-                            <p className="person-title">Manager legal</p>
-                        </div>
-                    </div>
-
-                    <div className="person-card" style={{ backgroundImage: "url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/06.png')" }}>
-                        <div className="person-info">
-                            <div className="linkedin-icon">
-                                <a href="https://www.linkedin.com/in/omar-ahmad-3b0a8216/" target="_blank">
-                                    <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/07/linkedin.png" alt="linkedin-icon" />
-                                </a>
-                            </div>
-                            <h3 className="person-name">Omar Ahmed</h3>
-                            <p className="person-title">Manager Procurement - Supply Chain</p>
-                        </div>
-                    </div>
-
-
-
+                        );
+                    })}
                 </div>
             </div>
         </>
     );
 }
+
 export default Leadership;
