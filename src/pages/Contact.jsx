@@ -1,5 +1,6 @@
 import MiniHeroSection from '../components/MiniHeroSection';
 import ContentBelowHeroBanner from '../components/ContentBelowHeroBanner';
+import FaqsSection from '../components/FaqsSection';
 import useSWR from 'swr'
 import { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet';
@@ -141,15 +142,8 @@ function ContactUs() {
 
 
   const { data: ContactData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/171`, secureFetcher);
+  const { data: ContactDetailData, error: ContactDetailDataError, isLoading: ContactDetailDataLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/171', secureFetcher);
 
-
-  // Accordion toggle logic using React state
-
-  const [activeAccordion, setActiveAccordion] = useState(0);
-
-  const toggleAccordion = (index) => {
-    setActiveAccordion(activeAccordion === index ? null : index);
-  };
   return (
     <>
       <Helmet>
@@ -163,33 +157,46 @@ function ContactUs() {
         {/* Left Section - Contact Details */}
         <div className="contact-container">
           <div className="contact-header">
-            <h2 className="contact-title">Contact Us</h2>
+            <h2 className="contact-title">{ContactDetailData?.acf?.contact_info_section?.main_heading}</h2>
             <p className="contact-description">
-              Discover how Sky47's infrastructure can support your digital transformation.
+              {ContactDetailData?.acf?.contact_info_section?.contact_para}
             </p>
           </div>
 
-          <div className="contact-info">
-            <div className="contact-item">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/envlp.png" alt="Email" className="contact-icon" />
-              <a href="mailto:info@sky47.com.pk" className="contact-link">
-                <span className="contact-text">info@sky47.com.pk</span>
-              </a>
-            </div>
-
-            {/* <div className="contact-item">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/phone.png" alt="Phone" className="contact-icon" />
-              <a href="tel:+923000990810" className="contact-link">
-                <span className="contact-text">+92 300-0990810</span>
-              </a>
-            </div> */}
-
-            <div className="contact-item">
-              <img src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/location.png" alt="Location" className="contact-icon" />
-              <a href="https://maps.app.goo.gl/oFL52vNgstD7gkHq5" target="_blank" className="contact-link">
-                <span className="contact-text">Farid Business Park, I-10/3, Islamabad</span>
-              </a>
-            </div>
+          <div className="footer_right contact_page_details">
+            <ul className="contact_info">
+              <li>
+                <a href={ContactDetailData?.acf?.contact_info_section?.email_link} >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="25" height="19" viewBox="0 0 25 19"
+                    fill="none">
+                    <path
+                      d="M23.1948 0.276367H1.31651C1.13518 0.276367 0.961281 0.348399 0.833062 0.476617C0.704844 0.604835 0.632812 0.778736 0.632812 0.960065V16.4572C0.632812 16.8803 0.800888 17.2861 1.10006 17.5852C1.39924 17.8845 1.80501 18.0525 2.22811 18.0525H22.2832C22.7063 18.0525 23.1121 17.8845 23.4113 17.5852C23.7104 17.2861 23.8785 16.8803 23.8785 16.4572V0.960065C23.8785 0.778736 23.8065 0.604835 23.6783 0.476617C23.5501 0.348399 23.3761 0.276367 23.1948 0.276367ZM12.2557 10.0601L3.07361 1.64376H21.4377L12.2557 10.0601ZM9.25537 9.16443L2.00021 15.8145V2.51434L9.25537 9.16443ZM10.2672 10.092L11.7999 11.4913C11.9259 11.6066 12.0905 11.6705 12.2614 11.6705C12.4322 11.6705 12.5968 11.6066 12.7229 11.4913L14.2498 10.092L21.4377 16.6851H3.07475L10.2672 10.092ZM15.256 9.16443L22.5111 2.51434V15.8145L15.256 9.16443Z"
+                      fill="#28B34B" />
+                  </svg> {ContactDetailData?.acf?.contact_info_section?.email}
+                </a>
+              </li>
+              {/* <li>
+                  <a href="tel:+923000990810">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="29" height="28" viewBox="0 0 29 28"
+                          fill="none">
+                          <path
+                              d="M18.7085 16.9098C18.8557 16.8118 19.0251 16.752 19.2014 16.7361C19.3775 16.72 19.5549 16.7482 19.7174 16.818L25.9869 19.6271C26.1983 19.7174 26.3746 19.8737 26.4896 20.0726C26.6046 20.2715 26.6521 20.5023 26.625 20.7304C26.4185 22.274 25.6585 23.69 24.4862 24.7151C23.3139 25.7401 21.8091 26.3046 20.2519 26.3033C15.4568 26.3033 10.858 24.3986 7.46739 21.0079C4.07672 17.6173 2.17188 13.0185 2.17188 8.2234C2.17069 6.66613 2.73512 5.16144 3.76021 3.98913C4.78529 2.81683 6.20125 2.05674 7.74477 1.8502C7.97294 1.8231 8.20375 1.87061 8.40266 1.98564C8.60157 2.10067 8.75788 2.27703 8.84818 2.48832L11.6572 8.76314C11.7262 8.9243 11.7543 9.10003 11.739 9.27468C11.7237 9.44933 11.6655 9.61749 11.5695 9.76418L8.72854 13.1422C8.62777 13.2942 8.56817 13.4699 8.55558 13.6518C8.543 13.8339 8.57786 14.016 8.65674 14.1804C9.75616 16.4312 12.0826 18.7298 14.34 19.8185C14.5053 19.8971 14.6883 19.9312 14.8709 19.9174C15.0533 19.9037 15.2292 19.8426 15.3809 19.7401L18.7085 16.9098Z"
+                              stroke="#28B34B" strokeWidth="1.82319" strokeLinecap="round"
+                              strokeLinejoin="round" />
+                      </svg> +92 300-0990810
+                  </a>
+              </li> */}
+              <li>
+                <a href={ContactDetailData?.acf?.contact_info_section?.address_map_link} target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="27" viewBox="0 0 22 27"
+                    fill="none">
+                    <path
+                      d="M11.0419 6.30161C10.1854 6.30161 9.34826 6.55557 8.63619 7.03136C7.92411 7.50715 7.3691 8.18342 7.04138 8.97464C6.71364 9.76586 6.62789 10.6365 6.79497 11.4765C6.96205 12.3164 7.37445 13.088 7.98002 13.6935C8.58559 14.2991 9.35714 14.7115 10.1971 14.8786C11.0371 15.0456 11.9077 14.9599 12.6989 14.6322C13.4901 14.3044 14.1664 13.7494 14.6421 13.0374C15.118 12.3253 15.3719 11.4881 15.3719 10.6317C15.3719 9.48329 14.9157 8.38191 14.1037 7.56986C13.2916 6.75781 12.1903 6.30161 11.0419 6.30161ZM11.0419 13.5943C10.4559 13.5943 9.88308 13.4206 9.39587 13.095C8.90866 12.7695 8.52892 12.3068 8.30468 11.7655C8.08044 11.2241 8.02177 10.6284 8.13608 10.0537C8.25041 9.479 8.53257 8.9511 8.94692 8.53676C9.36126 8.12242 9.88916 7.84025 10.4639 7.72594C11.0386 7.61162 11.6343 7.67029 12.1756 7.89452C12.717 8.11876 13.1797 8.4985 13.5052 8.98571C13.8308 9.47292 14.0045 10.0457 14.0045 10.6317C14.0045 11.4175 13.6924 12.171 13.1368 12.7266C12.5812 13.2822 11.8276 13.5943 11.0419 13.5943ZM11.0419 0.832031C8.44374 0.835047 5.95291 1.86848 4.11577 3.70561C2.27864 5.54276 1.2452 8.03358 1.24219 10.6317C1.24219 14.1539 2.87622 17.8949 5.96768 21.4501C7.363 23.0625 8.93339 24.5149 10.6499 25.7802C10.7648 25.8605 10.9016 25.9037 11.0419 25.9037C11.1821 25.9037 11.3189 25.8605 11.4338 25.7802C13.1503 24.5149 14.7207 23.0625 16.116 21.4501C19.2075 17.8949 20.8415 14.1573 20.8415 10.6317C20.8384 8.03358 19.8051 5.54276 17.9679 3.70561C16.1308 1.86848 13.64 0.835047 11.0419 0.832031ZM11.0419 24.3638C9.33261 23.0442 2.60958 17.4253 2.60958 10.6317C2.60958 8.39532 3.49798 6.25054 5.07933 4.66918C6.6607 3.08782 8.80548 2.19943 11.0419 2.19943C13.2783 2.19943 15.4229 3.08782 17.0044 4.66918C18.5857 6.25054 19.4741 8.39532 19.4741 10.6317C19.4741 17.4253 12.7511 23.0442 11.0419 24.3638Z"
+                      fill="#28B34B" />
+                  </svg> {ContactDetailData?.acf?.contact_info_section?.address}
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
 
@@ -281,63 +288,7 @@ function ContactUs() {
           </form>
         </div>
       </div>
-      <div className="faqs-container">
-        <h2 className="faqs-title">FAQS</h2>
-
-        <div className="accordion-container">
-          {[
-            {
-              question: "What’s included in your colocation service?",
-              answer: "Rack space, power, cooling, physical security, and 24/7 NOC support."
-            },
-            {
-              question: "What SLAs do you offer for cloud uptime?",
-              answer: "We offer up to 99.99% uptime SLA backed by Tier III/IV certified infrastructure."
-            },
-            {
-              question: "Can I get a custom solution for hybrid environments?",
-              answer: "Yes, we design tailored hybrid setups combining cloud, colocation, and on-prem."
-            },
-            {
-              question: "Is Sky47 compliant with data sovereignty and local regulations?",
-              answer: "Yes, our infrastructure is fully aligned with Pakistan’s data residency and compliance policies."
-            },
-            {
-              question: "Do you offer support for AI/ML training workloads?",
-              answer: "Absolutely we support high-performance GPU compute for AI/ML training and inference."
-            },
-            {
-              question: "How scalable is your power and network infrastructure?",
-              answer: "Our facility is built for 10MW+ scalable power with redundant connectivity and dark fiber options."
-            },
-            {
-              question: "Can government and public sector entities host with Sky47?",
-              answer: "Yes, we’re designed to meet public sector compliance, procurement, and security standards."
-            },
-            {
-              question: "Is remote hands support included in colocation?",
-              answer: "Yes, basic remote hands are included; advanced support is available on SLA-based plans."
-            },
-            {
-              question: "How soon can I provision resources or rack space?",
-              answer: "Cloud resources are provisioned instantly; colocation setup can begin within days as per the provided TAT."
-            }
-          ].map((faq, idx) => (
-            <div className="accordion-item" key={idx}>
-              <button
-                className={`accordion-header${activeAccordion === idx ? " active" : ""}`}
-                onClick={() => toggleAccordion(idx)}
-              >
-                {faq.question}
-                <span className="accordion-icon"></span>
-              </button>
-              <div className={`accordion-content${activeAccordion === idx ? " active" : ""}`}>
-                <p className="accordion-text">{faq.answer}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
+      <FaqsSection data={ContactDetailData?.acf?.contact_faq_section} />
     </>
   );
 }

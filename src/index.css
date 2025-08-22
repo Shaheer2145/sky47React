@@ -1562,6 +1562,19 @@ body.dark_theme .contact_section {
     padding-bottom: 100px;
 }
 
+.contact_page_details ul.contact_info li {
+    margin-bottom: 40px;
+}
+
+.contact_page_details ul.contact_info li a {
+    font-size: 19.5px;
+}
+
+.contact_page_details ul.contact_info li:nth-last-child(1) {
+    margin-bottom: 0px;
+}
+
+
 .contact_section .contact_wrapper {
     width: 1565px;
     margin: 0 auto;
@@ -2782,42 +2795,42 @@ ul.footer_socials li a.youtube svg {
     height: 31px;
 }
 
-.foot_about_col ul.contact_info {
+ul.contact_info {
     padding: 0px;
     margin: 0px;
 }
 
-.foot_about_col ul.contact_info li {
+ul.contact_info li {
     list-style: none;
     margin-bottom: 15px;
 }
 
-.foot_about_col ul.contact_info li:nth-last-child(1) {
+ul.contact_info li:nth-last-child(1) {
     margin-bottom: 0px;
 }
 
-.foot_about_col ul.contact_info li a {
+ul.contact_info li a {
     display: flex;
     align-items: center;
     font-family: 'Montserrat', sans-serif;
     text-decoration: none;
 }
 
-body.dark_theme .foot_about_col ul.contact_info li a {
+body.dark_theme ul.contact_info li a {
     color: white;
 }
 
-.foot_about_col ul.contact_info li a svg {
+ul.contact_info li a svg {
     padding-right: 15px;
 }
 
-.foot_about_col ul.contact_info li:nth-child(2) a svg {
+ul.contact_info li:nth-child(2) a svg {
     width: 25px;
     height: 25px;
     padding-right: 13px;
 }
 
-.foot_about_col ul.contact_info li a:hover {
+ul.contact_info li a:hover {
     color: #28B34B;
 }
 

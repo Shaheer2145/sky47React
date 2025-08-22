@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import DOMPurify from 'dompurify';
 
-const OpenRolesSection = ({ data }) => {
+const OpenRolesSection = ({ data, careers }) => {
     const [keyword, setKeyword] = useState('');
     const [location, setLocation] = useState('');
     const [searchTriggered, setSearchTriggered] = useState(false);
 
-    console.log('API Data:', data); // Log incoming data for debugging
+    // console.log('API Data:', data);
 
     // Ensure jobList is an array
     const jobList = Array.isArray(data) ? data : [];
@@ -46,7 +46,7 @@ const OpenRolesSection = ({ data }) => {
     return (
         <div className="our-open-roles">
             <div className="header-column">
-                <h2 className="section-title">Our Open Roles</h2>
+                <h2 className="section-title">{careers?.open_roles_section_heading}</h2>
             </div>
 
             <div className="roles-container">

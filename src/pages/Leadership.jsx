@@ -12,7 +12,7 @@ function Leadership() {
     );
 
     const { data: LeadershipPost, error: LeadershipPostError, isLoading: LeadershipPostIsLoading } = useSWR(
-        'https://sky47.activ8.digital/cms/wp-json/wp/v2/leadership?per_page=100&_embed',
+        'https://sky47.com.pk/admin/wp-json/wp/v2/leadership?per_page=100&_embed',
         secureFetcher
     );
 
@@ -43,16 +43,6 @@ function Leadership() {
                         const designation = member.acf?.leadership_order?.member_designation || 'No designation';
                         const linkedin = member.acf?.leadership_order?.['member_linked_in_profile_url'] || '#';
                         const imageUrl = member._embedded?.['wp:featuredmedia']?.[0]?.source_url || 'https://sky47.com.pk/admin/wp-content/uploads/2025/07/placeholder.png';
-
-                        // Debug log
-                        console.log(`Member: ${name}`, {
-                            hasEmbedded: !!member._embedded,
-                            hasFeaturedMedia: !!member._embedded?.['wp:featuredmedia'],
-                            sourceUrl: member._embedded,
-                            memberOrder: member.acf?.leadership_order?.member_order,
-                            designation: member.acf?.leadership_order?.member_designation,
-                            linkedin: member.acf?.leadership_order?.['member_linked_in_profile_url'],
-                        });
 
                         return (
                             <div

@@ -16,7 +16,7 @@ function Services() {
     
     const { data: ServicesData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/176`, secureFetcher);
     const { data: servicessliderData, error: servicessliderError, isLoading: servicessliderLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_SERVICES_ENDPOINT}?per_page=100&orderby=date&order=asc`, secureFetcher);
-    
+
     return (
         <>
             <Helmet>
@@ -24,7 +24,7 @@ function Services() {
             </Helmet>
             <MiniHeroSection data={ServicesData?.acf?.hero_banner} />
             <ContentBelowHeroBanner data={ServicesData?.acf?.content_below_hero_banner} />
-            <ServicesPagePostSection sliderData={servicessliderData} popup={(x) => OpenPopup(x)} />
+            <ServicesPagePostSection sliderData={servicessliderData} popup={(x) => OpenPopup(x)} data={ServicesData?.acf?.services_page_content} />
             {popup && <PopupSection popup={(x) => OpenPopup(x)} />}
         </>
     );

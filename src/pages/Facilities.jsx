@@ -13,6 +13,8 @@ import { secureFetcher, SECURITY_CONFIG } from '../config/security';
 function Facilities() {
     const [popup, setPopup] = useState(false);
     const { data: FacilitiesData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/196`, secureFetcher);
+    const { data: AboutPageData, error: AboutPageDataError, isLoading: AboutPageDataLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/148', secureFetcher);
+
 
     return (
         <>
@@ -21,7 +23,7 @@ function Facilities() {
             </Helmet>
             <MiniHeroSection data={FacilitiesData?.acf?.hero_banner} />
             <ContentBelowHeroBanner data={FacilitiesData?.acf?.content_below_hero_banner} />
-            <FacilitiesTabSection />
+            <FacilitiesTabSection data={FacilitiesData?.acf?.grid_section?.gird_section_details}/>
             <div className="services_post_btn book_a_tour_sec">
                 <Link className="white_btn" onClick={() => setPopup(true)}>
                     Schedule a facility tour
@@ -31,7 +33,7 @@ function Facilities() {
                     </svg>
                 </Link>
             </div>
-            <ScaleableSection />
+            <ScaleableSection data={AboutPageData?.acf?.ai_ready_section}/>
             {popup && <PopupSection popup={(x) => setPopup(x)} title="Request a Facility Tour" img="facilities"/>}
         </>
     );

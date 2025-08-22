@@ -176,7 +176,7 @@ body.light_theme .footer_inner_sec ul li a:hover {
     color: #28B34B;
 }
 
-body.light_theme .foot_about_col ul li a {
+body.light_theme ul.contact_info li a {
     color: #000000;
 }
 body.light_theme .what_we_stand_for .service-card {

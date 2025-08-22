@@ -28,7 +28,7 @@ function Home() {
   }).then(res => res.json());
 
   const { data: homeData, error, isLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/8', secureFetcher);
-  const { data: partnerData, error: partnerError, isLoading: partnertLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/ourpartnerslider?per_page=17&v=2', secureFetcher);
+  const { data: partnerData, error: partnerError, isLoading: partnertLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/ourpartnerslider?per_page=99&v=2', secureFetcher);
   const { data: aboutFutureData, error: aboutFutureError, isLoading: aboutFutureLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/aboutfutureslider?per_page=17&v=2', secureFetcher);
   const { data: servicessliderData, error: servicessliderError, isLoading: servicessliderLoading } = useSWR( 'https://sky47.com.pk/admin/wp-json/wp/v2/servicesslider?per_page=100&orderby=date&order=asc', secureFetcher);
 
@@ -79,7 +79,7 @@ function Home() {
         animate={partnerInView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.8 }}
       >
-      <OurPartnerSection/>
+      <OurPartnerSection data={partnerData} partnerHead={homeData?.acf?.our_partners_section} />
       </motion.div>
       {popup && <PopupSection popup={(x)=> OpenPopup(x)} />}
     </>
