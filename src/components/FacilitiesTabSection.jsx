@@ -1,19 +1,38 @@
 import React, { useState } from 'react';
 import ACFImage from './acfImageGet';
 
-// Static Gallery Component (unchanged from previous)
-const ImageVideoGallery = () => {
+// ImageVideoGallery component (Named Export)
+export const ImageVideoGallery = ({ gallerydata = {} }) => {
   const [selectedImage, setSelectedImage] = useState(null);
 
-  // Static images array
-  const images = [
-    { type: "video", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/facility_v1.mp4" },
-    { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/1-scaled.jpg" },
-    { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/2-scaled.jpg" },
-    { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/3-scaled.jpg" },
-    { type: "img", src: "https://sky47.com.pk/admin/wp-content/uploads/2025/08/4-scaled.jpg" },
-    { type: "video", src: "https://sky47.activ8.digital/cms/wp-content/uploads/2025/08/facility_v2.mp4" }
-  ];
+  const {
+    top_video_url = "",
+    bottom_video_url = "",
+    top_images = [],
+    bottom_images = [],
+  } = gallerydata || {};
+
+  // Fixed UI structure
+  const arrangedItems = [
+    top_video_url
+      ? { type: "video", src: top_video_url, className: "large-left" }
+      : null,
+    top_images[0]
+      ? { type: "img", src: top_images[0].upload_image, className: "small-top-right" }
+      : null,
+    top_images[1]
+      ? { type: "img", src: top_images[1].upload_image, className: "small-top-right" }
+      : null,
+    bottom_images[0]
+      ? { type: "img", src: bottom_images[0].upload_image, className: "small-bottom-left" }
+      : null,
+    bottom_images[1]
+      ? { type: "img", src: bottom_images[1].upload_image, className: "small-bottom-left" }
+      : null,
+    bottom_video_url
+      ? { type: "video", src: bottom_video_url, className: "large-right" }
+      : null,
+  ].filter(Boolean); // null remove
 
   return (
     <div>
@@ -21,23 +40,12 @@ const ImageVideoGallery = () => {
         <h3 className="creativity-heading">Sky47 in Motion</h3>
         <p className="creativity-text">Capital Smart City Islamabad</p>
       </div>
-      <div className="image-grid">
-        {images.map((img, iidx) => {
-          const videoKey = `gallery-${iidx}`;
-          if (img.type === "video") {
-            return (
-              <div
-                key={iidx}
-                className={`grid-item ${
-                  iidx === 0
-                    ? "large-left"
-                    : iidx === images.length - 1
-                    ? "large-right"
-                    : iidx < 3
-                    ? "small-top-right"
-                    : "small-bottom-left"
-                }`}
-              >
+
+      {arrangedItems.length > 0 ? (
+        <div className="image-grid">
+          {arrangedItems.map((item, iidx) => (
+            <div key={`gallery-${iidx}`} className={`grid-item ${item.className}`}>
+              {item.type === "video" ? (
                 <video
                   className="hover-video"
                   muted
@@ -46,65 +54,93 @@ const ImageVideoGallery = () => {
                   loop
                   preload="auto"
                 >
-                  <source src={img.src} type="video/mp4" />
+                  <source src={item.src} type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
-              </div>
-            );
-          }
-          return (
-            <div
-              key={iidx}
-              className={`grid-item ${
-                iidx === 0
-                  ? "large-left"
-                  : iidx === images.length - 1
-                  ? "large-right"
-                  : iidx < 3
-                  ? "small-top-right"
-                  : "small-bottom-left"
-              }`}
-            >
-              <img
-                src={img.src}
-                alt="Facility Image"
-                onClick={() => setSelectedImage(img.src)}
-                style={{ cursor: "pointer" }}
-              />
+              ) : (
+                // Image ke liye div wrapper aur onClick handler
+                <div
+                  style={{ cursor: "pointer", width: "100%", height: "100%" }}
+                  onClick={() => setSelectedImage(item.src)}
+                >
+                  <ACFImage
+                    id={item.src}
+                    alt="Facility Image"
+                  />
+                </div>
+              )}
             </div>
-          );
-        })}
-      </div>
-      {/* Fullscreen Image Modal */}
+          ))}
+        </div>
+      ) : (
+        <p>No gallery data available</p>
+      )}
+
+      {/* Fullscreen Modal ab ImageVideoGallery component ke andar hai */}
       {selectedImage && (
-        <div className="fullscreen-modal" onClick={() => setSelectedImage(null)}>
-          <span className="close-btn" onClick={() => setSelectedImage(null)}>
+        <div
+          className="fullscreen-modal"
+          onClick={() => setSelectedImage(null)}
+          style={{
+            position: "fixed",
+            top: 0,
+            left: 0,
+            width: "100%",
+            height: "100%",
+            background: "rgba(0,0,0,0.8)",
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+            zIndex: 1000,
+          }}
+        >
+          <span
+            className="close-btn"
+            onClick={() => setSelectedImage(null)}
+            style={{
+              position: "absolute",
+              top: "20px",
+              right: "30px",
+              color: "#fff",
+              fontSize: "40px",
+              cursor: "pointer",
+            }}
+          >
             ×
           </span>
-          <img src={selectedImage} alt="Full View" className="fullscreen-image" />
+          <ACFImage
+            id={selectedImage}
+            alt="Full View"
+            className="fullscreen-image"
+            style={{
+              maxWidth: "90%",
+              maxHeight: "90%",
+              display: "block",
+              borderRadius: "10px",
+            }}
+          />
         </div>
       )}
     </div>
   );
 };
 
-const OurFacilitiesTabSection = ({ data }) => {
-  console.log("facilitiesTabs:", data);
+// OurFacilitiesTabSection component (Default Export)
+const OurFacilitiesTabSection = ({ data, gallerydata }) => {
+  console.log('facilitiesTabs data:', data);
+  console.log('gallerydata:', gallerydata);
 
-  // Agar data undefined ya empty hai, to fallback UI render karo
   if (!data || !Array.isArray(data)) {
     return <div>No data available</div>;
   }
 
-  // Sort data by grid_order_number (ascending)
   const sortedData = [...data].sort((a, b) => {
-    // Handle cases where grid_order_number might be undefined
     const orderA = a.grid_order_number ?? Number.MAX_SAFE_INTEGER;
     const orderB = b.grid_order_number ?? Number.MAX_SAFE_INTEGER;
     return orderA - orderB;
   });
 
-  console.log("sortedData:", sortedData); // Debugging sorted data
+  console.log('sortedData:', sortedData);
 
   return (
     <div className="facilities">
@@ -119,11 +155,19 @@ const OurFacilitiesTabSection = ({ data }) => {
                   <div className="frame-ellipse-2"></div>
                 </div>
               </div>
-              <ACFImage
-                id={item.grid_icon}
-                className="card-icon"
-                alt="card-icon"
-              />
+              {item.grid_image?.ID && (
+                <ACFImage
+                  id={item.grid_image.ID} 
+                  alt={item.grid_image.alt}
+                  className="card-image"
+                  style={{
+                    maxWidth: "90%",
+                    maxHeight: "90%",
+                    display: "block",
+                    borderRadius: "10px",
+                  }}
+                />
+              )}
               <div>
                 <h3 className="card-heading">{item.grid_heading}</h3>
                 <p className="card-text">{item.grid_paragraph}</p>
@@ -133,8 +177,8 @@ const OurFacilitiesTabSection = ({ data }) => {
         </div>
       </div>
 
-      {/* Gallery Section (Static) */}
-      <ImageVideoGallery />
+      {/* Gallery Section with gallerydata prop */}
+      <ImageVideoGallery gallerydata={gallerydata} />
 
       {/* Styles */}
       <style>{`
@@ -162,6 +206,23 @@ const OurFacilitiesTabSection = ({ data }) => {
           font-size: 40px;
           color: white;
           cursor: pointer;
+        }
+        .image-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 10px;
+          padding: 10px;
+        }
+        .grid-item {
+          width: 100%;
+          height: auto;
+          overflow: hidden;
+        }
+        .grid-item img {
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+          display: block;
         }
       `}</style>
     </div>

@@ -1366,7 +1366,7 @@ body.dark_theme .services_sec .tab-indicator {
     transition: all 0.4s ease-in-out;
     z-index: 1;
     box-shadow: 0px -4px 8px 0px rgba(0, 0, 0, 0.05) inset, 0px 4px 8px 0px rgba(0, 0, 0, 0.05);
-    background: url('https://sky47.activ8.digital/final/V1/assets/img/services_tabs_bg.png') no-repeat center / cover;
+    background: url('https://sky47.com.pk/admin/wp-content/uploads/2025/08/services_tabs_bg.png') no-repeat center / cover;
 }
 
 .services_sec .tab-content.active {
@@ -4033,7 +4033,7 @@ body.dark_theme .facilities .cards-container .frame-ellipse-2 {
 }
 
 .facilities .grid-item video {
-    cursor: pointer;
+    cursor: unset;
 }
 
 .facilities .grid-item.large-left {

@@ -23,7 +23,10 @@ function Facilities() {
             </Helmet>
             <MiniHeroSection data={FacilitiesData?.acf?.hero_banner} />
             <ContentBelowHeroBanner data={FacilitiesData?.acf?.content_below_hero_banner} />
-            <FacilitiesTabSection data={FacilitiesData?.acf?.grid_section?.gird_section_details}/>
+            <FacilitiesTabSection
+                data={FacilitiesData?.acf?.grid_section?.gird_section_details}
+                gallerydata={FacilitiesData?.acf?.gallery_section}
+            />
             <div className="services_post_btn book_a_tour_sec">
                 <Link className="white_btn" onClick={() => setPopup(true)}>
                     Schedule a facility tour
