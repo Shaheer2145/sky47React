@@ -8,7 +8,6 @@ const HeroSection = ({ data, popup }) => {
     if (videoRef.current) {
       videoRef.current.muted = true; // Ensure muted before playing
       videoRef.current.play().catch(err => {
-        console.log("Autoplay blocked:", err);
       });
     }
   }, [data]);

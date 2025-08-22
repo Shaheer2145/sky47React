@@ -79,7 +79,7 @@ const Header = ({ data }) => {
       document.body.classList.remove('head_menu_open_body');
     }
   }
-  // console.log(data,'data')
+
   return (
     <header className="custom_header">
       <div className="header_content">

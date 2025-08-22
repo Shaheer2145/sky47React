@@ -6,8 +6,6 @@ const OpenRolesSection = ({ data, careers }) => {
     const [location, setLocation] = useState('');
     const [searchTriggered, setSearchTriggered] = useState(false);
 
-    // console.log('API Data:', data);
-
     // Ensure jobList is an array
     const jobList = Array.isArray(data) ? data : [];
     // Filter valid jobs with all required properties

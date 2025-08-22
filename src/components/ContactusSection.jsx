@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import DOMPurify from 'dompurify';
 
 const ContactusSection = ({data}) => {
-    // console.log("contact us section:", data );
+
     const [activeTooltip, setActiveTooltip] = useState(null);
     return (
 

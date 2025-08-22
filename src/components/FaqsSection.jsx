@@ -7,8 +7,6 @@ const FaqsSection = ({ data }) => {
         setActiveAccordion(activeAccordion === index ? null : index);
     };
 
-    // console.log("faq", data); // For debugging, can remove later
-
     return (
         <div className="faqs-container">
             <h2 className="faqs-title">FAQS</h2>

@@ -76,13 +76,11 @@ const FutureDataSection = ({ data }) => {
           if (isNaN(swiperRef.activeIndex)) {
             swiper.slideTo(0);
           }
-          // console.log("Swiper initialized", swiper.activeIndex);
         }}
         onSlideChange={() => {
           if (isNaN(swiperRef.current?.activeIndex)) {
             swiperRef.current.activeIndex = 0;
           }
-          // console.log("Active index:", swiperRef.current?.activeIndex);
         }}
         breakpoints={{
           1060: { slidesPerView: 3, spaceBetween: 20 },

@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 import ACFImage from './acfImageGet';
 
 function CounterSection({ data }) {
-    console.log("counter", data);
 
     // Check if data and counter_content exist
     if (!data || !data.counter_content || !Array.isArray(data.counter_content)) {

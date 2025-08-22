@@ -2,7 +2,6 @@ import React, { useEffect, useRef } from 'react';
 import ACFImage from './acfImageGet';
 
 function WhatWeStandForSection({ data }) {
-    // console.log("WhatWeStandForSection data:", data);
 
     // Sort content_grid_box by grid_order_number
     const sortedGridItems = data?.content_grid_box

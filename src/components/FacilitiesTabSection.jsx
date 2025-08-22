@@ -127,8 +127,6 @@ export const ImageVideoGallery = ({ gallerydata = {} }) => {
 
 // OurFacilitiesTabSection component (Default Export)
 const OurFacilitiesTabSection = ({ data, gallerydata }) => {
-  console.log('facilitiesTabs data:', data);
-  console.log('gallerydata:', gallerydata);
 
   if (!data || !Array.isArray(data)) {
     return <div>No data available</div>;
@@ -139,8 +137,6 @@ const OurFacilitiesTabSection = ({ data, gallerydata }) => {
     const orderB = b.grid_order_number ?? Number.MAX_SAFE_INTEGER;
     return orderA - orderB;
   });
-
-  console.log('sortedData:', sortedData);
 
   return (
     <div className="facilities">
