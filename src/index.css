@@ -4200,7 +4200,14 @@ form.filter_job_main .filter_right {
 .accordion-item {
     border: 0px;
 }
+.loader {
+    margin: 0 auto;
+    display: table;
+}
 
+.loader img {
+    width: 200px;
+}
 
 /* ==== Resposive Devices Style Start ==== */
 @media (max-width: 1920px) {

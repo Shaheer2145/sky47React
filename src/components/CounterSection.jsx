@@ -5,7 +5,7 @@ function CounterSection({ data }) {
 
     // Check if data and counter_content exist
     if (!data || !data.counter_content || !Array.isArray(data.counter_content)) {
-        return <div>No counter data available</div>;
+        return <div className='loader'><img src="assets/img/LoaderSky47.gif" alt='loader image' /></div>;
     }
 
     // Sort counter_content based on counter_grid_order_number

@@ -16,7 +16,7 @@ function Leadership() {
         secureFetcher
     );
 
-    if (isLoading || LeadershipPostIsLoading) return <p>Loading...</p>;
+    if (isLoading || LeadershipPostIsLoading) return <div className='loader'><img src="assets/img/LoaderSky47.gif" alt='loader image' /></div>;
     if (error || LeadershipPostError) return <p>Error loading data.</p>;
 
     // Sort LeadershipPost based on leadership_order.member_order

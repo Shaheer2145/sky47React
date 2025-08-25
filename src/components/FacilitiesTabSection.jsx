@@ -73,7 +73,7 @@ export const ImageVideoGallery = ({ gallerydata = {} }) => {
           ))}
         </div>
       ) : (
-        <p>No gallery data available</p>
+        <div className='loader'><img src="assets/img/LoaderSky47.gif" alt='loader image' /></div>
       )}
 
       {/* Fullscreen Modal ab ImageVideoGallery component ke andar hai */}
@@ -128,8 +128,10 @@ export const ImageVideoGallery = ({ gallerydata = {} }) => {
 // OurFacilitiesTabSection component (Default Export)
 const OurFacilitiesTabSection = ({ data, gallerydata }) => {
 
+  console.log("Facilities Data:", data);
+
   if (!data || !Array.isArray(data)) {
-    return <div>No data available</div>;
+    return <div className='loader'><img src="assets/img/LoaderSky47.gif" alt='loader image' /></div>;
   }
 
   const sortedData = [...data].sort((a, b) => {
@@ -144,6 +146,7 @@ const OurFacilitiesTabSection = ({ data, gallerydata }) => {
         <div className="cards-container">
           {sortedData.map((item, idx) => (
             <div className="card" key={item.grid_heading || idx}>
+              {console.log("Rendering card:", item)}
               <div className="frame-group-wrapper">
                 <div className="frame-group">
                   <div className="frame-ellipse"></div>
@@ -151,11 +154,12 @@ const OurFacilitiesTabSection = ({ data, gallerydata }) => {
                   <div className="frame-ellipse-2"></div>
                 </div>
               </div>
-              {item.grid_image?.ID && (
+              
+              {item.grid_icon && (
                 <ACFImage
-                  id={item.grid_image.ID} 
-                  alt={item.grid_image.alt}
-                  className="card-image"
+                  id={item.grid_icon} 
+                  alt="grid icon"
+                  className="card-icon"
                   style={{
                     maxWidth: "90%",
                     maxHeight: "90%",

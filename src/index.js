@@ -3,11 +3,29 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import { SWRConfig } from 'swr';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
+
+function localStorageProvider() {
+  // When initializing, we restore the data from `localStorage` into a map.
+  const map = new Map(JSON.parse(localStorage.getItem('app-cache') || '[]'))
+ 
+  // Before unloading the app, we write back all the data into `localStorage`.
+  window.addEventListener('beforeunload', () => {
+    const appCache = JSON.stringify(Array.from(map.entries()))
+    localStorage.setItem('app-cache', appCache)
+  })
+ 
+  // We still use the map for write & read for performance.
+  return map
+}
+
 root.render(
   <React.StrictMode>
-    <App />
+    <SWRConfig value={{ provider: localStorageProvider }}>
+      <App />
+    </SWRConfig>
   </React.StrictMode>
 );
 

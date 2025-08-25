@@ -1,21 +1,18 @@
+//use client;
 import { useEffect, useState } from "react";
+import useSWR from "swr";
+import { secureFetcher, SECURITY_CONFIG } from "../config/security";
 
 const ACFImage = ({ id, className, alt }) => {
   const [url, setUrl] = useState(null);
+  const { data: data, error, isLoading } = useSWR(
+        `${SECURITY_CONFIG.API_BASE_URL}/wp/v2/media/${id}`,
+        secureFetcher
+    );
 
   useEffect(() => {
     if (!id) return;
-
-    fetch(`https://sky47.com.pk/admin/wp-json/wp/v2/media/${id}`, {
-      headers: {
-        'Accept': 'application/json',
-        'Origin': window.location.origin
-      },
-      credentials: 'omit'
-    })
-      .then(res => res.json())
-      .then(data => setUrl(data.source_url))
-      .catch(err => console.error("Fetch error:", err));
+   setUrl(data?.source_url)
   }, [id]);
 
   if (!url) return "";
