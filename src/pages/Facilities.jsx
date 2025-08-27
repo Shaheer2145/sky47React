@@ -4,7 +4,7 @@ import ScaleableSection from '../components/ScaleableSection';
 import FacilitiesTabSection from '../components/FacilitiesTabSection';
 import PopupSection from '../components/PopupSection';
 import useSWR from 'swr';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import { secureFetcher, SECURITY_CONFIG } from '../config/security';
@@ -18,9 +18,13 @@ function Facilities() {
 
     return (
         <>
-            <Helmet>
-                <title>Sky47 | Facilities</title>
-            </Helmet>
+            {FacilitiesData && (
+                <Helmet>
+                    <title>{FacilitiesData.yoast_head_json?.title}</title>
+                    <meta property="og:title" content={FacilitiesData.yoast_head_json?.og_title} />
+                    <meta property="og:description" content={FacilitiesData.yoast_head_json?.og_description} />
+                </Helmet>
+            )}
             <MiniHeroSection data={FacilitiesData?.acf?.hero_banner} />
             <ContentBelowHeroBanner data={FacilitiesData?.acf?.content_below_hero_banner} />
             <FacilitiesTabSection
@@ -36,8 +40,8 @@ function Facilities() {
                     </svg>
                 </Link>
             </div>
-            <ScaleableSection data={AboutPageData?.acf?.ai_ready_section}/>
-            {popup && <PopupSection popup={(x) => setPopup(x)} title="Request a Facility Tour" img="facilities"/>}
+            <ScaleableSection data={AboutPageData?.acf?.ai_ready_section} />
+            {popup && <PopupSection popup={(x) => setPopup(x)} title="Request a Facility Tour" img="facilities" />}
         </>
     );
 }

@@ -3,7 +3,7 @@ import ContentBelowHeroBanner from '../components/ContentBelowHeroBanner';
 import FaqsSection from '../components/FaqsSection';
 import useSWR from 'swr'
 import { useEffect, useState } from 'react';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import DOMPurify from 'dompurify';
 import { secureFetcher, SECURITY_CONFIG, RateLimiter } from '../config/security';
 
@@ -130,10 +130,10 @@ function ContactUs() {
         });
         setFormErrors({});
       } else {
-        setStatus('Failed to send message.');
+        setStatus(`Failed to send message. ${result.error ? result.error : ''}`);
       }
     } catch (err) {
-      setStatus('Error sending message.');
+      setStatus(`Error sending message. ${err.message}`);
     }
 
     setLoading(false);
@@ -146,9 +146,13 @@ function ContactUs() {
 
   return (
     <>
-      <Helmet>
-        <title>Sky47 | Contact Us</title>
-      </Helmet>
+      {ContactData && (
+        <Helmet>
+          <title>{ContactData.yoast_head_json?.title}</title>
+          <meta property="og:title" content={ContactData.yoast_head_json?.og_title} />
+          <meta property="og:description" content={ContactData.yoast_head_json?.og_description} />
+        </Helmet>
+      )}
       <MiniHeroSection data={ContactData?.acf?.hero_banner} />
       <ContentBelowHeroBanner data={ContactData?.acf?.content_below_hero_banner} />
 

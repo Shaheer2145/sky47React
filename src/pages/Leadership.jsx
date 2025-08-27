@@ -1,7 +1,7 @@
 import MiniHeroSection from '../components/MiniHeroSection';
 import ContentBelowHeroBanner from '../components/ContentBelowHeroBanner';
 import useSWR from 'swr';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import { secureFetcher, SECURITY_CONFIG } from '../config/security';
 import DOMPurify from 'dompurify';
 
@@ -28,9 +28,13 @@ function Leadership() {
 
     return (
         <>
-            <Helmet>
-                <title>Sky47 | Leadership</title>
-            </Helmet>
+            {LeadershipData && (
+                <Helmet>
+                    <title>{LeadershipData.yoast_head_json?.title}</title>
+                    <meta property="og:title" content={LeadershipData.yoast_head_json?.og_title} />
+                    <meta property="og:description" content={LeadershipData.yoast_head_json?.og_description} />
+                </Helmet>
+            )}
 
             <MiniHeroSection data={LeadershipData?.acf?.hero_banner} />
             <ContentBelowHeroBanner data={LeadershipData?.acf?.content_below_hero_banner} />
