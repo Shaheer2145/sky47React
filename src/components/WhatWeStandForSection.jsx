@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import ACFImage from './acfImageGet';
 
-function WhatWeStandForSection({ data }) {
+function WhatWeStandForSection({ data, popup }) {
 
     // Sort content_grid_box by grid_order_number
     const sortedGridItems = data?.content_grid_box
@@ -40,7 +40,7 @@ function WhatWeStandForSection({ data }) {
                     ))}
                 </div>
                 <div className="what_we_stand_for_btn">
-                    <a className="white_btn" onClick={() => setPopup(true)}>
+                    <a className="white_btn" onClick={() => popup(true)}>
                         {data?.what_we_stand_section_button_text}
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
