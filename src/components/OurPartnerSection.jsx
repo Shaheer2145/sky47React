@@ -1,6 +1,3 @@
-
-import ACFImage from './acfImageGet';
-
 const OurPartnerSection = ({ data, partnerHead }) => {
 
   // Ensure data is an array and has items
@@ -26,8 +23,8 @@ const OurPartnerSection = ({ data, partnerHead }) => {
             {data.length === 0 ? 
               <div className='loader'><img src="assets/img/LoaderSky47.gif" alt='loader image' /></div>
             : data.map((item, index) => (
-              <ACFImage
-                id={item.acf.partners_slider.featured_image}
+              <img
+                src={item._embedded?.['wp:featuredmedia']?.[0]?.source_url}
                 className={`logo_img ${item.title.rendered.replace(/\s+/g, '-')}`}
                 alt={item.title.rendered}
                 key={`slider1-${index}`}
@@ -38,8 +35,8 @@ const OurPartnerSection = ({ data, partnerHead }) => {
             {data.length === 0 ? 
               <div className='loader'><img src="assets/img/LoaderSky47.gif" alt='loader image' /></div>
             : data.map((item, index) => (
-              <ACFImage
-                id={item.acf.partners_slider.featured_image}
+              <img
+                src={item._embedded?.['wp:featuredmedia']?.[0]?.source_url}
                 className={`logo_img ${item.title.rendered.replace(/\s+/g, '-')}`}
                 alt={item.title.rendered}
                 key={`slider2-${index}`}

@@ -1,5 +1,4 @@
 import { useEffect } from 'react';
-import ACFImage from './acfImageGet';
 
 function CounterSection({ data }) {
 
@@ -47,8 +46,8 @@ function CounterSection({ data }) {
                     <>
                         <div key={index} className="card">
                             <div className="card-content">
-                                <ACFImage
-                                    id={item.counter_icon}
+                                <img
+                                    src={item.counter_icon_url}
                                     className=""
                                     alt="counter-icon"
                                 />

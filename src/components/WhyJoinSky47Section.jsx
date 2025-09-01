@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import ACFImage from './acfImageGet';
 
 function WhyJoinSky47Section({ data }) {
 
@@ -28,8 +27,8 @@ function WhyJoinSky47Section({ data }) {
                                     <div className="frame-ellipse-2"></div>
                                 </div>
                             </div>
-                            <ACFImage
-                                id={item.grid_icon}
+                            <img
+                                src={item.grid_icon_url}
                                 className="card-icon"
                                 alt="card-icon"
                             />

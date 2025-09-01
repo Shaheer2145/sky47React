@@ -107,7 +107,7 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter basename='/staging'>
+    <BrowserRouter>
      
       <ScrollToTop />
       <Header data={navigationData} />

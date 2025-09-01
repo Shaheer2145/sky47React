@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import ACFImage from './acfImageGet';
 
 // ImageVideoGallery component (Named Export)
 export const ImageVideoGallery = ({ gallerydata = {} }) => {
@@ -18,16 +17,16 @@ export const ImageVideoGallery = ({ gallerydata = {} }) => {
       ? { type: "video", src: top_video_url, className: "large-left" }
       : null,
     top_images[0]
-      ? { type: "img", src: top_images[0].upload_image, className: "small-top-right" }
+      ? { type: "img", src: top_images[0].add_image_url, className: "small-top-right" }
       : null,
     top_images[1]
-      ? { type: "img", src: top_images[1].upload_image, className: "small-top-right" }
+      ? { type: "img", src: top_images[1].add_image_url, className: "small-top-right" }
       : null,
     bottom_images[0]
-      ? { type: "img", src: bottom_images[0].upload_image, className: "small-bottom-left" }
+      ? { type: "img", src: bottom_images[0].add_image_url, className: "small-bottom-left" }
       : null,
     bottom_images[1]
-      ? { type: "img", src: bottom_images[1].upload_image, className: "small-bottom-left" }
+      ? { type: "img", src: bottom_images[1].add_image_url, className: "small-bottom-left" }
       : null,
     bottom_video_url
       ? { type: "video", src: bottom_video_url, className: "large-right" }
@@ -63,9 +62,10 @@ export const ImageVideoGallery = ({ gallerydata = {} }) => {
                   style={{ cursor: "pointer", width: "100%", height: "100%" }}
                   onClick={() => setSelectedImage(item.src)}
                 >
-                  <ACFImage
-                    id={item.src}
+                  <img
+                    src={item.src}
                     alt="Facility Image"
+                    style={{ width: "100%", height: "100%", objectFit: "cover" }}
                   />
                 </div>
               )}
@@ -108,8 +108,8 @@ export const ImageVideoGallery = ({ gallerydata = {} }) => {
           >
             ×
           </span>
-          <ACFImage
-            id={selectedImage}
+          <img
+            src={selectedImage}
             alt="Full View"
             className="fullscreen-image"
             style={{
@@ -128,8 +128,6 @@ export const ImageVideoGallery = ({ gallerydata = {} }) => {
 // OurFacilitiesTabSection component (Default Export)
 const OurFacilitiesTabSection = ({ data, gallerydata }) => {
 
-  console.log("Facilities Data:", data);
-
   if (!data || !Array.isArray(data)) {
     return <div className='loader'><img src="assets/img/LoaderSky47.gif" alt='loader image' /></div>;
   }
@@ -146,7 +144,6 @@ const OurFacilitiesTabSection = ({ data, gallerydata }) => {
         <div className="cards-container">
           {sortedData.map((item, idx) => (
             <div className="card" key={item.grid_heading || idx}>
-              {console.log("Rendering card:", item)}
               <div className="frame-group-wrapper">
                 <div className="frame-group">
                   <div className="frame-ellipse"></div>
@@ -155,9 +152,9 @@ const OurFacilitiesTabSection = ({ data, gallerydata }) => {
                 </div>
               </div>
               
-              {item.grid_icon && (
-                <ACFImage
-                  id={item.grid_icon} 
+              {item.grid_icon_url && (
+                <img
+                  src={item.grid_icon_url}
                   alt="grid icon"
                   className="card-icon"
                   style={{

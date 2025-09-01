@@ -12,7 +12,7 @@ import { secureFetcher, SECURITY_CONFIG } from '../config/security';
 
 function Facilities() {
     const [popup, setPopup] = useState(false);
-    const { data: FacilitiesData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/196`, secureFetcher);
+    const { data: FacilitiesData, error, isLoading } = useSWR(`${SECURITY_CONFIG.API_BASE_URL}${SECURITY_CONFIG.WP_PAGES_ENDPOINT}/196`, secureFetcher );
     const { data: AboutPageData, error: AboutPageDataError, isLoading: AboutPageDataLoading } = useSWR('https://sky47.com.pk/admin/wp-json/wp/v2/pages/148', secureFetcher);
 
 

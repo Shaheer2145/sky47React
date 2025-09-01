@@ -1,5 +1,4 @@
 import React, { useEffect, useRef } from 'react';
-import ACFImage from './acfImageGet';
 
 function WhatWeStandForSection({ data, popup }) {
 
@@ -29,8 +28,8 @@ function WhatWeStandForSection({ data, popup }) {
                                     <div className="frame-ellipse-2"></div>
                                 </div>
                             </div>
-                            <ACFImage
-                                id={item.grid_icon}
+                            <img
+                                src={item.grid_icon_url}
                                 className="card-icon"
                                 alt="card-icon"
                             />
