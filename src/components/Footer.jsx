@@ -36,7 +36,7 @@ const Footer = () => {
                 <div className="footer_container">
                     <div className="footer_row">
                         <div className="foot_logo_col footer_col">
-                            <img src="assets/img/Sky-footer-logo-light.png" alt="logo" />
+                            <img src="assets/img/Sky-footer-logo-light.webp" alt="Sky47 - Pakistan's Leading AI Data Center" width={250} height={193} loading="lazy" />
                         </div>
                         <div className="company_links_col footer_col">
                             <div className="footer_inner_sec">
@@ -96,9 +96,9 @@ const Footer = () => {
                                         </a>
                                     </li> */}
                                     <li>
-                                        <a href="https://maps.app.goo.gl/oFL52vNgstD7gkHq5" target="_blank">
+                                        <a href="https://maps.app.goo.gl/oFL52vNgstD7gkHq5" target="_blank" rel="noopener noreferrer" aria-label="View Sky47 location on Google Maps">
                                             <svg xmlns="http://www.w3.org/2000/svg" width="22" height="27" viewBox="0 0 22 27"
-                                                fill="none">
+                                                fill="none" aria-hidden="true">
                                                 <path
                                                     d="M11.0419 6.30161C10.1854 6.30161 9.34826 6.55557 8.63619 7.03136C7.92411 7.50715 7.3691 8.18342 7.04138 8.97464C6.71364 9.76586 6.62789 10.6365 6.79497 11.4765C6.96205 12.3164 7.37445 13.088 7.98002 13.6935C8.58559 14.2991 9.35714 14.7115 10.1971 14.8786C11.0371 15.0456 11.9077 14.9599 12.6989 14.6322C13.4901 14.3044 14.1664 13.7494 14.6421 13.0374C15.118 12.3253 15.3719 11.4881 15.3719 10.6317C15.3719 9.48329 14.9157 8.38191 14.1037 7.56986C13.2916 6.75781 12.1903 6.30161 11.0419 6.30161ZM11.0419 13.5943C10.4559 13.5943 9.88308 13.4206 9.39587 13.095C8.90866 12.7695 8.52892 12.3068 8.30468 11.7655C8.08044 11.2241 8.02177 10.6284 8.13608 10.0537C8.25041 9.479 8.53257 8.9511 8.94692 8.53676C9.36126 8.12242 9.88916 7.84025 10.4639 7.72594C11.0386 7.61162 11.6343 7.67029 12.1756 7.89452C12.717 8.11876 13.1797 8.4985 13.5052 8.98571C13.8308 9.47292 14.0045 10.0457 14.0045 10.6317C14.0045 11.4175 13.6924 12.171 13.1368 12.7266C12.5812 13.2822 11.8276 13.5943 11.0419 13.5943ZM11.0419 0.832031C8.44374 0.835047 5.95291 1.86848 4.11577 3.70561C2.27864 5.54276 1.2452 8.03358 1.24219 10.6317C1.24219 14.1539 2.87622 17.8949 5.96768 21.4501C7.363 23.0625 8.93339 24.5149 10.6499 25.7802C10.7648 25.8605 10.9016 25.9037 11.0419 25.9037C11.1821 25.9037 11.3189 25.8605 11.4338 25.7802C13.1503 24.5149 14.7207 23.0625 16.116 21.4501C19.2075 17.8949 20.8415 14.1573 20.8415 10.6317C20.8384 8.03358 19.8051 5.54276 17.9679 3.70561C16.1308 1.86848 13.64 0.835047 11.0419 0.832031ZM11.0419 24.3638C9.33261 23.0442 2.60958 17.4253 2.60958 10.6317C2.60958 8.39532 3.49798 6.25054 5.07933 4.66918C6.6607 3.08782 8.80548 2.19943 11.0419 2.19943C13.2783 2.19943 15.4229 3.08782 17.0044 4.66918C18.5857 6.25054 19.4741 8.39532 19.4741 10.6317C19.4741 17.4253 12.7511 23.0442 11.0419 24.3638Z"
                                                     fill="#28B34B" />
@@ -111,34 +111,35 @@ const Footer = () => {
                                 </h5>
                                 <ul className="footer_socials">
                                     <li>
-                                        <a href="https://www.linkedin.com/company/sky47limited/?originalSubdomain=pk" target="_blank" className="linkedin">
-                                            <svg width="30" height="30" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <a href="https://www.linkedin.com/company/sky47limited/?originalSubdomain=pk" target="_blank" rel="noopener noreferrer" className="linkedin" aria-label="Follow Sky47 on LinkedIn">
+                                            <svg width="30" height="30" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                                 <path d="M24.375 0.625C25.3711 0.625 26.25 1.50391 26.25 2.55859V25C26.25 26.0547 25.3711 26.875 24.375 26.875H1.81641C0.820312 26.875 0 26.0547 0 25V2.55859C0 1.50391 0.820312 0.625 1.81641 0.625H24.375ZM7.91016 23.125V10.6445H4.04297V23.125H7.91016ZM5.97656 8.88672C7.20703 8.88672 8.20312 7.89062 8.20312 6.66016C8.20312 5.42969 7.20703 4.375 5.97656 4.375C4.6875 4.375 3.69141 5.42969 3.69141 6.66016C3.69141 7.89062 4.6875 8.88672 5.97656 8.88672ZM22.5 23.125V16.2695C22.5 12.9297 21.7383 10.293 17.8125 10.293C15.9375 10.293 14.6484 11.3477 14.1211 12.3438H14.0625V10.6445H10.3711V23.125H14.2383V16.9727C14.2383 15.332 14.5312 13.75 16.582 13.75C18.5742 13.75 18.5742 15.625 18.5742 17.0312V23.125H22.5Z" fill="#28A8E0" />
                                             </svg>
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="https://www.facebook.com/profile.php?id=61579239627650" target="_blank" className="facebook">
-                                            <svg width="35" height="35" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <a href="https://www.facebook.com/profile.php?id=61579239627650" target="_blank" rel="noopener noreferrer" className="facebook" aria-label="Follow Sky47 on Facebook">
+                                            <svg width="35" height="35" viewBox="0 0 30 31" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                                 <path d="M30 15.75C30 23.4258 24.1992 29.7539 16.8164 30.6914V20.3789H20.8594L21.6797 15.75H16.8164V14.168C16.8164 11.707 17.7539 10.7695 20.2148 10.7695C20.9766 10.7695 21.5625 10.8281 21.9141 10.8281V6.72656C21.2695 6.49219 19.6289 6.31641 18.6914 6.31641C13.6523 6.31641 11.3672 8.71875 11.3672 13.8164V15.75H8.26172V20.3789H11.3672V30.3398C4.80469 28.6992 0 22.7812 0 15.75C0 7.48828 6.67969 0.75 15 0.75C23.2617 0.75 30 7.48828 30 15.75Z" fill="#28A8E0" />
                                             </svg>
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="https://www.instagram.com/sky47pakistan?igsh=OGgzc2I5Z2dteGZp&utm_source=qr" target="_blank" className="instagram">
-                                            <svg width="35" height="35" viewBox="0 0 28 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <a href="https://www.instagram.com/sky47pakistan?igsh=OGgzc2I5Z2dteGZp&utm_source=qr" target="_blank" rel="noopener noreferrer" className="instagram" aria-label="Follow Sky47 on Instagram">
+                                            <svg width="35" height="35" viewBox="0 0 28 27" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                                 <path d="M14.125 7.01172C17.8164 7.01172 20.8633 10.0586 20.8633 13.75C20.8633 17.5 17.8164 20.4883 14.125 20.4883C10.375 20.4883 7.38672 17.5 7.38672 13.75C7.38672 10.0586 10.375 7.01172 14.125 7.01172ZM14.125 18.1445C16.5273 18.1445 18.4609 16.2109 18.4609 13.75C18.4609 11.3477 16.5273 9.41406 14.125 9.41406C11.6641 9.41406 9.73047 11.3477 9.73047 13.75C9.73047 16.2109 11.7227 18.1445 14.125 18.1445ZM22.6797 6.77734C22.6797 5.89844 21.9766 5.19531 21.0977 5.19531C20.2188 5.19531 19.5156 5.89844 19.5156 6.77734C19.5156 7.65625 20.2188 8.35938 21.0977 8.35938C21.9766 8.35938 22.6797 7.65625 22.6797 6.77734ZM27.1328 8.35938C27.25 10.5273 27.25 17.0312 27.1328 19.1992C27.0156 21.3086 26.5469 23.125 25.0234 24.707C23.5 26.2305 21.625 26.6992 19.5156 26.8164C17.3477 26.9336 10.8438 26.9336 8.67578 26.8164C6.56641 26.6992 4.75 26.2305 3.16797 24.707C1.64453 23.125 1.17578 21.3086 1.05859 19.1992C0.941406 17.0312 0.941406 10.5273 1.05859 8.35938C1.17578 6.25 1.64453 4.375 3.16797 2.85156C4.75 1.32812 6.56641 0.859375 8.67578 0.742188C10.8438 0.625 17.3477 0.625 19.5156 0.742188C21.625 0.859375 23.5 1.32812 25.0234 2.85156C26.5469 4.375 27.0156 6.25 27.1328 8.35938ZM24.3203 21.4844C25.0234 19.7852 24.8477 15.6836 24.8477 13.75C24.8477 11.875 25.0234 7.77344 24.3203 6.01562C23.8516 4.90234 22.9727 3.96484 21.8594 3.55469C20.1016 2.85156 16 3.02734 14.125 3.02734C12.1914 3.02734 8.08984 2.85156 6.39062 3.55469C5.21875 4.02344 4.33984 4.90234 3.87109 6.01562C3.16797 7.77344 3.34375 11.875 3.34375 13.75C3.34375 15.6836 3.16797 19.7852 3.87109 21.4844C4.33984 22.6562 5.21875 23.5352 6.39062 24.0039C8.08984 24.707 12.1914 24.5312 14.125 24.5312C16 24.5312 20.1016 24.707 21.8594 24.0039C22.9727 23.5352 23.9102 22.6562 24.3203 21.4844Z" fill="#28A8E0" />
                                             </svg>
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="https://youtube.com/@sky47pakistan?si=NGMyDsBA5O3WDphg" target="_blank" className="youtube">
+                                        <a href="https://youtube.com/@sky47pakistan?si=NGMyDsBA5O3WDphg" target="_blank" rel="noopener noreferrer" className="youtube" aria-label="Subscribe to Sky47 on YouTube">
                                             <svg xmlns="http://www.w3.org/2000/svg"
                                                 className="external-icon"
                                                 viewBox="0 0 28.57 20"
                                                 focusable="false"
                                                 width="30"
                                                 height="30"
+                                                aria-hidden="true"
                                                 style={{
                                                     pointerEvents: 'none',
                                                     display: 'block',
@@ -153,8 +154,8 @@ const Footer = () => {
                                         </a>
                                     </li>
                                     <li>
-                                        <a href="https://x.com/Sky47297874" target="_blank" className="twitter">
-                                            <svg width="30" height="30" viewBox="0 0 28 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <a href="https://x.com/Sky47297874" target="_blank" rel="noopener noreferrer" className="twitter" aria-label="Follow Sky47 on X (Twitter)">
+                                            <svg width="30" height="30" viewBox="0 0 28 25" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                                 <path d="M21.793 0.5625H25.8945L16.8711 10.9336L27.5352 24.9375H19.2148L12.6523 16.4414L5.21094 24.9375H1.05078L10.7188 13.9219L0.523438 0.5625H9.07812L14.9375 8.35547L21.793 0.5625ZM20.3281 22.4766H22.6133L7.84766 2.90625H5.38672L20.3281 22.4766Z" fill="#28A8E0" />
                                             </svg>
                                         </a>
@@ -166,7 +167,7 @@ const Footer = () => {
                 </div>
                 <div className="footer_bottom" >
                     <div className="footer_container">
-                        <p>©2025 Sky47 | <a href="#">Privacy Policy</a> | <a href="#">Cookie Policy</a></p>
+                        <p>©2025 Sky47 | <a href="#" aria-label="View Privacy Policy">Privacy Policy</a> | <a href="#" aria-label="View Cookie Policy">Cookie Policy</a></p>
                     </div>
                 </div>
             </footer>
@@ -182,16 +183,14 @@ const Footer = () => {
 
                 </button>
             )}
-
-            <div id="preloader" className="preloader">
+                        <div id="preloader" className="preloader">
                 <div className="preloader-content">
                     <div className="logo-container">
-                        <img src="assets/img/LoaderSky47.gif" alt='loader image' />
+                        <img src="assets/img/loader_com.gif" alt='loader' />
                     </div>
                 </div>
             </div>
         </>
-
     );
 };
 

@@ -21,8 +21,19 @@ const CustomSlider = ({ teamMembers }) => {
   const total = teamMembers.length;
   const intervalRef = useRef(null);
 
+  // FIX: Define goTo function that was missing
+  const goTo = (newIndex) => {
+    if (newIndex < 0) {
+      setActiveIndex(total - 1);
+    } else if (newIndex >= total) {
+      setActiveIndex(0);
+    } else {
+      setActiveIndex(newIndex);
+    }
+  };
+
   const startAutoPlay = () => {
-    if (intervalRef.current) return; // avoid multiple intervals
+    if (intervalRef.current) return;
     intervalRef.current = setInterval(() => {
       setActiveIndex((prevIndex) => (prevIndex + 1) % total);
     }, 3000);
@@ -37,8 +48,8 @@ const CustomSlider = ({ teamMembers }) => {
 
   useEffect(() => {
     startAutoPlay();
-    return () => stopAutoPlay(); // cleanup on unmount
-  }, []);
+    return () => stopAutoPlay();
+  }, [total]); // Add total as dependency
 
   return (
     <div
@@ -54,22 +65,39 @@ const CustomSlider = ({ teamMembers }) => {
 
         <div className="slider-wrapper">
           <div className="coverflow-slider" id="coverflowSlider">
+            {/* FIX: Use stable unique key based on member data instead of index */}
             {teamMembers.map((member, index) => {
               const positionClass = getPositionClass(index, activeIndex, total);
+              // Create stable key from member name or use combination of name + designation
+              const stableKey = `${member.name.replace(/\s+/g, '-')}-${index}`;
+
               return (
                 <div
-                  key={index}
+                  key={stableKey}
                   className={`slide-item ${positionClass}`}
                   data-index={index}
                   onClick={() => goTo(index)}
                 >
-                  <img src={member.image} alt={member.name} className="slide-image" />
+                  <img
+                    src={member.image}
+                    alt={`${member.name} - ${member.designation}`}
+                    className="slide-image"
+                    width="300"
+                    height="400"
+                    loading="lazy"
+                  />
                   <div className="team_info">
                     <div className="info-header">
                       <h5>{member.name}</h5>
                       {member.linkedin && (
-                        <a href={member.linkedin} target="_blank" rel="noopener noreferrer">
-                          <img src="/assets/img/Linkedin.png" alt="LinkedIn" />
+                        <a href={member.linkedin} target="_blank" rel="noopener noreferrer" aria-label={`View ${member.name}'s LinkedIn profile`}>
+                          <img
+                            src="/assets/img/Linkedin.webp"
+                            alt="LinkedIn"
+                            width="24"
+                            height="24"
+                            loading="lazy"
+                          />
                         </a>
                       )}
                     </div>
@@ -78,11 +106,23 @@ const CustomSlider = ({ teamMembers }) => {
                 </div>
               );
             })}
-            <button className="nav-button prev" onClick={() => goTo(activeIndex - 1)}>
-              <img src="/assets/img/team_aoorw_left.png" alt="" />
+            <button className="nav-button prev" onClick={() => goTo(activeIndex - 1)} aria-label="Previous team member">
+              <img
+                src="/assets/img/team_aoorw_left.webp"
+                alt="Previous"
+                width="40"
+                height="40"
+                loading="lazy"
+              />
             </button>
-            <button className="nav-button next" onClick={() => goTo(activeIndex + 1)}>
-              <img src="/assets/img/team_aoorw_right.png" alt="" />
+            <button className="nav-button next" onClick={() => goTo(activeIndex + 1)} aria-label="Next team member">
+              <img
+                src="/assets/img/team_aoorw_right.webp"
+                alt="Next"
+                width="40"
+                height="40"
+                loading="lazy"
+              />
             </button>
           </div>
         </div>

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nul)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(git restore:*)",
+      "Bash(del public.htaccess craco.config.js srcserviceWorkerRegistration.js srccomponentsOptimizedImage.jsx PERFORMANCE_OPTIMIZATION_GUIDE.md 2)",
+      "Bash(if exist \"public\\.htaccess\" del \"public\\.htaccess\")",
+      "Bash(if exist \"craco.config.js\" del \"craco.config.js\")",
+      "Bash(if exist \"src\\serviceWorkerRegistration.js\" del \"src\\serviceWorkerRegistration.js\")",
+      "Bash(if exist \"src\\components\\OptimizedImage.jsx\" del \"src\\components\\OptimizedImage.jsx\")",
+      "Bash(if exist \"PERFORMANCE_OPTIMIZATION_GUIDE.md\" del \"PERFORMANCE_OPTIMIZATION_GUIDE.md\")",
+      "Bash(npm run build:*)",
+      "Bash(if exist \"c:\\Users\\irfan.niaz\\Desktop\\project\\sky\\unchange-sky\\sky47-react\\build\" rmdir /s /q \"c:\\Users\\irfan.niaz\\Desktop\\project\\sky\\unchange-sky\\sky47-react\\build\")",
+      "Bash(npm start)",
+      "Bash(cat \"c:\\Users\\irfan.niaz\\Desktop\\project\\sky\\unchange-sky\\sky47-react\\package.json\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

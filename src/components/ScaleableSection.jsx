@@ -2,7 +2,8 @@ import PopupSection from '../components/PopupSection';
 import useSWR from 'swr'
 import { useEffect, useState } from 'react';
 
-function AboutUs({data}) {
+
+function AboutUs({data , backgroundImage}) {
     const [popup, setPopup] = useState(false);
     return (
         <>

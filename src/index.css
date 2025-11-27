@@ -2745,7 +2745,7 @@ h5.footer_title {
 }
 
 .foot_about_col {
-    width:25%;
+    width: 25%;
 }
 
 .footer_bottom {
@@ -2838,7 +2838,7 @@ ul.contact_info li a:hover {
 .hero-banner {
     width: 100%;
     height: 300px;
-    background-image: url(https://sky47.com.pk/admin/wp-content/uploads/2025/07/DataSkyCenter.png);
+    background-image: url(https://47.activ8.digital/wp-content/uploads/2025/11/Frame-734-1-scaled.png);
     background-size: cover, 100px 100px;
     background-position: center, 0 0;
     background-repeat: no-repeat, repeat;
@@ -2862,6 +2862,15 @@ ul.contact_info li a:hover {
     background: linear-gradient(212deg, rgba(5, 0, 28, 0.00) -31.85%, rgba(5, 0, 28, 0.80) 80.8%);
 } */
 
+.centered-content {
+    text-align: center;
+    margin: 0 auto;
+}
+
+.centered-content p {
+    text-align: center !important;
+    /* ensures <p> tags are centered too */
+}
 
 .hero-container {
     width: 1570px;
@@ -2901,12 +2910,15 @@ section.creativity-section.about_text_editor_one {
 .creativity-heading {
     font-family: 'Roboto', sans-serif;
     font-weight: 600;
-    font-size: 48px;
+    font-size: var(--font-size-48, 48px);
     line-height: 120%;
     letter-spacing: 0;
     text-transform: capitalize;
     margin-bottom: 16px;
+    text-align: left;
+    font-style: normal;
 }
+
 
 .leadership_top_head_sec .creativity-heading {
     margin-bottom: 0px;
@@ -2921,6 +2933,7 @@ section.creativity-section.about_text_editor_one {
     line-height: 35px;
     letter-spacing: 0;
     color: #000000;
+    text-align: left;
 }
 
 body.dark_theme .creativity-text,
@@ -2958,15 +2971,12 @@ body.dark_theme .main-heading {
 
 /* ==== Dark About Us Page Counter Section Style Start ==== */
 .counters_section {
-    width: 1920px;
-    height: 250px;
-    padding: 150px 0px 0px 0px;
     align-items: center;
-    justify-content: center;
-    gap: 100px;
     box-sizing: border-box;
-    margin: 0 auto;
-    margin-bottom: 200px;
+    height: 250px;
+    margin: 0 auto 200px;
+    padding: 150px 0 0;
+    width: 1920px;
 }
 
 .counters_section .card {
@@ -3213,7 +3223,7 @@ body.dark_theme .what_we_stand_for .service-card:hover {
     max-width: 100vw;
     margin: 0 auto;
     border-bottom: 1.5px solid;
-    border-color: rgba(40, 168, 224, 0.30);
+    border-color: rgba(12, 31, 40, 0.3);
     border-radius: 24px;
     margin-bottom: 100px;
 }
@@ -3225,6 +3235,20 @@ body.dark_theme .what_we_stand_for .service-card:hover {
     display: flex;
     flex-direction: column;
     margin: 0 auto;
+    background-image: url(https://47.activ8.digital/wp-content/uploads/2025/11/AIReadySection-1-scaled.png);
+    background-position: left centre;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+@media (max-width: 2560px) {
+    .scalable_secure_section{
+        width: 100%;
+    }
+    .scalable_secure_section .container {
+        padding: 100px 32px 100px 40px;
+        width: 100%;
+    }
 }
 
 .scalable_secure_section .hero-title {
@@ -3234,7 +3258,7 @@ body.dark_theme .what_we_stand_for .service-card:hover {
     line-height: 120%;
     letter-spacing: 0%;
     text-transform: capitalize;
-    color: #2c3e50;
+    color: #fff;
     margin: 0px auto 40px 0px;
 }
 
@@ -3245,7 +3269,7 @@ body.dark_theme .what_we_stand_for .service-card:hover {
     line-height: 35px;
     letter-spacing: 0%;
     vertical-align: middle;
-    color: #34495e;
+    color: #fff;
     max-width: 80%;
     margin: 0px auto 40px 0px;
 }
@@ -3342,8 +3366,8 @@ body.dark_theme .service_page_slide_main p {
 }
 
 .services_post_btn {
-    text-align: center;
-    margin: 45px;
+    text-align: left;
+    margin: 65px;
 }
 
 /* ==== Dark Careers Page Jobs Sections Style Start ==== */
@@ -3682,40 +3706,432 @@ body.dark_theme .more-section .section-subtitle {
 }
 
 /* ==== Dark Sky47 Leadership Page Team Members Sections Style Start ==== */
+.text-center{
+    text-align: center;
+}
+
+
+.ceo-box {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    border-radius: 24px;
+    background: linear-gradient(104deg, #E0FFE8 3.27%, #BFDDEA 108.57%);
+    border: 1px solid #28A8E0;
+    padding: 0;
+    /* max-width: 1350px; */
+    margin: 0 auto;
+    width: 100%;
+}
+
+.ceo-image {
+    flex: 1;
+    width: 520px;
+    height: 520px;
+    border-radius: 24px 0 0 24px;
+    overflow: hidden;
+}
+
+.ceo-details {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-right: 40px;
+    gap: 10px;
+}
+.ceo-linkedin-ceo{
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 10px;
+    margin: 0;
+    height: 55px;
+    top: 20px;
+}
+
+.ceo-name, .ceo-title {
+    margin: 0;
+}
+.ceo-name {
+    color: var(--www-sky-47-com-pk-pickled-bluewood, var(--color-azure-24, #2C3E50));
+    font-family: var(--font-family-Font-2, Roboto);
+    font-size: 36px;
+    font-style: normal;
+    font-weight: var(--font-weight-600, 600);
+    line-height: normal;
+}
+
+
+.ceo-title {
+    color: #2C3E50;
+    font-family: var(--font-family-Font-1, Montserrat);
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: var(--line-height-28, 28px);
+    /* 116.667% */
+}
+.ceo-header {
+    display: flex;
+    justify-content: space-between; /* name left, icon right */
+    align-items: center; /* vertically align center */
+}
+
+.ceo-para {
+    font-size: 20px;
+    font-family: Poppins;
+    color: var(--color-azure-24, #2C3E50);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: justify;
+}
+/* =====================
+   Medium Large Screen <= 1540px
+   ===================== */
+@media (max-width: 1540px) {
+    .ceo-box {
+        margin: 50px auto;
+        width: 90%;
+        gap: 20px;
+    }
+
+    .ceo-image {
+        min-width: 420px;
+        height: 420px;
+    }
+
+    .ceo-image img {
+        width: 100%;
+        height: 450px;
+    }
+
+    .ceo-name {
+        font-size: 32px;
+    }
+
+    .ceo-title {
+        font-size: 22px;
+    }
+
+    .ceo-para {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 1900px) and (min-width: 1541px) {
+    .ceo-box {
+        margin: 60px auto;
+        width: 88%;
+        gap: 30px;
+        padding: 0;
+    }
+
+    .ceo-image {
+        min-width: 500px;
+        height: 500px;
+    }
+
+    .ceo-image img {
+        width: 100%;
+        height: 520px;
+    }
+
+    .ceo-name {
+        font-size: 36px;
+    }
+
+    .ceo-title {
+        font-size: 24px;
+    }
+
+    .ceo-para {
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 2560px) and (min-width: 1901px) {
+    .ceo-box {
+        margin: 80px auto;
+        width: 90%;
+        gap: 50px;
+        padding: 0;
+    }
+
+    .ceo-image {
+        min-width: 600px;
+        height: 600px;
+    }
+
+    .ceo-image img {
+        width: 100%;
+        height: 620px;
+    }
+
+    .ceo-name {
+        font-size: 42px;
+    }
+
+    .ceo-title {
+        font-size: 28px;
+    }
+
+    .ceo-para {
+        font-size: 22px;
+    }
+}
+
+
+
+
+/* -------------------- max-width: 1800px -------------------- */
+@media (max-width: 1800px) {
+    .ceo-box {
+        gap: 30px;
+        margin: 0 60px;
+    }
+
+    .ceo-image {
+        min-width: 480px;
+        height: 480px;
+    }
+}
+
+
+
+/* -------------------- max-width: 1540px -------------------- */
+@media (max-width: 1540px) {
+    .ceo-box {
+        margin: 50px auto;
+        width: 90%;
+        gap: 20px;
+    }
+
+    .ceo-image {
+        min-width: 420px;
+        height: 420px;
+    }
+
+    .ceo-image img {
+        width: 100%;
+        height: 450px;
+    }
+
+
+    .ceo-name {
+        font-size: 32px;
+    }
+
+    .ceo-title {
+        font-size: 22px;
+    }
+
+    .ceo-para {
+        font-size: 18px;
+    }
+}
+
+
+
+/* -------------------- max-width: 1024px (tablets landscape) -------------------- */
+@media (max-width: 1024px) {
+    .ceo-box {
+        flex-direction: row;
+        text-align: left;
+        padding: 0;
+        margin: 50px auto;
+        gap: 20px;
+        width: 90%;
+    }
+
+    .ceo-image {
+        width: 100%;
+        min-width: unset;
+        height: 380px;
+        border-radius: 24px;
+    }
+
+    .ceo-image img {
+        width: 110%;
+        height: 450px;
+    }
+
+    .ceo-details {
+        padding-right: 40px;
+        align-items: left;
+    }
+}
+
+
+
+/* -------------------- max-width: 768px (tablet portrait) -------------------- */
+@media (max-width: 768px) {
+    .ceo-box {
+        padding: 0;
+        margin: 50px auto;
+        width: 88%;
+        flex-direction: column;
+        display: flex;
+
+
+    }
+
+    .ceo-image {
+        height: 300px;
+    }
+
+    .ceo-image img {
+        width: 100%;
+        height: 450px;
+    }
+
+    .ceo-name {
+        font-size: 32px;
+        margin: 10px;
+        padding: 0px 20px;
+    }
+
+    .ceo-title {
+        font-size: 24px;
+        padding: 0px 25px;
+    }
+
+    .ceo-para {
+        font-size: 16px;
+        padding: 0 25px;
+    }
+}
+
+
+
+/* -------------------- max-width: 480px (mobile) -------------------- */
+@media (max-width: 480px) {
+    .ceo-box {
+        padding: 0;
+        margin: 0 auto;
+        width: 85%;
+    }
+
+    .ceo-image {
+        height: 250px;
+    }
+
+    .ceo-image img {
+        width: 100%;
+        border-radius: 24px 24px 24px 24px;
+    }
+
+    .ceo-name {
+        font-size: 24px;
+    }
+
+    .ceo-title {
+        font-size: 18px;
+    }
+
+    .ceo-para {
+        font-size: 15px;
+        padding: 0px 18px;
+    }
+}
+
+
+
+/* -------------------- max-width: 320px (small mobile) -------------------- */
+@media (max-width: 320px) {
+    .ceo-box {
+        padding: 0;
+        width: 80%;
+        margin: 0px auto;
+    }
+
+    .ceo-image {
+        border-radius: 10px;
+        overflow: hidden;
+
+    }
+
+    .ceo-image img {
+        width: 100%;
+        border-radius: 24px 24px 24px 24px;
+    }
+
+    .ceo-details {
+        gap: 0;
+    }
+
+    .ceo-name {
+        font-size: 24px;
+    }
+
+    .ceo-title {
+        font-size: 16px;
+    }
+
+    .ceo-para {
+        font-size: 14px;
+        padding: 0px 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .people-section {
-    width: 1575px;
+    width: 100%;
     height: 100%;
-    margin: 0 auto 100px;
-    padding: 20px;
+    margin: 0 auto;
+    padding: 10px;
+    margin-top: 6%;
+    margin-bottom: 6%;
+
 }
 
 .people-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    justify-content: center;
-    align-items: start;
-    width: 100%;
 }
 
 .person-card {
-    width: 375px;
-    height: 396px;
+    width: 100%;
+    height: 100%;
     position: relative;
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
     background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    margin: 0 auto;
+    background-position: top center;
+    background-repeat: repeat;
+    border: 1px solid #28A8E0;
+    background-color: #fff;
+    overflow: hidden;
 }
 
-.person-card:hover {
+
+/* .person-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
-}
+} */
 
 .person-card::before {
     content: '';
@@ -3724,50 +4140,92 @@ body.dark_theme .more-section .section-subtitle {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.1) 70%, rgba(0, 0, 0, 0.3) 100%);
     z-index: 1;
 }
 
 .person-info {
     position: absolute;
-    bottom: 7px;
-    left: 8px;
-    width: 79%;
-    height: 70px;
-    background: linear-gradient(0deg, rgba(176, 176, 176, 0.05), rgba(176, 176, 176, 0.05)), linear-gradient(90deg, rgba(40, 168, 224, 0.3) 0%, rgba(40, 179, 75, 0.3) 100%);
-    border-radius: 24px;
-    backdrop-filter: blur(32px);
-    box-shadow: inset 0px 4px 8px rgba(0, 0, 0, 0.05), inset 0px -4px 8px rgba(0, 0, 0, 0.05);
-    padding: 20px 32px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 8px;
-    z-index: 2;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100px;
+    height: auto;
+    background: white;
+    border-radius: 0px 0px 10px 10px;
+    /* box-sizing: border-box; */
 }
 
 .person-name {
     font-family: 'Roboto', sans-serif;
-    font-size: 20px;
-    font-weight: 600;
-    color: #FFFFFF;
+    /* font-size: 22px; */
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-azure-24, #2C3E50);
+    line-height: normal;
     margin: 0;
-    padding-right: 10px;
+    text-align: center;
+
 }
 
 .person-title {
     font-family: 'montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--color-azure-24, #2C3E50);
+    margin: 5px 0 0;
+    line-height: 22px;
+    text-align: center;
+}
+
+.person-details {
+    color: #2C3E50;
+    text-align: center;
+    font-family: var(--font-family-Font-1, Montserrat);
+    font-style: normal;
     font-weight: 400;
-    font-size: 17px;
-    color: #FFFFFF;
-    margin: 0;
-    line-height: 28px;
+    font-size: 0.9rem;
+
+}
+
+.person-name,
+.person-title,
+.person-details {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 p.person-title p {
     margin: 0px;
     padding: 0px;
 }
+@media (min-width: 1901px) and (max-width: 2560px) {
+    .people-section{
+        width:90%;
+    }
+    .people-grid {
+        grid-template-columns: repeat(4, 1fr); /* 4 columns on ultra-wide screens */
+        gap: 30px;
+    }
+
+    .person-card {
+        min-height: 600px;
+    }
+}
+
+/* =====================
+   Medium Desktop: 1540px - 1900px
+   ===================== */
+@media (min-width: 1541px) and (max-width: 1900px) {
+    .people-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .person-card {
+        min-height: 350px;
+    }
+}
+
 
 .linkedin-icon {
     position: absolute;
@@ -3775,11 +4233,11 @@ p.person-title p {
     right: 15px;
     width: 30px;
     height: 30px;
-    border-radius: 6px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: white;
+    color: #f3f6f7 !important;
+    opacity: var(--opacity-100, 1);
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
@@ -3828,6 +4286,74 @@ p.person-title p {
     position: relative;
 }
 
+.gallery-caption {
+    font-size: 24px;
+    font-weight: 400;
+    font-family: sans-serif;
+    color: var(--www-sky-47-com-pk-pickled-bluewood, var(--color-azure-24, #2C3E50));
+    padding: 20px 0px;
+    line-height: 32px;
+    text-align: justify;
+}
+
+@media (max-width: 480px) {
+    .gallery-caption {
+        font-size: 16px;
+        padding: 10px 0;
+        line-height: 22px;
+    }
+}
+
+@media (max-width: 768px) and (min-width: 481px) {
+    .gallery-caption {
+        font-size: 18px;
+        padding: 12px 0;
+        line-height: 24px;
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .gallery-caption {
+        font-size: 20px;
+        padding: 15px 0;
+        line-height: 28px;
+    }
+}
+
+.main-box {
+    border-bottom: 1px solid #28A8E0;
+    background: linear-gradient(104deg, #E0FFE8 3.27%, #BFDDEA 108.57%);
+    margin: 0;
+    padding: 0;
+    top: 0;
+}
+
+@media (max-width: 480px) {
+    .main-box {
+        padding: 8px 10px;
+        border-bottom-width: 1px;
+    }
+}
+@media (max-width: 768px) {
+    .main-box {
+        padding: 10px 15px;
+    }
+}
+@media (max-width: 1024px) {
+    .main-box {
+        padding: 12px 25px;
+    }
+}
+@media (max-width: 1280px) {
+    .main-box {
+        padding: 15px 30px;
+    }
+}
+@media (max-width: 1540px) {
+    .main-box {
+        padding: 20px 40px;
+    }
+}
 
 
 /* .facilities .tab-container::before {
@@ -3895,22 +4421,22 @@ body.dark_theme .facilities .tab-container {
 .facilities .cards-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
+    gap: 40px 16px;
     margin-bottom: 60px;
     align-items: center;
+    padding-top: 40px;
+    box-sizing: border-box;
+
 }
 
 .facilities .card {
     width: 300px;
-    height: 188px;
-    padding: 32px;
     border-radius: 24px;
     border: 1.5px solid rgba(40, 168, 224, 0.30);
     display: flex;
     flex-direction: column;
     transition: transform 0.3s ease;
     position: relative;
-    margin-bottom: 15px;
     justify-content: center;
 }
 
@@ -3984,9 +4510,18 @@ body.dark_theme .facilities .cards-container .frame-ellipse-2 {
 }
 
 .facilities .card-icon {
-    width: 80px;
-    height: 80px;
+    width: 100%;
+    height: 150px;
     object-fit: contain;
+}
+
+.facilities .card-box {
+    display: flex;
+    height: 100%;
+    padding: 0px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 0px 0px 24px 24px;
 }
 
 .facilities .card-heading {
@@ -3994,8 +4529,10 @@ body.dark_theme .facilities .cards-container .frame-ellipse-2 {
     font-weight: 800;
     font-size: 19px;
     line-height: 100%;
-    margin-bottom: 16px;
+    /* margin-bottom: 16px; */
+    color: var(--color-black-solid, #000);
     /* white-space: nowrap; */
+
 }
 
 .facilities .card-text {
@@ -4003,7 +4540,9 @@ body.dark_theme .facilities .cards-container .frame-ellipse-2 {
     font-weight: 400;
     font-size: 16px;
     line-height: 22px;
-    margin-bottom: 0px;
+    /* margin-bottom: 0px; */
+    font-style: normal;
+    color: var(--color-black-solid, #000);
 }
 
 .dark_theme .facilities .card-text,
@@ -4200,6 +4739,7 @@ form.filter_job_main .filter_right {
 .accordion-item {
     border: 0px;
 }
+
 .loader {
     margin: 0 auto;
     display: table;
@@ -4244,16 +4784,18 @@ form.filter_job_main .filter_right {
         max-width: 1920px;
     }
 
-    section.about_future_data_sec{
+    section.about_future_data_sec {
         width: 1570px;
     }
 
-    section.about_future_data_sec .aboutsky47_slider{
-            width: 83%;
+    section.about_future_data_sec .aboutsky47_slider {
+        width: 83%;
     }
+
     .about_future_data_sec .nav_button.next {
         right: 2%;
     }
+
     .about_future_data_sec .nav_button.prev {
         left: 2%;
     }
@@ -4286,11 +4828,13 @@ form.filter_job_main .filter_right {
     .people-section {
         width: 90%;
         height: auto;
+       
     }
 
     .person-card {
         width: 100%;
         max-width: 433px;
+        height: 500px;
     }
 
 }
@@ -4301,27 +4845,37 @@ form.filter_job_main .filter_right {
     .creativity-section,
     .contact-main-container,
     .faqs-container,
-    .more_container, .about_section_row, section.partner_section .partner_container, section.our_service_sec_home,.footer_container, section.about_future_data_sec {
+    .more_container,
+    .about_section_row,
+    section.partner_section .partner_container,
+    section.our_service_sec_home,
+    .footer_container,
+    section.about_future_data_sec {
         width: 90%;
     }
 
-    .about_largest_ai_sec .content_section ul li, a.white_btn, .about_content_wrapper p.about_description{
-            font-size: 16px;
+    .about_largest_ai_sec .content_section ul li,
+    a.white_btn,
+    .about_content_wrapper p.about_description {
+        font-size: 16px;
     }
-    .about_content_wrapper h2.main_heading{
+
+    .about_content_wrapper h2.main_heading {
         line-height: 30.2px;
     }
 
-    section.about_future_data_sec .aboutsky47_slider{
+    section.about_future_data_sec .aboutsky47_slider {
         width: 82%;
     }
 
-    .about_future_data_sec .nav_button.prev{
+    .about_future_data_sec .nav_button.prev {
         left: 0px;
     }
-    .about_future_data_sec .nav_button.next{
+
+    .about_future_data_sec .nav_button.next {
         right: 0;
     }
+
     .contactus_page_detail_sec .form-container {
         width: 65%;
     }
@@ -4399,7 +4953,7 @@ form.filter_job_main .filter_right {
         width: 100%;
         box-sizing: border-box;
         height: auto;
-        padding: 33px 27px;
+        /* padding: 33px 27px; */
     }
 
     .facilities .card-icon {
@@ -4408,12 +4962,15 @@ form.filter_job_main .filter_right {
     }
 
     .person-info {
-        width: 96%;
-        left: 2%;
-        bottom: 2%;
+        width: 100%;
+        left: 0;
+        bottom: 0;
         box-sizing: border-box;
         padding: 15px 11px;
-        height: 115px;
+        height: auto;
+        border: none;
+        outline: none;
+
     }
 
     .services_sec .swiper-slide {
@@ -4435,7 +4992,7 @@ form.filter_job_main .filter_right {
     }
 
     .people-grid {
-        grid-template-columns: 24% 24% 24% 24%;
+        grid-template-columns: repeat(3, 1fr);
     }
 
     .person-card {
@@ -4663,8 +5220,8 @@ form.filter_job_main .filter_right {
         font-size: 16px;
     }
 
-    section.about_future_data_sec .aboutsky47_slider{
-                width: 72%;
+    section.about_future_data_sec .aboutsky47_slider {
+        width: 72%;
     }
 
 }
@@ -5723,9 +6280,11 @@ form.filter_job_main .filter_right {
 
 @media (max-width: 768px) {
 
-    .about_largest_ai_sec .largest_ai_col, .about_largest_ai_sec .about_img_wrapper{
-                padding: 0px 0px;
+    .about_largest_ai_sec .largest_ai_col,
+    .about_largest_ai_sec .about_img_wrapper {
+        padding: 0px 0px;
     }
+
     .popup_main,
     .popup_main.talkto_our_experts_popup {
         height: 85%;
@@ -5819,8 +6378,8 @@ form.filter_job_main .filter_right {
     }
 
     .scalable_secure_section .container {
-        width: 90%;
-        padding: 32px 0px 32px 0px;
+        width: 200%;
+        padding: 32px 20px 32px 20px;
         margin: 0 auto;
     }
 
@@ -5899,11 +6458,11 @@ form.filter_job_main .filter_right {
     }
 
     .facilities .card {
-        padding: 24px;
+        padding: 0px;
         min-height: 220px;
-        gap: 24px;
+        gap: 0px;
         width: 88%;
-        margin: 0 auto;
+        margin: 20px auto;
     }
 
     .facilities .card-heading {
@@ -6184,7 +6743,7 @@ form.filter_job_main .filter_right {
 
     .person-info {
 
-        height: 94px;
+        height: 120px;
         /* height: 85px;
         padding: 20px 24px;
         width: 80%;
@@ -6629,10 +7188,10 @@ form.filter_job_main .filter_right {
         max-width: 96% !important;
     }
 
-      .flag-popup-overlay button{
-        
-    top: 87px !important;
-    right: 24px !important;
+    .flag-popup-overlay button {
+
+        top: 87px !important;
+        right: 24px !important;
     }
 
     .what_we_stand_for {
@@ -6855,10 +7414,10 @@ form.filter_job_main .filter_right {
     }
 
     .facilities .card {
-        padding: 21px 20px;
-        gap: 4px;
+        padding: 0;
+        gap: 0;
         width: 88%;
-        margin: 0 auto;
+        margin: 20px auto;
         min-height: auto;
     }
 
@@ -6896,7 +7455,7 @@ form.filter_job_main .filter_right {
     .what_we_stand_for .service-card {
         padding: 20px;
         gap: 0;
-        width:95%;
+        width: 95%;
     }
 
     .what_we_stand_for .main-heading {
@@ -7095,7 +7654,7 @@ form.filter_job_main .filter_right {
 
     .linkedin-icon {
         top: 27px;
-        right: 22px;
+        right: 10px;
     }
 
     .section-title {
@@ -7105,18 +7664,20 @@ form.filter_job_main .filter_right {
 
     .person-card {
         width: 100%;
+        /* height: 100px; */
     }
 
     .person-image {
-        height: 240px;
+        height: 300px;
         font-size: 16px;
+        background-size: contain;
     }
 
     .person-info {
-        height: 75px;
-        width: 92%;
+        height: 130px;
+        width: 100%;
         padding: 16px 20px;
-        left: 13px;
+        left: 0;
     }
 
     .person-name {
@@ -7125,6 +7686,10 @@ form.filter_job_main .filter_right {
 
     .person-title {
         font-size: 12px;
+    }
+
+    .person-details {
+        padding: 0 30px;
     }
 
     .more-section {
@@ -7713,7 +8278,12 @@ form.filter_job_main .filter_right {
 
 @media (max-width: 320px) {
     .person-info {
-        width: 75%;
+        width: 100%;
+        height: 130px;
+    }
+
+    .person-card {
+        height: 400px;
     }
 
     .hero_sec {

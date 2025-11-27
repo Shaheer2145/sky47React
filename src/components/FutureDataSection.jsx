@@ -115,12 +115,12 @@ const FutureDataSection = ({ data }) => {
 
       {/* Custom Nav Buttons with refs */}
       <div className="nav_button prev" ref={prevRef}>
-        <img className="dark_left" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/dark_left.png" alt="Prev" />
-        <img className="light_left" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/light_left.png" alt="Prev" />
+        <img className="dark_left" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/dark_left.png" width={72} height={52} alt="Prev" />
+        <img className="light_left" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/light_left.png" width={72} height={52} alt="Prev" />
       </div>
       <div className="nav_button next" ref={nextRef}>
-        <img className="dark_right" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/dark_right.png" alt="Next" />
-        <img className="light_right" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/light_right.png" alt="Next" />
+        <img className="dark_right" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/dark_right.png" width={72} height={52} alt="Next" />
+        <img className="light_right" src="https://sky47.com.pk/admin/wp-content/uploads/2025/08/light_right.png" width={72} height={52} alt="Next" />
       </div>
 
       <div className="swiper-pagination" ref={paginationRef}></div>

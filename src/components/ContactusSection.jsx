@@ -38,13 +38,13 @@ const ContactusSection = ({data}) => {
                     <div className="contact_column_right">
                         <div className="map_container">
                             <div className="map_placeholder">
-                                <img src="assets/img/Map.png" alt="map" className="map_image" />
+                                <img src="assets/img/Map.webp" width={554} height={458} alt="map" className="map_image" />
                                 <div className={activeTooltip == 1 ? "tooltip_one tooltip active" : "tooltip_one tooltip"}>
                                     <span className="tooltiptext"></span>
                                     <div className="tooltip_content">
                                         <div className="tooltip_flex">
                                             <div className="tooltip_image">
-                                                <img src="assets/img/SKY 47 LOGO.svg" alt="Islamabad" />
+                                                <img src="assets/img/SKY 47 LOGO.svg" width={100} height={64} alt="Islamabad" />
                                             </div>
                                             <div className="tooltip_text">
                                                 <h3>{data?.islamabad_tooltip_text}</h3>
@@ -60,7 +60,7 @@ const ContactusSection = ({data}) => {
                                     <div className="tooltip_content">
                                         <div className="tooltip_flex">
                                             <div className="tooltip_image">
-                                                <img src="assets/img/SKY 47 LOGO.svg" alt="Karachi" />
+                                                <img src="assets/img/SKY 47 LOGO.svg" width={100} height={64} alt="Karachi" />
                                             </div>
                                             <div className="tooltip_text">
                                                 <h3>{data?.karachi_tooltip_text}</h3>
@@ -76,7 +76,7 @@ const ContactusSection = ({data}) => {
                                     <div className="tooltip_content">
                                         <div className="tooltip_flex">
                                             <div className="tooltip_image">
-                                                <img src="assets/img/SKY 47 LOGO.svg" alt="Lahore" />
+                                                <img src="assets/img/SKY 47 LOGO.svg" width={100} height={64} alt="Lahore" />
                                             </div>
                                             <div className="tooltip_text">
                                                 <h3>{data?.lahore_tooltip_text}</h3>
